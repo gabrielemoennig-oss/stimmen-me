@@ -80,7 +80,7 @@
     position: absolute;
     right: 0;
     top: 3rem;
-    min-width: 13rem;
+    min-width: 14rem;
     background: var(--bg);
     border: 1px solid var(--text);
     padding: 0.75rem 1.25rem;
@@ -117,6 +117,54 @@
   }
   a { color: var(--text); }
   a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+  /* schnittstelle zu werkzeugen & faq */
+  .schnittstelle {
+    border: 1px solid var(--text);
+    background: rgba(255, 255, 255, 0.32);
+    padding: 1.6rem 1.4rem;
+    margin: 2.5rem 0 0;
+    text-align: center;
+  }
+  .schnittstelle p {
+    font-size: 0.98rem;
+    margin: 0 0 1.35rem;
+  }
+  .schnittstelle-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+  }
+  .btn-primary {
+    display: inline-block;
+    min-width: 17.5rem;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.65rem 1.3rem;
+    border: 1px solid var(--text);
+    background: var(--text);
+    color: var(--bg);
+    font-size: 0.98rem;
+  }
+  .btn-primary:hover {
+    opacity: 0.9;
+  }
+  .btn-secondary {
+    display: inline-block;
+    min-width: 17.5rem;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.5rem 1.2rem;
+    border: 1px solid var(--text);
+    background: transparent;
+    color: var(--text);
+    font-size: 0.92rem;
+  }
+  .btn-secondary:hover {
+    background: rgba(38, 35, 38, 0.08);
+  }
+
   .klein { font-size: 0.95rem; }
   .klein h2 { font-size: 1.2rem; }
   address { font-style: normal; margin-bottom: 1.25rem; }
@@ -125,6 +173,7 @@
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
     main { padding-top: 3.5rem; }
+    .btn-primary, .btn-secondary { width: 100%; }
   }
 </style>
 </head>
@@ -136,7 +185,9 @@
       <summary aria-label="menü"><span></span><span></span><span></span></summary>
       <nav aria-label="seitenbereiche">
         <a href="#wie-ich-arbeite">wie ich arbeite</a>
-        <a href="faq.html">faq</a>
+        <a href="werkzeuge.html">werkzeuge (testreihe)</a>
+        <a href="faq.html">fragen (faq)</a>
+        <a href="feedback.html">rückmeldung geben</a>
         <a href="#ueber-mich">über mich</a>
         <a href="#impressum">impressum</a>
         <a href="#datenschutz">datenschutz</a>
@@ -146,7 +197,7 @@
     <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
     <h1><span class="s">stimmen.me</span></h1>
     <p class="sub"><span class="r">raum für reduktion</span></p>
-    <p class="hinweis">hinweis: diese webseite ist im aufbau.</p>
+    <p class="hinweis">hinweis: diese webseite ist im aufbau – erste beobachtungswerkzeuge befinden sich in der testreihe.</p>
   </header>
 
   <section>
@@ -159,14 +210,24 @@
     <h2>wie ich arbeite</h2>
     <p>ich arbeite mit reduktion statt addition. meine werkzeuge machen lesbar, was schon da, aber leise war. niemand steht über oder unter dir, es gibt kein höher, schneller, weiter. und es gibt keinen druck, auch nicht den, etwas finden zu müssen.</p>
 
-    <h3>was du bald hier finden wirst:</h3>
+    <h3>was hier entsteht:</h3>
     <ul>
+      <li>eigene werkzeuge zur selbstbeobachtung (aktuell in der testreihe)</li>
       <li>bücher und hörbücher</li>
-      <li>eigene werkzeuge zur selbstbeobachtung (in entwicklung)</li>
-      <li>nach und nach weitere angebote</li>
+      <li>nach und nach weitere ruhige arbeitsräume</li>
     </ul>
 
     <p><span class="s">stimmen.me</span> ist keine therapie, kein coaching und keine spiritualität. die werkzeuge sind angebote zur selbstbeobachtung und ersetzen keine ärztliche oder therapeutische behandlung.</p>
+
+    <div class="schnittstelle" aria-label="einstieg in die testreihe">
+      <p>
+        <strong>tester gesucht:</strong> sechs beobachtungswerkzeuge auf grundlage von mönch76 werden derzeit im alltag erprobt. hier findest du die übersicht der anwendungen sowie hintergründe zur arbeitsweise.
+      </p>
+      <div class="schnittstelle-actions">
+        <a href="werkzeuge.html" class="btn-primary">tester gesucht · zu den werkzeugen</a>
+        <a href="faq.html" class="btn-secondary">fragen und antworten (faq) lesen</a>
+      </div>
+    </div>
   </section>
 
   <hr>
@@ -223,11 +284,12 @@
     <p>wenn du per e-mail (raum@stimmen.me) oder telefon kontakt aufnimmst, werden deine angaben ausschließlich zur bearbeitung deiner anfrage verwendet und nicht an dritte weitergegeben.</p>
 
     <h3>5. deine rechte</h3>
-    <p>du hast im rahmen der gesetzlichen vorgaben das recht auf auskunft, berichtigung, löschung und einschränkung der verarbeitung deiner personenbezogenen daten sowie das recht, der verarbeitung aus gründen, die sich aus deiner besonderen situation ergeben, zu widersprechen. außerdem hast du das recht, dich bei einer datenschutzaufsichtsbehörde zu beschweren.</p>
+    <p>du hast im rahmen der gesetzlichen vorgaben das recht auf auskunft, berichtigung, löschung und einschränkung der verarbeitung deiner personenbezogenen daten sowie das recht, der verarbeitung aus gründen, die sich aus deiner besonderen situation ergeben, zu widersprechen. außerdem hast du das recht, dich bei einer datenschutzaufsichtsbehörde zu widersprechen.</p>
   </section>
 
   <footer>
-    <p><a href="#top">nach oben</a></p>
+    <p><a href="#top">nach oben</a> · <a href="werkzeuge.html">werkzeuge</a> · <a href="faq.html">fragen (faq)</a> · <a href="feedback.html">rückmeldung geben</a></p>
+    <p><span class="n">gabriele elisabeth mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">raum für reduktion</span></p>
   </footer>
 
 </main>
