@@ -1,8 +1,158 @@
-<section id="faq" class="text-section">
-  <h2>fragen und antworten (faq)</h2>
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stimmen.me – fragen und antworten (faq)</title>
+<meta name="description" content="stimmen.me – fragen und antworten zu mönch76 und den beobachtungswerkzeugen.">
+<style>
+  :root {
+    --bg: #DBE5FA;
+    --text: #262326;
+    --c-name: #106644;
+    --c-stimmen: #8C0DC2;
+    --c-raum: #FE8B02;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  main {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 3rem;
+  }
 
-  <nav aria-label="inhaltsverzeichnis faq">
-    <ul class="steps">
+  /* begriffsfarben */
+  .n { color: var(--c-name); }
+  .s { color: var(--c-stimmen); }
+  .r { color: var(--c-raum); }
+
+  /* kopfbereich */
+  header { position: relative; margin-bottom: 3.5rem; }
+  .name {
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    margin: 0 0 1.5rem;
+  }
+  h1 {
+    font-size: 2.4rem;
+    font-weight: normal;
+    margin: 0;
+    line-height: 1.2;
+  }
+  h1 a { text-decoration: none; }
+  .sub { margin: 0.25rem 0 0; }
+  .hinweis {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    border-left: 2px solid var(--text);
+    padding-left: 0.9rem;
+  }
+
+  /* drei-strich-menü */
+  .menu { position: absolute; top: -2.5rem; right: 0; }
+  .menu summary {
+    list-style: none;
+    cursor: pointer;
+    width: 2.75rem;
+    height: 2.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary span {
+    display: block;
+    width: 1.5rem;
+    height: 2px;
+    background: var(--text);
+  }
+  .menu summary:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .menu nav {
+    position: absolute;
+    right: 0;
+    top: 3rem;
+    min-width: 13rem;
+    background: var(--bg);
+    border: 1px solid var(--text);
+    padding: 0.75rem 1.25rem;
+    font-size: 0.95rem;
+    z-index: 10;
+  }
+  .menu nav a {
+    display: block;
+    padding: 0.4rem 0;
+    text-decoration: none;
+  }
+  .menu nav a:hover { text-decoration: underline; }
+
+  /* inhalt */
+  h2 {
+    font-size: 1.35rem;
+    font-weight: normal;
+    margin: 3rem 0 1rem;
+  }
+  h2.leise { font-size: 1.6rem; margin-top: 0; }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: normal;
+    font-style: italic;
+    margin: 2.5rem 0 0.5rem;
+  }
+  p { margin: 0 0 1.25rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1.25rem; }
+  li { margin-bottom: 0.4rem; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--text);
+    margin: 3.5rem 0;
+  }
+  a { color: var(--text); }
+  a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+  .zurueck { font-size: 0.85rem; margin-top: 0.5rem; }
+  footer { margin-top: 3rem; font-size: 0.85rem; }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    main { padding-top: 3.5rem; }
+  }
+</style>
+</head>
+<body>
+<main id="top">
+
+  <header>
+    <details class="menu">
+      <summary aria-label="menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="seitenbereiche">
+        <a href="index.html">start</a>
+        <a href="#inhalt">fragen (faq)</a>
+        <a href="index.html#ueber-mich">über mich</a>
+        <a href="index.html#impressum">impressum</a>
+        <a href="index.html#datenschutz">datenschutz</a>
+      </nav>
+    </details>
+
+    <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
+    <h1><a href="index.html"><span class="s">stimmen.me</span></a></h1>
+    <p class="sub"><span class="r">raum für reduktion</span></p>
+    <p class="hinweis">beobachtungswerkzeuge auf grundlage von mönch76</p>
+  </header>
+
+  <section id="inhalt">
+    <h2 class="leise">fragen und antworten (faq)</h2>
+    <ul class="toc">
       <li><a href="#faq-moench76">was ist mönch76, und woher kommt der name?</a></li>
       <li><a href="#faq-nicht">was das hier nicht ist</a></li>
       <li><a href="#faq-ablauf">wie läuft ein durchlauf im werkzeug ab?</a></li>
@@ -12,66 +162,74 @@
       <li><a href="#faq-testreihe">wie läuft die testreihe ab und wie gebe ich rückmeldung?</a></li>
       <li><a href="#faq-datenschutz">datenschutz: wo werden meine eingaben verarbeitet?</a></li>
     </ul>
-  </nav>
+  </section>
 
-  <hr class="divider" />
+  <hr>
 
-  <article id="faq-moench76" class="state-card">
-    <h3>was ist mönch76, und woher kommt der name?</h3>
-    <p>
-      eis ist nicht schlechter als dampf. es ist ein zustand. wasser kann fest sein, fließen oder verdampfen, und es bleibt wasser. niemand fragt, welcher zustand der richtige ist. man schaut hin und benennt, was gerade vorliegt.
-    </p>
-    <p>
-      mönch76 ist ein festes raster aus 32 zuständen, geordnet in vier bereiche aus dem alltag: stein (struktur und grenze), wasser (bewegung und fluss), wind (signal und information) und feuer (energie und hitze). jeder bereich hat acht klar abgegrenzte zustände. das raster ist wie ein lineal: es ändert sich nicht, egal was danebensteht. genau deshalb kann es etwas zeigen, ohne etwas zu behaupten. einen sollzustand gibt es nicht, so wie wasser keinen „richtigen“ aggregatzustand hat. ob ein vergleich stimmig ist, gleichst du deshalb immer mit dir selbst ab. der name „mönch“ kommt von mönnig, dem namen der entwicklerin, „76“ ist ihr geburtsjahr; mit der zahl der zustände hat er nichts zu tun.
-    </p>
-  </article>
+  <section>
+    <article id="faq-moench76">
+      <h3>was ist mönch76, und woher kommt der name?</h3>
+      <p>eis ist nicht schlechter als dampf. es ist ein zustand. wasser kann fest sein, fließen oder verdampfen, und es bleibt wasser. niemand fragt, welcher zustand der richtige ist. man schaut hin und benennt, was gerade vorliegt.</p>
+      <p>mönch76 ist ein festes raster aus 32 zuständen, geordnet in vier bereiche aus dem alltag:</p>
+      <ul>
+        <li>stein: struktur und grenze</li>
+        <li>wasser: bewegung und fluss</li>
+        <li>wind: signal und information</li>
+        <li>feuer: energie und hitze</li>
+      </ul>
+      <p>jeder bereich hat acht klar abgegrenzte zustände. das raster ist wie ein lineal: es ändert sich nicht, egal was danebensteht. genau deshalb kann es etwas zeigen, ohne etwas zu behaupten. einen sollzustand gibt es nicht, so wie wasser keinen „richtigen“ aggregatzustand hat. ob ein vergleich stimmig ist, gleichst du deshalb immer mit dir selbst ab.</p>
+      <p>der name „mönch“ kommt von mönnig, dem namen der entwicklerin, „76“ ist ihr geburtsjahr. mit der zahl der zustände hat er nichts zu tun.</p>
+    </article>
 
-  <article id="faq-nicht" class="state-card">
-    <h3>was das hier nicht ist</h3>
-    <p>
-      kein orakel, kein persönlichkeitstest, keine diagnose, kein ratgeber und kein ersatz für professionelle hilfe. die werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.
-    </p>
-  </article>
+    <article id="faq-nicht">
+      <h3>was das hier nicht ist</h3>
+      <p>kein orakel, kein persönlichkeitstest, keine diagnose, kein ratgeber und kein ersatz für professionelle hilfe. die werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.</p>
+    </article>
 
-  <article id="faq-ablauf" class="state-card">
-    <h3>wie läuft ein durchlauf im werkzeug ab?</h3>
-    <p>
-      du beschreibst eine situation, die dich beschäftigt. das werkzeug ordnet automatisch zufällig ausgewählte vergleichszustände zu, damit du siehst, wo es staut, reibt, trägt oder grenzen gibt. danach prüfst du selbst, ob das für dich stimmt. aus deinen angaben entsteht ein sachlicher text, den du kopieren und mit seinen vorgaben in eine ki deiner wahl geben kannst, die ihn als nüchternen spiegel nutzt – ohne bewertung und ohne vorgabe einer entscheidung. dein handlungsspielraum bleibt offen.
-    </p>
-  </article>
+    <article id="faq-ablauf">
+      <h3>wie läuft ein durchlauf im werkzeug ab?</h3>
+      <p>du beschreibst eine situation, die dich beschäftigt. das werkzeug ordnet automatisch zufällig ausgewählte vergleichszustände zu, damit du siehst, wo es staut, reibt, trägt oder grenzen gibt. danach prüfst du selbst, ob das für dich stimmt.</p>
+      <p>aus deinen angaben entsteht ein sachlicher text, den du kopieren und mit seinen vorgaben in eine ki deiner wahl geben kannst, die ihn als nüchternen spiegel nutzt – ohne bewertung und ohne vorgabe einer entscheidung. dein handlungsspielraum bleibt offen.</p>
+    </article>
 
-  <article id="faq-zufall" class="state-card">
-    <h3>was bringt mir das, wenn der zustand zufällig ist?</h3>
-    <p>
-      der zustand ist kein urteil und keine diagnose, sondern ein anstoß. du schaust deine situation aus einem blickwinkel an, den du dir nicht selbst ausgesucht hast, und bekommst wörter für das, was du siehst. dass es entlasten kann, zuständen namen zu geben, ist aus der forschung bekannt, wirkt aber nicht bei jedem gleich. ob die wörter passen, entscheidest du; nicht jeder zustand wird passen, und wenn nichts passt, ist das auch ein ergebnis.
-    </p>
-  </article>
+    <article id="faq-zufall">
+      <h3>was bringt mir das, wenn der zustand zufällig ist?</h3>
+      <p>der zustand ist kein urteil und keine diagnose, sondern ein anstoß. du schaust deine situation aus einem blickwinkel an, den du dir nicht selbst ausgesucht hast, und bekommst wörter für das, was du siehst. dass es entlasten kann, zuständen namen zu geben, ist aus der forschung bekannt, wirkt aber nicht bei jedem gleich. ob die wörter passen, entscheidest du; nicht jeder zustand wird passen, und wenn nichts passt, ist das auch ein ergebnis.</p>
+    </article>
 
-  <article id="faq-schweigen" class="state-card">
-    <h3>zählt auch schweigen in getrennten räumen?</h3>
-    <p>
-      manche anwendungen haben getrennte räume für mehrere beteiligte. dort zählt auch schweigen als eigener, gleichwertiger ausdruck.
-    </p>
-  </article>
+    <article id="faq-schweigen">
+      <h3>zählt auch schweigen in getrennten räumen?</h3>
+      <p>manche anwendungen haben getrennte räume für mehrere beteiligte. dort zählt auch schweigen als eigener, gleichwertiger ausdruck.</p>
+    </article>
 
-  <article id="faq-nuetzlich" class="state-card">
-    <h3>warum ich glaube, dass diese werkzeuge für dich nützlich sein könnten</h3>
-    <p>
-      mir selbst haben diese werkzeuge auf meinem eigenen weg geholfen, klarheit zu bekommen, und ich habe in bisherigen tests mit anderen erlebt, dass sie auch dort klarheit auslösen können – weil situationen unabhängig und nicht emotional beleuchtet werden, sondern sachlich und nüchtern. zwischen situation und wahrnehmung liegen oft eigene und fremde meinungen, erwartungen und ratschläge; ein fester maßstab nimmt davon etwas weg, konkrete wörter ohne wertung können das sortieren unterstützen, die prüfung bleibt bei dir, das raster kommt ohne glauben aus, und ich arbeite selbst damit. ob das auch bei dir funktioniert, ist damit noch nicht entschieden; genau dafür gibt es die testreihe. deshalb bitte ich um rückmeldung – auch und gerade, wenn es für dich nicht passt.
-    </p>
-  </article>
+    <article id="faq-nuetzlich">
+      <h3>warum ich glaube, dass diese werkzeuge für dich nützlich sein könnten</h3>
+      <p>mir selbst haben diese werkzeuge auf meinem eigenen weg geholfen, klarheit zu bekommen, und ich habe in bisherigen tests mit anderen erlebt, dass sie auch dort klarheit auslösen können – weil situationen unabhängig und nicht emotional beleuchtet werden, sondern sachlich und nüchtern. zwischen situation und wahrnehmung liegen oft eigene und fremde meinungen, erwartungen und ratschläge; ein fester maßstab nimmt davon etwas weg, konkrete wörter ohne wertung können das sortieren unterstützen, die prüfung bleibt bei dir, das raster kommt ohne glauben aus, und ich arbeite selbst damit. ob das auch bei dir funktioniert, ist damit noch nicht entschieden; genau dafür gibt es die testreihe. deshalb bitte ich um rückmeldung – auch und gerade, wenn es für dich nicht passt.</p>
+    </article>
 
-  <article id="faq-testreihe" class="state-card">
-    <h3>wie läuft die testreihe ab und wie gebe ich rückmeldung?</h3>
-    <p>
-      die anwendungen werden derzeit in einem kleinen, geschlossenen test erprobt. für den zugang schreibst du kurz an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> und bekommst den link zur jeweiligen anwendung. am ende kopierst du den vorgesehenen rückmelde-block und schickst ihn an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a>. mich interessiert, ob der ablauf klar ist, ob du die ebenen verstehst und was der erzeugte text bei dir auslöst.
-    </p>
-  </article>
+    <article id="faq-testreihe">
+      <h3>wie läuft die testreihe ab und wie gebe ich rückmeldung?</h3>
+      <p>die anwendungen werden derzeit in einem kleinen, geschlossenen test erprobt. für den zugang schreibst du kurz an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> und bekommst den link zur jeweiligen anwendung. am ende kopierst du den vorgesehenen rückmelde-block und schickst ihn an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a>. mich interessiert, ob der ablauf klar ist, ob du die ebenen verstehst und was der erzeugte text bei dir auslöst.</p>
+    </article>
 
-  <article id="faq-datenschutz" class="state-card">
-    <h3>datenschutz: wo werden meine eingaben verarbeitet?</h3>
-    <p>
-      die anwendungen laufen lokal in deinem browser. deine eingaben werden nicht auf einem server gespeichert. sobald du einen erzeugten text in eine ki einfügst, gelten die bedingungen des jeweiligen anbieters.
-    </p>
-  </article>
-</section>
+    <article id="faq-datenschutz">
+      <h3>datenschutz: wo werden meine eingaben verarbeitet?</h3>
+      <p>die anwendungen laufen lokal in deinem browser. deine eingaben werden nicht auf einem server gespeichert. sobald du einen erzeugten text in eine ki einfügst, gelten die bedingungen des jeweiligen anbieters.</p>
+    </article>
+  </section>
+
+  <footer>
+    <p><a href="#top">nach oben</a> · <a href="index.html">zur startseite</a></p>
+  </footer>
+
+</main>
+
+<script>
+  document.querySelectorAll('.menu nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.menu').removeAttribute('open');
+    });
+  });
+</script>
+</body>
+</html>
