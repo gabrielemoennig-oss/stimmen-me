@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stimmen.me – beobachtungswerkzeuge (mönch76)</title>
+<meta name="description" content="stimmen.me – die sechs beobachtungswerkzeuge auf grundlage von mönch76.">
+<style>
+  :root {
+    --bg: #DBE5FA;
+    --text: #262326;
+    --c-name: #106644;
+    --c-stimmen: #8C0DC2;
+    --c-raum: #FE8B02;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.72;
+  }
+  main {
+    max-width: 40rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 3rem;
+  }
+
+  /* begriffsfarben */
+  .n { color: var(--c-name); }
+  .s { color: var(--c-stimmen); }
+  .r { color: var(--c-raum); }
+
+  /* kopfbereich */
+  header { position: relative; margin-bottom: 3rem; }
+  .name {
+    font-size: 0.95rem;
+    letter-spacing: 0.08em;
+    margin: 0 0 1.5rem;
+  }
+  h1 {
+    font-size: 2.4rem;
+    font-weight: normal;
+    margin: 0;
+    line-height: 1.2;
+  }
+  h1 a { text-decoration: none; }
+  .sub { margin: 0.25rem 0 0; }
+  .hinweis {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    border-left: 2px solid var(--text);
+    padding-left: 0.9rem;
+  }
+
+  /* drei-strich-menü */
+  .menu { position: absolute; top: -2.5rem; right: 0; }
+  .menu summary {
+    list-style: none;
+    cursor: pointer;
+    width: 2.75rem;
+    height: 2.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary span {
+    display: block;
+    width: 1.5rem;
+    height: 2px;
+    background: var(--text);
+  }
+  .menu summary:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+  .menu nav {
+    position: absolute;
+    right: 0;
+    top: 3rem;
+    min-width: 14rem;
+    background: var(--bg);
+    border: 1px solid var(--text);
+    padding: 0.75rem 1.25rem;
+    font-size: 0.95rem;
+    z-index: 10;
+  }
+  .menu nav a {
+    display: block;
+    padding: 0.4rem 0;
+    text-decoration: none;
+  }
+  .menu nav a:hover { text-decoration: underline; }
+
+  /* inhalt */
+  h2 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin: 0 0 1.25rem;
+  }
+  h3 {
+    font-size: 1.25rem;
+    font-weight: normal;
+    margin: 0 0 0.75rem;
+  }
+  p { margin: 0 0 1.15rem; }
+  hr {
+    border: 0;
+    border-top: 1px solid var(--text);
+    margin: 3.25rem 0;
+  }
+  a { color: var(--text); }
+  a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+
+  .access-note {
+    border-left: 2px solid var(--text);
+    padding-left: 0.9rem;
+    font-size: 0.96rem;
+    margin: 0 0 2.25rem;
+  }
+
+  /* anwendungs-blöcke & mittige aktionen */
+  .app-card {
+    border: 1px solid var(--text);
+    background: rgba(255, 255, 255, 0.32);
+    padding: 1.6rem 1.4rem;
+    margin-bottom: 2rem;
+  }
+  .app-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 1.6rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.25);
+  }
+  .btn-app {
+    display: inline-block;
+    min-width: 17rem;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.6rem 1.3rem;
+    border: 1px solid var(--text);
+    background: var(--text);
+    color: var(--bg);
+    font-size: 0.98rem;
+  }
+  .btn-app:hover {
+    opacity: 0.9;
+  }
+  .btn-feedback {
+    display: inline-block;
+    min-width: 17rem;
+    text-align: center;
+    text-decoration: none;
+    padding: 0.5rem 1.2rem;
+    border: 1px solid var(--text);
+    background: transparent;
+    color: var(--text);
+    font-size: 0.92rem;
+  }
+  .btn-feedback:hover {
+    background: rgba(38, 35, 38, 0.08);
+  }
+
+  .center-box {
+    border: 1px solid var(--text);
+    padding: 1.4rem;
+    text-align: center;
+    margin: 2.5rem 0 0;
+  }
+  .center-box p {
+    margin-bottom: 1rem;
+    font-size: 0.98rem;
+  }
+
+  footer { margin-top: 2rem; font-size: 0.85rem; }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    main { padding-top: 3.5rem; }
+    .btn-app, .btn-feedback { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<main id="top">
+
+  <header>
+    <details class="menu">
+      <summary aria-label="menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="seitenbereiche">
+        <a href="index.html">start</a>
+        <a href="#werkzeuge">werkzeuge</a>
+        <a href="faq.html">fragen (faq)</a>
+        <a href="feedback.html">rückmeldung geben</a>
+        <a href="index.html#ueber-mich">über mich</a>
+        <a href="index.html#impressum">impressum</a>
+        <a href="index.html#datenschutz">datenschutz</a>
+      </nav>
+    </details>
+
+    <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
+    <h1><a href="index.html"><span class="s">stimmen.me</span></a></h1>
+    <p class="sub"><span class="r">raum für reduktion</span></p>
+    <p class="hinweis">beobachtungswerkzeuge auf grundlage von mönch76</p>
+  </header>
+
+  <section id="werkzeuge" aria-label="beobachtungswerkzeuge">
+    <h2>beobachtungswerkzeuge</h2>
+
+    <p class="access-note">
+      <strong>zugang zur testreihe:</strong> die anwendungen sind derzeit über einen geschützten testzugang erreichbar. schick vorab kurz deine e-mail-adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> – nach der freischaltung erhältst du beim öffnen einer anwendung einen einmalcode per e-mail und kannst alle sechs werkzeuge rund zwei wochen lang testen.
+    </p>
+
+    <!-- 1. mönch76 zustandsbeobachtung -->
+    <article class="app-card" id="app-zustandsbeobachtung">
+      <h3>mönch76 zustandsbeobachtung</h3>
+      <p>
+        mönch76 zustandsbeobachtung richtet sich an konkrete situationen oder fragen aus dem alltag, die du für dich sortieren möchtest – etwa wenn etwas feststeckt, unklar wirkt oder dich gedanklich beschäftigt.
+      </p>
+      <p>
+        du trägst dein anliegen in ein textfeld ein. die anwendung ordnet ihm zufällig zwei zustände aus dem 32er-raster (stein, wasser, wind, feuer) zu: einen zustand für das, was gerade sichtbar ist, und einen zweiten für das, was darunter liegt.
+      </p>
+      <p>
+        daraus entsteht ein sachlicher text mit deinen angaben und den beiden zugeordneten zuständen. du kannst ihn direkt für dich lesen oder mit festen regeln als sortiervorlage in eine ki deiner wahl einfügen, die ihn nüchtern beschreibt und fragen für einen möglichen blickwinkelwechsel stellt – ohne bewertung und ohne vorgabe einer entscheidung.
+      </p>
+      <p>
+        ob dieser zugang zu deiner aktuellen lage passt, prüfst du selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://zustandsbeobachtung.pages.dev/" target="_blank" rel="noopener" class="btn-app">zustandsbeobachtung öffnen</a>
+        <a href="feedback.html?app=zustandsbeobachtung" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <!-- 2. mönch76 beziehungsbeobachtung -->
+    <article class="app-card" id="app-beziehung">
+      <h3>mönch76 beziehungsbeobachtung</h3>
+      <p>
+        mönch76 beziehungsbeobachtung richtet sich an konstellationen und beziehungen – etwa zwischen personen, rollen, projekten oder alltagsthemen –, deren zusammenspiel du im überblick sortieren möchtest.
+      </p>
+      <p>
+        du trägst einzelne einträge ein und fügst sie hinzu. jedem eintrag wird ein zustand aus dem 32er-raster (stein, wasser, wind, feuer) zugeordnet, und du kannst die einträge auf einem freifeld frei verschieben, um nähe, abstand oder anordnung sichtbar zu machen.
+      </p>
+      <p>
+        daraus lässt sich ein sachlicher text erzeugen – wahlweise nur mit den einträgen und ihren zugeordneten zuständen oder zusätzlich mit der räumlichen anordnung im feld. du kannst den text für dich lesen oder mit festen regeln in eine ki deiner wahl geben, die ihn nüchtern ordnet, ohne zu bewerten oder eine entscheidung vorzugeben.
+      </p>
+      <p>
+        ob die zugeordneten zustände und die anordnung für dich stimmig sind, prüfst du selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://beziehungsbeobachtung.pages.dev/" target="_blank" rel="noopener" class="btn-app">beziehungsbeobachtung öffnen</a>
+        <a href="feedback.html?app=beziehungsbeobachtung" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <!-- 3. mönch76 simulationsschnittstelle -->
+    <article class="app-card" id="app-simulation">
+      <h3>mönch76 simulationsschnittstelle</h3>
+      <p>
+        mönch76 simulationsschnittstelle richtet sich an bevorstehende oder festgefahrene gesprächssituationen, in denen du eine aussage, absage oder grenzsetzung für dich allein durchspielen möchtest – ohne dass andere menschen dafür rollen übernehmen müssen und ohne sozialen gruppendruck.
+      </p>
+      <p>
+        du trägst zunächst deine situation ein und legst anschließend ausschließlich externe gesprächsrollen aus deinem umfeld an – du selbst bleibst als „ich“ das gegenüber. sowohl die situation als basis als auch jede externe rolle erhalten einen eigenen zustand aus dem 32er-raster (stein, wasser, wind, feuer). optional kannst du deinen ersten satz vorgeben und festlegen, mit welcher rolle der dialog beginnt.
+      </p>
+      <p>
+        daraus entsteht ein text mit festen regeln für eine ki deiner wahl, über den du den dialog schrittweise fortsetzen, gesprächsrollen wechseln, alternative formulierungen prüfen oder auswerten kannst – ohne anspruch auf eine vorhersage, wie das reale gegenüber reagieren wird.
+      </p>
+      <p>
+        welche formulierungen und grenzsetzungen für dich stimmig sind, prüfst du selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://simulationsschnittstelle.pages.dev/" target="_blank" rel="noopener" class="btn-app">simulationsschnittstelle öffnen</a>
+        <a href="feedback.html?app=simulationsschnittstelle" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <!-- 4. mönch76 · perspektivenkompass -->
+    <article class="app-card" id="app-kompass">
+      <h3>mönch76 · perspektivenkompass</h3>
+      <p>
+        mönch76 · perspektivenkompass richtet sich an menschen in beruflichen übergängen, wartezeiten oder neuorientierungen – von der schule über ausbildung, studium oder berufseinstieg bis hin zu berufswechsel oder wiedereinstieg. es geht darum, äußere vorgaben und fremde maßstäbe leiser zu stellen und die eigene stimme zu nutzen, um herauszufinden, was im eigenen arbeitsalltag stimmig ist – auch mit blick auf den arbeitsmarkt und mögliche eigene wege jenseits klassischer schablonen.
+      </p>
+      <p>
+        du wählst deinen aktuellen status, gibst geburtsjahr oder alter an (optional auch eine richtung, die du gerade im auge hast) und beantwortest fragen zu deiner lage sowie zu deinem gewünschten arbeitsalltag (ruhe oder trubel, abläufe oder freiraum, kontakt, tempo, tätigkeitsschwerpunkt, erholungsbedarf). beim auswerten ordnet die anwendung zusätzlich zufällig zwei zustände aus dem 32er-raster (stein, wasser, wind, feuer) zu: einen für das, was gerade sichtbar ist, und einen für das, was darunter liegt.
+      </p>
+      <p>
+        daraus entsteht ein text mit festen regeln für eine ki deiner wahl (inklusive einem zweiten text für eine noch einfachere, kürzere formulierung). anhand deiner angaben und der beiden zustände soll die ki nüchtern verschiedene arbeits- oder berufsfeld-richtungen aufzeigen und mit deinem alltag abgleichen – ohne altersgrenzen, ohne bewertung und ohne vorgabe einer entscheidung.
+      </p>
+      <p>
+        welche richtung, welche grenze oder welcher nächste schritt für dich stimmig ist, prüfst du selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://perspektivenkompass.pages.dev/" target="_blank" rel="noopener" class="btn-app">perspektivenkompass öffnen</a>
+        <a href="feedback.html?app=perspektivenkompass" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <!-- 5. farbwert -->
+    <article class="app-card" id="app-farbwert">
+      <h3>farbwert</h3>
+      <p>
+        farbwert richtet sich an konkrete gestaltungs- oder alltagsentscheidungen – etwa bei kleidung, logos, räumen oder visualisierungen –, bei denen du farben und messwerte nüchtern prüfen möchtest, statt dich allein auf geschmack, zufall oder äußere trends zu verlassen. entstanden ist das werkzeug aus der idee, farbwerte aus texten oder daten rechnerisch abzuleiten – ohne den anspruch, damit synästhesie oder eine „wahre“ farbe eines namens abzubilden.
+      </p>
+      <p>
+        du gibst ein oder mehrere gleichberechtigte elemente (name, begriff, ort oder datum, bis zu acht einträge) ein und erhältst berechnete farbwerte sowie technische kenngrößen wie kontrast und hellbezugswert. bei einem konkreten vorhaben kannst du zusätzlich einen zufällig gezogenen zustand aus dem 32er-raster (stein, wasser, wind, feuer) als rahmen zuschalten, deine eigene vorstellung ergänzen und durchgänge lokal sichern oder als textdatei exportieren.
+      </p>
+      <p>
+        daraus entsteht ein masterprompt mit festen regeln für eine ki deiner wahl – auf wunsch auch mit dem hinweis, ein eigenes foto unverändert zu lassen –, der flächengewichtung, kontrast und gegebenenfalls den raumzustand sachlich ordnet, ohne bewertung oder vorgabe einer entscheidung.
+      </p>
+      <p>
+        welche farben, flächenverhältnisse oder gestaltungen im echten zusammenhang für dich stimmig sind, prüfst du selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://farbwert.pages.dev/" target="_blank" rel="noopener" class="btn-app">farbwert öffnen</a>
+        <a href="feedback.html?app=farbwert" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <!-- 6. mönch76 · sozio-logisch -->
+    <article class="app-card" id="app-soziologisch">
+      <h3>mönch76 · sozio-logisch</h3>
+      <p>
+        mönch76 · sozio-logisch richtet sich an familiäre situationen, in denen viele meinungen, empfehlungen, gutachten oder erwartungen von außen auf das geschehen einwirken und du – oder ihr als eltern – zuerst wieder einen ruhigen blick auf die familie und den eigenen zugang des kindes richten möchtet.
+      </p>
+      <p>
+        du beschreibst die situation, trägst stimmen von außen ein und blendest sie aus, hältst die eigene sicht fest (optional für ein zweites elternteil) und blendest zwei zustände aus dem 32er-raster (stein, wasser, wind, feuer) als neutralen rahmen für basis und aktuellen stand ein – ausdrücklich nicht als befund über das kind. danach folgt der wechsel auf die eigene kind-seite (meine-logik), auf der auch schweigen oder keine auswahl als gleichwertiger ausdruck gilt; erst nach diesem schritt wird der beobachtungs-prompt freigeschaltet.
+      </p>
+      <p>
+        daraus entsteht ein text mit festen regeln für eine ki deiner wahl, der die situation ohne äußere einmischung ordnet, den offenen handlungsspielraum zwischen übernahme, abgestuften zwischenformen und abgrenzung sichtbar macht und den zugang des kindes ohne psychologische deutung einbezieht.
+      </p>
+      <p>
+        welcher weg für eure familie stimmig ist, prüft ihr selbst.
+      </p>
+      <div class="app-actions">
+        <a href="https://sozio-logisch.pages.dev/" target="_blank" rel="noopener" class="btn-app">sozio-logisch öffnen</a>
+        <a href="feedback.html?app=sozio-logisch" class="btn-feedback">nach dem testen: rückmeldung geben</a>
+      </div>
+    </article>
+
+    <div class="center-box">
+      <p>
+        du hast eines der werkzeuge ausprobiert? deine beobachtungen – auch und gerade, wenn etwas hakt oder nicht passt – helfen bei der weiteren entwicklung.
+      </p>
+      <a href="feedback.html" class="btn-app">danke für dein feedback · rückmeldung geben</a>
+    </div>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p><a href="#top">nach oben</a> · <a href="index.html">zurück zur startseite</a> · <a href="faq.html">fragen (faq)</a> · <a href="feedback.html">rückmeldung geben</a></p>
+    <p><span class="n">gabriele elisabeth mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">raum für reduktion</span></p>
+  </footer>
+
+</main>
+</body>
+</html>
