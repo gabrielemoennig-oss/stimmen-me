@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – fragen und antworten (faq)</title>
-<meta name="description" content="stimmen.me – fragen und antworten zu mönch76 und den beobachtungswerkzeugen.">
+<title>stimmen.me – Fragen und Antworten (FAQ)</title>
+<meta name="description" content="stimmen.me – Fragen und Antworten zu MÖNCH76 und den Beobachtungswerkzeugen.">
 <style>
   :root {
     --bg: #DBE5FA;
@@ -12,6 +12,7 @@
     --c-name: #106644;
     --c-stimmen: #8C0DC2;
     --c-raum: #FE8B02;
+    --c-moench: #067532;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -29,12 +30,13 @@
     padding: 4rem 1.25rem 3rem;
   }
 
-  /* begriffsfarben */
+  /* Begriffsfarben */
   .n { color: var(--c-name); }
   .s { color: var(--c-stimmen); }
   .r { color: var(--c-raum); }
+  .m { color: var(--c-moench); }
 
-  /* kopfbereich */
+  /* Kopfbereich */
   header { position: relative; margin-bottom: 3.5rem; }
   .name {
     font-size: 0.95rem;
@@ -56,7 +58,7 @@
     padding-left: 0.9rem;
   }
 
-  /* drei-strich-menü */
+  /* Drei-Strich-Menü */
   .menu { position: absolute; top: -2.5rem; right: 0; }
   .menu summary {
     list-style: none;
@@ -81,7 +83,7 @@
     position: absolute;
     right: 0;
     top: 3rem;
-    min-width: 13rem;
+    min-width: 14rem;
     background: var(--bg);
     border: 1px solid var(--text);
     padding: 0.75rem 1.25rem;
@@ -95,7 +97,7 @@
   }
   .menu nav a:hover { text-decoration: underline; }
 
-  /* inhalt */
+  /* Inhalt */
   h2 {
     font-size: 1.35rem;
     font-weight: normal;
@@ -133,36 +135,38 @@
 
   <header>
     <details class="menu">
-      <summary aria-label="menü"><span></span><span></span><span></span></summary>
-      <nav aria-label="seitenbereiche">
-        <a href="index.html">start</a>
-        <a href="#inhalt">fragen (faq)</a>
-        <a href="index.html#ueber-mich">über mich</a>
-        <a href="index.html#impressum">impressum</a>
-        <a href="index.html#datenschutz">datenschutz</a>
+      <summary aria-label="Menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="Seitenbereiche">
+        <a href="index.html">Start</a>
+        <a href="werkzeuge.html">Werkzeuge (Testreihe)</a>
+        <a href="#inhalt">Fragen (FAQ)</a>
+        <a href="feedback.html">Rückmeldung geben</a>
+        <a href="index.html#ueber-mich">Über mich</a>
+        <a href="index.html#impressum">Impressum</a>
+        <a href="index.html#datenschutz">Datenschutz</a>
       </nav>
     </details>
 
-    <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
+    <p class="name"><span class="n">Gabriele Elisabeth Mönnig</span></p>
     <h1><a href="index.html"><span class="s">stimmen.me</span></a></h1>
-    <p class="sub"><span class="r">raum für reduktion</span></p>
-    <p class="hinweis">beobachtungswerkzeuge auf grundlage von mönch76</p>
+    <p class="sub"><span class="r">Raum für Reduktion</span></p>
+    <p class="hinweis">Werkzeuge auf Grundlage von <span class="m">MÖNCH76</span></p>
   </header>
 
   <section id="inhalt">
-    <h2 class="leise">fragen und antworten (faq)</h2>
+    <h2 class="leise">Fragen und Antworten (FAQ)</h2>
     <ul class="toc">
-      <li><a href="#faq-moench76">was ist mönch76, und woher kommt der name?</a></li>
-      <li><a href="#faq-grundlage">woher kommt das 32er-raster – und auf welcher grundlage habe ich es entwickelt?</a></li>
-      <li><a href="#faq-nicht">was das hier nicht ist</a></li>
-      <li><a href="#faq-ablauf">wie läuft ein durchlauf im werkzeug ab?</a></li>
-      <li><a href="#faq-zufall">was bringt mir das, wenn der zustand zufällig ist – und warum passt er oft trotzdem?</a></li>
-      <li><a href="#faq-ki">warum ki als spiegel – und was ist mit fehlern, manipulation oder oberflächlichkeit?</a></li>
-      <li><a href="#faq-karten">ist das nicht dasselbe wie karten ziehen?</a></li>
-      <li><a href="#faq-schweigen">wie funktionieren getrennte räume und schweigen?</a></li>
-      <li><a href="#faq-nuetzlich">warum ich glaube, dass diese werkzeuge für dich nützlich sein könnten</a></li>
-      <li><a href="#faq-testreihe">wie läuft die testreihe ab und wie gebe ich rückmeldung?</a></li>
-      <li><a href="#faq-datenschutz">datenschutz: wo werden meine eingaben verarbeitet?</a></li>
+      <li><a href="#faq-moench76">Was ist MÖNCH76, und woher kommt der Name?</a></li>
+      <li><a href="#faq-grundlage">Woher kommt das 32er-Raster – und auf welcher Grundlage habe ich es entwickelt?</a></li>
+      <li><a href="#faq-nicht">Was das hier nicht ist</a></li>
+      <li><a href="#faq-ablauf">Wie läuft ein Durchlauf im Werkzeug ab?</a></li>
+      <li><a href="#faq-zufall">Was bringt mir das, wenn der Zustand zufällig ist – und warum passt er oft trotzdem?</a></li>
+      <li><a href="#faq-ki">Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</a></li>
+      <li><a href="#faq-karten">Ist das nicht dasselbe wie Karten ziehen?</a></li>
+      <li><a href="#faq-schweigen">Wie funktionieren getrennte Räume und Schweigen?</a></li>
+      <li><a href="#faq-nuetzlich">Warum diese Werkzeuge nützlich sein können</a></li>
+      <li><a href="#faq-testreihe">Wie läuft die Testreihe ab und wie gebe ich Rückmeldung?</a></li>
+      <li><a href="#faq-datenschutz">Datenschutz: Wo werden meine Eingaben verarbeitet?</a></li>
     </ul>
   </section>
 
@@ -170,92 +174,100 @@
 
   <section>
     <article id="faq-moench76">
-      <h3>was ist mönch76, und woher kommt der name?</h3>
-      <p>eis ist nicht schlechter als dampf. es ist ein zustand. wasser kann fest sein, fließen oder verdampfen, und es bleibt wasser. niemand fragt, welcher zustand der richtige ist. situationen und beziehungen haben ebenfalls zustände – manchmal festgefahren, manchmal im fluss, manchmal gestaut oder überhitzt.</p>
-      <p>mönch76 ist ein festes raster aus 32 zuständen, geordnet in vier bereiche aus dem alltag:</p>
+      <h3>Was ist MÖNCH76, und woher kommt der Name?</h3>
+      <p>Eis ist nicht schlechter als Dampf – es ist ein Zustand. Wasser kann fest sein, fließen oder verdampfen, und es bleibt Wasser. Niemand fragt, welcher Zustand der richtige ist. Situationen und Beziehungen haben ebenfalls Zustände: manchmal festgefahren, manchmal im Fluss, manchmal gestaut oder überhitzt.</p>
+      <p><span class="m">MÖNCH76</span> ist ein fester Wortvorrat aus 32 Zuständen, geordnet in vier Bereiche aus dem Alltag:</p>
       <ul>
-        <li>stein: struktur und grenze</li>
-        <li>wasser: bewegung und fluss</li>
-        <li>wind: signal und information</li>
-        <li>feuer: energie und hitze</li>
+        <li>Stein: Struktur und Grenze</li>
+        <li>Wasser: Bewegung und Fluss</li>
+        <li>Wind: Signal und Information</li>
+        <li>Feuer: Energie und Hitze</li>
       </ul>
-      <p>jeder bereich hat acht klar voneinander abgegrenzte zustände. das raster ist ein fester wortvorrat: es ändert sich nicht, egal welche situation du mitbringst. einen sollzustand gibt es nicht, so wie wasser keinen „richtigen“ aggregatzustand hat. ob ein zustand für dich stimmig ist, prüfst du immer selbst.</p>
-      <p>der name „mönch“ kommt von meinem nachnamen mönnig, „76“ ist mein geburtsjahr. mit der zahl der zustände hat er nichts zu tun.</p>
+      <p>Jeder Bereich hat acht klar voneinander abgegrenzte Zustände. Der Vorrat ändert sich nicht, egal welche Situation du mitbringst. Einen Sollzustand gibt es nicht, so wie Wasser keinen „richtigen“ Aggregatzustand hat. Ob ein Zustand für dich stimmig ist, prüfst du immer selbst.</p>
+      <p>Der Name „Mönch“ leitet sich von meinem Nachnamen Mönnig ab, „76“ ist mein Geburtsjahr. Mit der Anzahl der Zustände hat das nichts zu tun.</p>
     </article>
 
     <article id="faq-grundlage">
-      <h3>woher kommt das 32er-raster – und auf welcher grundlage habe ich es entwickelt?</h3>
-      <p>mönch76 ist nicht als wissenschaftliche theorie entstanden, sondern aus der eigenen praxis. an den punkten in meinem leben, an denen äußere ratgeber, deutungen und fertige konzepte nicht mehr weiterhalfen, brauchte ich eine struktur, mit der ich meine eigene wahrnehmung nüchtern sortieren konnte.</p>
-      <p>dabei half mir meine langjährige arbeit in der verwaltung und koordination: die gewohnheit, unübersichtliche abläufe in klare, voneinander abgegrenzte bausteine zu zerlegen und zuständigkeiten sauber zu trennen. aus dieser beobachtung habe ich die 32 zustände über die vier alltagsbereiche stein, wasser, wind und feuer entwickelt und immer wieder an eigenen situationen geprüft.</p>
-      <p>das raster erhebt keinen anspruch darauf, die welt vollständig abzubilden. es funktioniert wie ein fester maßstab: weil die 32 begriffe immer gleich bleiben und nichts bewerten, machen sie unterschiede sichtbar, die im gedankenkarussell sonst untergehen.</p>
+      <h3>Woher kommt das 32er-Raster – und auf welcher Grundlage habe ich es entwickelt?</h3>
+      <p><span class="m">MÖNCH76</span> ist nicht als wissenschaftliche Theorie entstanden, sondern aus der eigenen Praxis. An den Punkten, an denen äußere Ratgeber, Deutungen und fertige Konzepte nicht mehr weiterhalfen, brauchte ich eine Struktur, mit der ich meine eigene Wahrnehmung klar sortieren konnte.</p>
+      <p>Dabei half mir meine langjährige Arbeit in Verwaltung, Privatwirtschaft und selbständiger Tätigkeit: unübersichtliche Abläufe in klare, voneinander abgegrenzte Bausteine zu zerlegen und Zuständigkeiten sauber zu trennen. Aus dieser Beobachtung sind die 32 Zustände über Stein, Wasser, Wind und Feuer entstanden und immer wieder an eigenen Situationen geprüft worden.</p>
+      <p>Der Vorrat erhebt keinen Anspruch darauf, die Welt vollständig abzubilden. Er funktioniert wie ein fester Maßstab: Weil die 32 Begriffe gleich bleiben und nichts bewerten, machen sie Unterschiede sichtbar, die im Gedankenkarussell sonst untergehen.</p>
     </article>
 
     <article id="faq-nicht">
-      <h3>was das hier nicht ist</h3>
-      <p>kein orakel, kein persönlichkeitstest, keine diagnose, kein ratgeber und kein ersatz für professionelle hilfe. die werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.</p>
+      <h3>Was das hier nicht ist</h3>
+      <p>Kein Orakel, kein Persönlichkeitstest, keine Diagnose, kein Ratgeber und kein Ersatz für ärztliche, psychologische oder therapeutische Hilfe. Die Werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.</p>
     </article>
 
     <article id="faq-ablauf">
-      <h3>wie läuft ein durchlauf im werkzeug ab?</h3>
-      <p>du beschreibst eine situation, die dich beschäftigt. das werkzeug ordnet ihr zufällig zustände aus dem raster zu. sie sagen nichts über dich oder deine situation. du schaust, wo sie passen und wo nicht, und gewinnst so einen anderen blickwinkel auf das, was vor dir liegt.</p>
-      <p>aus deinen angaben entsteht ein sachlicher text. du kannst ihn kopieren und in eine ki deiner wahl geben, die ihn anhand der mitgegebenen vorgaben als nüchternen spiegel nutzt – ohne bewertung und ohne vorgabe einer entscheidung. dein handlungsspielraum bleibt offen.</p>
+      <h3>Wie läuft ein Durchlauf im Werkzeug ab?</h3>
+      <p>Du beschreibst eine Situation, die dich beschäftigt. Das Werkzeug ordnet ihr zufällig Zustände aus <span class="m">MÖNCH76</span> zu. Sie sagen nichts über dich oder deine Lage. Du prüfst, wo sie passen und wo nicht, und gewinnst einen anderen Blickwinkel.</p>
+      <p>Im Werkzeug selbst antwortet <strong>keine KI</strong>. Es erzeugt einen fertigen Auftrag, den du kopierst und in eine KI deiner Wahl einfügst. Dort ordnet sie deine Angaben anhand der mitgegebenen Regeln als klaren Spiegel – ohne Bewertung und ohne Vorgabe einer Entscheidung. Du kannst den Text auch einfach für dich allein lesen.</p>
     </article>
 
     <article id="faq-zufall">
-      <h3>was bringt mir das, wenn der zustand zufällig ist – und warum passt er oft trotzdem?</h3>
-      <p>der zustand ist kein urteil, keine vorhersage und kein „zeichen“. er funktioniert wie ein zufällig gewählter kamerawinkel auf eine situation, die du sonst immer nur aus derselben gewohnten richtung anschaust.</p>
-      <p>weil menschliche situationen meist viele seiten gleichzeitig haben, lenkt ein konkretes wort deine aufmerksamkeit auf einen aspekt, der vielleicht schon da war, aber im hintergrund lag. genau so werden eigene blinde flecken sichtbar – nicht, weil das werkzeug etwas über dich weiß, sondern weil du deine eigene wahrnehmung an einem neutralen begriff prüfst.</p>
-      <p>dass es entlasten kann, zuständen namen zu geben, ist aus der forschung bekannt, wirkt aber nicht bei jedem gleich. ob die wörter passen, entscheidest du allein; nicht jeder zustand wird passen, und wenn nichts passt, ist das genauso ein klares ergebnis.</p>
+      <h3>Was bringt mir das, wenn der Zustand zufällig ist – und warum passt er oft trotzdem?</h3>
+      <p>Der Zustand ist kein Urteil, keine Vorhersage und kein „Zeichen“. Er funktioniert wie ein zufällig gewählter Kamerawinkel auf eine Situation, die du sonst immer nur aus derselben gewohnten Richtung anschaust.</p>
+      <p>Weil menschliche Lagen meist mehrere Seiten gleichzeitig haben, lenkt ein konkretes Wort die Aufmerksamkeit auf einen Aspekt, der im Hintergrund lag. So werden eigene blinde Flecken sichtbar – nicht, weil das Werkzeug etwas über dich weiß, sondern weil du deine Wahrnehmung an einem neutralen Begriff abgleichst.</p>
+      <p>Dass es entlasten kann, Zuständen Namen zu geben, ist bekannt, wirkt aber nicht bei jedem gleich. Ob die Wörter passen, entscheidest du allein; wenn nichts passt, ist das genauso ein klares Ergebnis.</p>
     </article>
 
     <article id="faq-ki">
-      <h3>warum ki als spiegel – und was ist mit fehlern, manipulation oder oberflächlichkeit?</h3>
-      <p>viele menschen lehnen ki bei der selbstbeobachtung ab – und oft aus gutem grund. frei genutzt neigen sprachmodelle dazu, dir nach dem mund zu reden, vorschnelle ratschläge zu geben oder eine nähe zu simulieren, die es nicht gibt. damit wären sie genau das, was ich hier reduzieren möchte: noch eine weitere laute stimme von außen.</p>
-      <p>gleichzeitig dreht man sich allein im eigenen kopf oft im kreis, weil man seine eigenen blinden flecken nicht sieht.</p>
-      <p>ein hammer ist ebenfalls gefährlich, wenn man unkontrolliert damit um sich schlägt – und äußerst nützlich, wenn man präzise damit arbeitet. entscheidend ist nicht das werkzeug selbst, sondern wie es geführt und begrenzt wird.</p>
-      <p>mönch76 nutzt die ki deshalb nicht als beraterin, sondern als streng begrenztes sortierwerkzeug. durch die festen regeln im erzeugten text wird sie darauf festgelegt, ausschließlich deine eigenen angaben und die zufälligen zustände sachlich zu ordnen – ohne zu bewerten, ohne zu schmeicheln und ohne dir eine entscheidung vorzugeben. wenn sie doch einmal abweicht oder fehler macht, merkst du es sofort, weil du die regeln selbst mitliest – und wenn du keine ki nutzen möchtest, kannst du den erzeugten text auch einfach für dich allein lesen.</p>
+      <h3>Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</h3>
+      <p>Viele Menschen lehnen KI bei der Selbstbeobachtung ab – oft aus gutem Grund. Frei genutzt neigen Sprachmodelle dazu, nach dem Mund zu reden, vorschnelle Ratschläge zu geben oder Nähe zu simulieren. Damit wären sie genau das, was <span class="s">stimmen.me</span> reduzieren möchte: noch eine laute Stimme von außen.</p>
+      <p>Gleichzeitig dreht man sich allein im eigenen Kopf oft im Kreis, weil eigene blinde Flecken schwer erkennbar sind.</p>
+      <p>Ein Hammer ist unkontrolliert gefährlich und präzise geführt nützlich. Entscheidend ist nicht das Werkzeug selbst, sondern wie es geführt und begrenzt wird.</p>
+      <p><span class="m">MÖNCH76</span> nutzt KI deshalb nicht als Beraterin, sondern als streng begrenztes Sortierwerkzeug. Durch die festen Regeln im erzeugten Auftrag wird sie darauf festgelegt, ausschließlich deine Angaben und die zufälligen Zustände sachlich zu ordnen – ohne zu bewerten, zu schmeicheln oder eine Entscheidung vorzugeben. Weicht sie ab oder macht Fehler, merkst du es sofort, weil du die Regeln mitliest.</p>
     </article>
 
     <article id="faq-karten">
-      <h3>ist das nicht dasselbe wie karten ziehen?</h3>
-      <p>es gibt eine äußere ähnlichkeit, weil ein fester satz von zuständen im spiel ist. hier ziehst du jedoch nicht intuitiv oder mit deutungsanspruch, sondern das werkzeug ordnet zufällig zustände aus dem 32er-raster zu, die du selbst auf ihre passung zu deiner situation prüfst.</p>
+      <h3>Ist das nicht dasselbe wie Karten ziehen?</h3>
+      <p>Es gibt eine äußere Ähnlichkeit, weil ein fester Satz von Zuständen im Spiel ist. Hier ziehst du jedoch nicht intuitiv oder mit Deutungsanspruch, sondern das Werkzeug ordnet zufällig Zustände aus <span class="m">MÖNCH76</span> zu, die du selbst auf ihre Passung prüfst.</p>
     </article>
 
     <article id="faq-schweigen">
-      <h3>wie funktionieren getrennte räume und schweigen?</h3>
-      <p>in anwendungen mit getrennten räumen – etwa für eltern und kind – hat jeder beteiligte seinen eigenen, geschützten bereich ohne direkten einblick des anderen. dort zählt auch schweigen als eigener, gleichwertiger ausdruck, und ein zugeordneter zustand begründet keine entscheidung.</p>
+      <h3>Wie funktionieren getrennte Räume und Schweigen?</h3>
+      <p>In Anwendungen mit getrennten Räumen – etwa bei <span class="m">MÖNCH76</span> Sozio-logisch – hat jeder Beteiligte seinen eigenen, geschützten Bereich ohne direkten Einblick des anderen. Auch das Kind erhält dort eine eigene Stimme; Schweigen oder nichts sagen gilt ausdrücklich als gleichwertiger Ausdruck, und ein Zustand begründet keine Entscheidung.</p>
     </article>
 
     <article id="faq-nuetzlich">
-      <h3>warum ich glaube, dass diese werkzeuge für dich nützlich sein könnten</h3>
-      <p>mir selbst haben diese werkzeuge auf meinem eigenen weg geholfen, klarheit zu bekommen. in bisherigen tests im umfeld und in einzelnen rückmeldungen habe ich erlebt, dass ein nüchterner blick auf eine situation auch bei anderen klarheit auslösen kann – weil die situation nicht von unmittelbarer betroffenheit überlagert wird, sondern sachlich betrachtet werden kann.</p>
-      <p>warum das einen unterschied machen kann:</p>
+      <h3>Warum diese Werkzeuge nützlich sein können</h3>
+      <p>Mir selbst haben diese Werkzeuge geholfen, Klarheit zu gewinnen. In bisherigen Tests im Umfeld habe ich erlebt, dass ein klarer Blick auf eine Situation auch bei anderen Ordnung auslösen kann.</p>
       <ul>
-        <li>zwischen situation und wahrnehmung liegen oft eigene und fremde meinungen, erwartungen und ratschläge; ein fester wortvorrat nimmt davon etwas weg.</li>
-        <li>konkrete wörter ohne wertung können das sortieren unterstützen.</li>
-        <li>die prüfung bleibt bei dir, das raster kommt ohne glauben aus, und ich arbeite selbst damit.</li>
+        <li>Zwischen Situation und Wahrnehmung liegen oft fremde Meinungen, Erwartungen und Ratschläge; ein fester Wortvorrat nimmt davon etwas weg.</li>
+        <li>Konkrete Wörter ohne Wertung können das Sortieren unterstützen.</li>
+        <li>Die Prüfung bleibt bei dir, das System kommt ohne Glauben aus, und ich arbeite selbst damit.</li>
       </ul>
-      <p>ob das auch bei dir funktioniert, ist damit noch nicht entschieden; genau dafür gibt es die testreihe. deshalb bitte ich um rückmeldung – auch und gerade, wenn es für dich nicht passt.</p>
+      <p>Ob das auch für dich passt, ist damit nicht entschieden; genau dafür gibt es die Testreihe.</p>
     </article>
 
     <article id="faq-testreihe">
-      <h3>wie läuft die testreihe ab und wie gebe ich rückmeldung?</h3>
-      <p>die anwendungen werden derzeit in einem kleinen, geschlossenen test erprobt. für den zugang schreibst du kurz an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> und bekommst den link zur jeweiligen anwendung. am ende kopierst du den vorgesehenen rückmelde-block und schickst ihn an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a>. mir geht es darum, zu sehen, ob der ablauf klar ist und was dir aufgefallen ist – auch und gerade, wenn es nicht passt.</p>
+      <h3>Wie läuft die Testreihe ab und wie gebe ich Rückmeldung?</h3>
+      <p>Die Werkzeuge laufen in einem geschlossenen, personenbezogenen Test. Schicke vorab deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an <a href="tel:+4915679842451">015679 842451</a>. Ich schalte die Adresse manuell frei und gebe kurz Bescheid – vorher funktioniert das Öffnen noch nicht; je nach Tagesablauf kann das etwas dauern.</p>
+      <p>Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen neuen Einmalcode per E-Mail (nicht per WhatsApp; bitte auch im Spam-Ordner nachsehen). Alte Codes lassen sich nicht wiederverwenden. Nach dem Testen kannst du über <a href="feedback.html">Rückmeldung geben</a> oder per E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> mitteilen, was klar war und was gehakt hat.</p>
     </article>
 
     <article id="faq-datenschutz">
-      <h3>datenschutz: wo werden meine eingaben verarbeitet?</h3>
-      <p>die anwendungen selbst laufen lokal in deinem browser; deine dortigen eingaben werden nicht auf einem server gespeichert. falls der zugang über cloudflare access geschützt ist, wird dort deine e-mail-adresse für den zugang verarbeitet. sobald du einen erzeugten text in eine ki einfügst, gelten die bedingungen des jeweiligen anbieters.</p>
+      <h3>Datenschutz: Wo werden meine Eingaben verarbeitet?</h3>
+      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über Cloudflare Access wird deine freigeschaltete E-Mail-Adresse für den Zugang verarbeitet. Sobald du den erzeugten Auftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
     </article>
   </section>
 
   <hr>
 
   <footer>
-    <p><a href="#top">nach oben</a> · <a href="index.html">zurück zur startseite</a></p>
-    <p><span class="n">gabriele elisabeth mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">raum für reduktion</span></p>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Zurück zur Startseite</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="feedback.html">Rückmeldung geben</a></p>
+    <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
   </footer>
 
 </main>
+
+<script>
+  document.querySelectorAll('.menu nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.menu').removeAttribute('open');
+    });
+  });
+</script>
 </body>
 </html>
