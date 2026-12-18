@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – raum für reduktion</title>
-<meta name="description" content="stimmen.me – raum für reduktion. außen leiser. dann stimmt es.">
+<title>stimmen.me – Raum für Reduktion</title>
+<meta name="description" content="stimmen.me – kostenlose, lokale Beobachtungswerkzeuge zur Sortierung von Alltagssituationen. Ohne Esoterik, ohne Ratschläge.">
 <style>
   :root {
     --bg: #DBE5FA;
@@ -12,6 +12,7 @@
     --c-name: #106644;
     --c-stimmen: #8C0DC2;
     --c-raum: #FE8B02;
+    --c-moench: #067532;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -29,13 +30,14 @@
     padding: 4rem 1.25rem 3rem;
   }
 
-  /* begriffsfarben */
+  /* Begriffsfarben */
   .n { color: var(--c-name); }
   .s { color: var(--c-stimmen); }
   .r { color: var(--c-raum); }
+  .m { color: var(--c-moench); }
 
-  /* kopfbereich */
-  header { position: relative; margin-bottom: 3.5rem; }
+  /* Kopfbereich */
+  header { position: relative; margin-bottom: 2.5rem; }
   .name {
     font-size: 0.95rem;
     letter-spacing: 0.08em;
@@ -49,13 +51,13 @@
   }
   .sub { margin: 0.25rem 0 0; }
   .hinweis {
-    margin-top: 1.75rem;
+    margin-top: 1.5rem;
     font-size: 0.95rem;
     border-left: 2px solid var(--text);
     padding-left: 0.9rem;
   }
 
-  /* drei-strich-menü */
+  /* Drei-Strich-Menü */
   .menu { position: absolute; top: -2.5rem; right: 0; }
   .menu summary {
     list-style: none;
@@ -94,13 +96,13 @@
   }
   .menu nav a:hover { text-decoration: underline; }
 
-  /* inhalt */
+  /* Inhalt */
   h2 {
     font-size: 1.35rem;
     font-weight: normal;
     margin: 3rem 0 1rem;
   }
-  h2.leise { font-size: 1.6rem; margin-top: 0; }
+  h2.leise { font-size: 1.5rem; margin-top: 0; line-height: 1.4; }
   h3 {
     font-size: 1.05rem;
     font-weight: normal;
@@ -109,7 +111,7 @@
   }
   p { margin: 0 0 1.25rem; }
   ul { padding-left: 1.2rem; margin: 0 0 1.25rem; }
-  li { margin-bottom: 0.3rem; }
+  li { margin-bottom: 0.4rem; }
   hr {
     border: 0;
     border-top: 1px solid var(--text);
@@ -118,7 +120,41 @@
   a { color: var(--text); }
   a:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
 
-  /* schnittstelle zu werkzeugen & faq */
+  /* Aufklappbare Vertiefung (Schichtung) */
+  details.klapp {
+    border: 1px solid var(--text);
+    padding: 0.85rem 1.1rem;
+    margin: 1.5rem 0;
+    background: rgba(255, 255, 255, 0.22);
+  }
+  details.klapp summary {
+    cursor: pointer;
+    font-size: 0.98rem;
+    list-style: none;
+  }
+  details.klapp summary::-webkit-details-marker { display: none; }
+  details.klapp summary::before {
+    content: "+ ";
+    font-family: monospace;
+  }
+  details.klapp[open] summary::before {
+    content: "− ";
+  }
+  details.klapp summary:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 3px;
+  }
+  details.klapp .klapp-inhalt {
+    margin-top: 1rem;
+    font-size: 0.98rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.25);
+    padding-top: 1rem;
+  }
+  details.klapp .klapp-inhalt p:last-child {
+    margin-bottom: 0;
+  }
+
+  /* Schnittstelle zu Werkzeugen & FAQ */
   .schnittstelle {
     border: 1px solid var(--text);
     background: rgba(255, 255, 255, 0.32);
@@ -182,128 +218,136 @@
 
   <header>
     <details class="menu">
-      <summary aria-label="menü"><span></span><span></span><span></span></summary>
-      <nav aria-label="seitenbereiche">
-        <a href="#wie-ich-arbeite">wie ich arbeite</a>
-        <a href="werkzeuge.html">werkzeuge (testreihe)</a>
-        <a href="faq.html">fragen (faq)</a>
-        <a href="feedback.html">rückmeldung geben</a>
-        <a href="#ueber-mich">über mich</a>
-        <a href="#impressum">impressum</a>
-        <a href="#datenschutz">datenschutz</a>
+      <summary aria-label="Menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="Seitenbereiche">
+        <a href="#was-das-ist">Wie es funktioniert</a>
+        <a href="werkzeuge.html">Werkzeuge (Testreihe)</a>
+        <a href="faq.html">Fragen (FAQ)</a>
+        <a href="feedback.html">Rückmeldung geben</a>
+        <a href="#ueber-mich">Über mich</a>
+        <a href="#impressum">Impressum</a>
+        <a href="#datenschutz">Datenschutz</a>
       </nav>
     </details>
 
-    <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
+    <p class="name"><span class="n">Gabriele Elisabeth Mönnig</span></p>
     <h1><span class="s">stimmen.me</span></h1>
-    <p class="sub"><span class="r">raum für reduktion</span></p>
-    <p class="hinweis">hinweis: diese webseite ist im aufbau – erste beobachtungswerkzeuge befinden sich in der testreihe.</p>
+    <p class="sub"><span class="r">Raum für Reduktion</span></p>
+    <p class="hinweis">Hinweis: Diese Webseite ist im Aufbau – sechs Beobachtungswerkzeuge befinden sich in der Testreihe.</p>
   </header>
 
-  <section>
-    <h2 class="leise">außen leiser. dann stimmt es.</h2>
-    <p>es gibt zeiten, in denen nicht etwas fehlt, sondern zu viel da ist: zu viele erwartungen, zu viele meinungen, zu viele stimmen, die nicht die eigenen sind.</p>
-    <p><span class="s">stimmen.me</span> ist ein ort, an dem es leiser werden darf. nicht, um etwas zu erreichen, sondern um wieder zu hören, was ohnehin da ist: der eigene takt, die eigene stimme, das, was für dich stimmt.</p>
+  <section id="was-das-ist">
+    <h2 class="leise">Hier sortierst du Alltagssituationen für dich – ohne Ratschläge und ohne Esoterik.</h2>
+    <p>Auf <span class="s">stimmen.me</span> findest du einfache Werkzeuge für deinen Browser. Du gibst eine Lage ein, die dich beschäftigt. Das Werkzeug ordnet ihr per Zufall zwei neutrale Begriffe zu und erstellt daraus einen fertigen Text zum Kopieren.</p>
+    <p>Diesen Text kannst du direkt für dich lesen – oder in eine KI deiner Wahl einfügen. Sie sortiert deine Lage nüchtern und ohne Vorgabe einer Entscheidung.</p>
+
+    <div class="schnittstelle" aria-label="Einstieg in die Testreihe">
+      <p>
+        <strong>Testreihe:</strong> Sechs Werkzeuge werden derzeit im Alltag getestet. Alles bleibt lokal in deinem Browser – keine Anmeldung im Tool, keine Speicherung auf einem Server.
+      </p>
+      <div class="schnittstelle-actions">
+        <a href="werkzeuge.html" class="btn-primary">Zu den sechs Werkzeugen</a>
+        <a href="faq.html" class="btn-secondary">Fragen und Antworten (FAQ) lesen</a>
+      </div>
+    </div>
   </section>
 
   <section id="wie-ich-arbeite">
-    <h2>wie ich arbeite</h2>
-    <p>ich arbeite mit reduktion statt addition. meine werkzeuge machen lesbar, was schon da, aber leise war. niemand steht über oder unter dir, es gibt kein höher, schneller, weiter. und es gibt keinen druck, auch nicht den, etwas finden zu müssen.</p>
+    <h2>Wie das Prinzip funktioniert</h2>
+    <p>Die Werkzeuge arbeiten mit <strong class="m">MÖNCH76</strong> – einem festen Wortvorrat aus 32 Alltagszuständen in vier Bereichen: <strong>Stein, Wasser, Wind und Feuer</strong>. Der Name kommt von meinem Nachnamen Mönnig und meinem Geburtsjahr 1976.</p>
+    <p>Wie Wasser fest, flüssig oder dampfförmig sein kann, ohne dass ein Zustand „richtig“ oder „falsch“ ist, beschreiben die Begriffe einfache Zustände von Situationen und Beziehungen.</p>
 
-    <h3>was mönch76 ist</h3>
-    <p>
-      mönch76 ist ein fester wortvorrat aus 32 alltagszuständen in vier bereichen (stein, wasser, wind, feuer) – benannt nach meinem nachnamen mönnig und meinem geburtsjahr 1976. wie wasser fest, flüssig oder dampfförmig sein kann, ohne dass ein zustand „richtig“ oder „falsch“ ist, beschreiben die begriffe nüchterne zustände von situationen und beziehungen.
-    </p>
-    <p>
-      die werkzeuge ordnen solche zustände zufällig als neutralen kamerawinkel zu und erzeugen daraus einen strukturierten text mit festen regeln (einen prompt), den du in eine beliebige ki deiner wahl übertragen kannst – dort sortiert er die lage nüchtern und ohne vorgabe einer entscheidung, während du selbst prüfst, was davon zu deiner situation passt.
-    </p>
-
-    <h3>was hier entsteht:</h3>
-    <ul>
-      <li>eigene werkzeuge zur selbstbeobachtung (aktuell in der testreihe)</li>
-      <li>bücher und hörbücher</li>
-      <li>nach und nach weitere ruhige arbeitsräume</li>
-    </ul>
-
-    <p><span class="s">stimmen.me</span> ist keine therapie, kein coaching und keine spiritualität. die werkzeuge sind angebote zur selbstbeobachtung und ersetzen keine ärztliche oder therapeutische behandlung.</p>
-
-    <div class="schnittstelle" aria-label="einstieg in die testreihe">
-      <p>
-        <strong>tester gesucht:</strong> sechs beobachtungswerkzeuge auf grundlage von mönch76 werden derzeit im alltag erprobt. hier findest du die übersicht der anwendungen sowie hintergründe zur arbeitsweise.
-      </p>
-      <div class="schnittstelle-actions">
-        <a href="werkzeuge.html" class="btn-primary">tester gesucht · zu den werkzeugen</a>
-        <a href="faq.html" class="btn-secondary">fragen und antworten (faq) lesen</a>
+    <details class="klapp">
+      <summary>Warum Zufall – und was, wenn ich dasselbe zweimal eingebe?</summary>
+      <div class="klapp-inhalt">
+        <p>Die zwei Begriffe funktionieren wie bei einem Fotografen am See: <strong>Begriff A</strong> ist der Bildausschnitt durch die Kamera. <strong>Begriff B</strong> ist das Stativ auf dem unebenen Boden darunter – es gibt der Kamera Halt und bestimmt den Blickwinkel.</p>
+        <p>Wenn du dieselbe Situation fünf Minuten später noch einmal eingibst, kommen andere Begriffe heraus. Das ist kein Fehler. <span class="m">MÖNCH76</span> sucht keine „einzige Wahrheit“.</p>
+        <p>Wie am See lässt sich kein Moment zu hundert Prozent wiederholen: Ein Gedanke zieht vorbei, ein Vogel fliegt durchs Bild, ein wenig Wasser verdunstet. Selbst wenn die äußere Lage gleich aussieht, bist du an einem neuen Punkt. Ob die Begriffe zu deiner Situation passen, entscheidest immer du selbst.</p>
       </div>
-    </div>
+    </details>
+
+    <details class="klapp">
+      <summary>Was stimmen.me nicht ist</summary>
+      <div class="klapp-inhalt">
+        <p><span class="s">stimmen.me</span> ist keine Therapie, kein Coaching, kein Orakel und keine Spiritualität. Die Werkzeuge sind Angebote zur Selbstbeobachtung und ersetzen keine ärztliche oder therapeutische Behandlung.</p>
+        <p>Niemand steht über oder unter dir. Es gibt kein „höher, schneller, weiter“ und keinen Druck, eine bestimmte Antwort finden zu müssen.</p>
+      </div>
+    </details>
+
+    <h3>Was hier entsteht</h3>
+    <ul>
+      <li>Sechs Werkzeuge zur Selbstbeobachtung (aktuell in der Testreihe)</li>
+      <li>Bücher und Hörbücher</li>
+      <li>Nach und nach weitere ruhige Arbeitsräume</li>
+    </ul>
   </section>
 
   <hr>
 
   <section id="ueber-mich">
-    <h2>über mich</h2>
-    <p>ich bin <span class="n">gabriele elisabeth mönnig</span>, jahrgang 1976, und lebe in hamburg.</p>
-    <p>lange hatte ich keine eigenen grenzen, weil sie mir von außen vorgegeben wurden: zuerst im umfeld, in dem ich aufgewachsen bin, später in rollen, in denen man einfach funktioniert. über 25 jahre habe ich in der verwaltung gearbeitet, in der kommunalverwaltung, in beschaffung und koordination, und dort beobachtet, wie systeme laufen: abläufe, zuständigkeiten, regeln.</p>
-    <p>mit über 40 habe ich begonnen, das alles zu hinterfragen, und bin aus dem bisherigen umfeld ausgestiegen. antworten suchte ich zunächst in deutungen und konzepten von außen. irgendwann fiel mir auf: was bei mir wirkte, hing nicht davon ab, woran ich glaube, sondern davon, wie ein system aufgebaut ist und wo seine grenzen liegen. seitdem lasse ich esoterische deutungen weg und halte mich an das, was sich beobachten und ordnen lässt.</p>
-    <p>meinen eigenen weg habe ich biografisch aufgearbeitet und darüber bücher geschrieben. an den brüchen, an denen anpassen und weitersuchen nicht mehr reichten, sind meine eigenen werkzeuge entstanden. mit ihnen suche ich nicht mehr nach fertigen antworten, sondern erkenne eigene muster, ziehe neue grenzen und beobachte, was sich verändert.</p>
-    <p>ich möchte menschen unterstützen, die in übergängen und wartezeiten eine ruhige struktur zum beobachten suchen: mit büchern, hörbüchern und werkzeugen. mein wunsch ist, dass meine arbeit andere anregt, selbst hinzusehen, ohne anspruch und ohne versprechen.</p>
+    <h2>Über mich</h2>
+    <p>Ich bin <span class="n">Gabriele Elisabeth Mönnig</span>, Jahrgang 1976, und lebe in Hamburg.</p>
+    <p>Lange hatte ich keine eigenen Grenzen, weil sie mir von außen vorgegeben wurden: zuerst im Umfeld, in dem ich aufgewachsen bin, später in Rollen, in denen man einfach funktioniert. Über 25 Jahre habe ich in der Verwaltung gearbeitet, in der Kommunalverwaltung, in Beschaffung und Koordination, und dort beobachtet, wie Systeme laufen: Abläufe, Zuständigkeiten, Regeln.</p>
+    <p>Mit über 40 habe ich begonnen, das alles zu hinterfragen, und bin aus dem bisherigen Umfeld ausgestiegen. Antworten suchte ich zunächst in Deutungen und Konzepten von außen. Irgendwann fiel mir auf: Was bei mir wirkte, hing nicht davon ab, woran ich glaube, sondern davon, wie ein System aufgebaut ist und wo seine Grenzen liegen. Seitdem lasse ich esoterische Deutungen weg und halte mich an das, was sich beobachten und ordnen lässt.</p>
+    <p>Meinen eigenen Weg habe ich biografisch aufgearbeitet und darüber Bücher geschrieben. An den Brüchen, an denen Anpassen und Weitersuchen nicht mehr reichten, sind meine eigenen Werkzeuge entstanden. Mit ihnen suche ich nicht mehr nach fertigen Antworten, sondern erkenne eigene Muster, ziehe neue Grenzen und beobachte, was sich verändert.</p>
+    <p>Ich möchte Menschen unterstützen, die in Übergängen und Wartezeiten eine ruhige Struktur zum Beobachten suchen: mit Büchern, Hörbüchern und Werkzeugen. Mein Wunsch ist, dass meine Arbeit andere anregt, selbst hinzusehen, ohne Anspruch und ohne Versprechen.</p>
   </section>
 
   <hr>
 
   <section id="impressum" class="klein">
-    <h2>impressum</h2>
-    <h3>angaben gemäß § 5 ddg</h3>
+    <h2>Impressum</h2>
+    <h3>Angaben gemäß § 5 DDG</h3>
     <address>
-      <span class="n">gabriele elisabeth mönnig</span><br>
-      c/o block services<br>
-      stuttgarter str. 106<br>
-      70736 fellbach
+      <span class="n">Gabriele Elisabeth Mönnig</span><br>
+      c/o Block Services<br>
+      Stuttgarter Str. 106<br>
+      70736 Fellbach
     </address>
 
-    <h3>kontakt</h3>
+    <h3>Kontakt</h3>
     <p>
-      e-mail: <a href="mailto:raum@stimmen.me">raum@stimmen.me</a><br>
-      telefon: <a href="tel:+4915679842451">015679842451</a>
+      E-Mail: <a href="mailto:raum@stimmen.me">raum@stimmen.me</a><br>
+      Telefon: <a href="tel:+4915679842451">015679842451</a>
     </p>
 
-    <h3>verantwortlich für den inhalt nach § 18 abs. 2 mstv</h3>
+    <h3>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h3>
     <address>
-      <span class="n">gabriele elisabeth mönnig</span><br>
-      c/o block services<br>
-      stuttgarter str. 106<br>
-      70736 fellbach
+      <span class="n">Gabriele Elisabeth Mönnig</span><br>
+      c/o Block Services<br>
+      Stuttgarter Str. 106<br>
+      70736 Fellbach
     </address>
   </section>
 
   <section id="datenschutz" class="klein">
-    <h2>datenschutz</h2>
+    <h2>Datenschutz</h2>
 
-    <h3>1. verantwortliche</h3>
-    <p>verantwortlich im sinne der dsgvo ist die im impressum genannte person.</p>
+    <h3>1. Verantwortliche</h3>
+    <p>Verantwortlich im Sinne der DSGVO ist die im Impressum genannte Person.</p>
 
-    <h3>2. grundsatz</h3>
-    <p>diese webseite verwendet keine cookies, keine analyse- oder tracking-dienste und lädt keine externen schriftarten oder skripte von drittanbietern nach.</p>
+    <h3>2. Grundsatz</h3>
+    <p>Diese Webseite verwendet keine Cookies, keine Analyse- oder Tracking-Dienste und lädt keine externen Schriftarten oder Skripte von Drittanbietern nach.</p>
 
-    <h3>3. hosting über github pages</h3>
-    <p>diese seite wird über github pages (github inc., 88 colin p kelly jr st, san francisco, ca 94107, usa) bereitgestellt. beim aufruf der seite erfasst der server technisch bedingt verbindungsdaten (insbesondere deine ip-adresse, datum und uhrzeit des zugriffs sowie browserinformationen) in server-logfiles, um die auslieferung und die sicherheit der webseite zu gewährleisten. dabei können daten in die usa übermittelt werden. rechtsgrundlage ist art. 6 abs. 1 lit. f dsgvo (berechtigtes interesse an einem sicheren und stabilen betrieb der webseite).</p>
+    <h3>3. Hosting über GitHub Pages</h3>
+    <p>Diese Seite wird über GitHub Pages (GitHub Inc., 88 Colin P Kelly Jr St, San Francisco, CA 94107, USA) bereitgestellt. Beim Aufruf der Seite erfasst der Server technisch bedingt Verbindungsdaten (insbesondere deine IP-Adresse, Datum und Uhrzeit des Zugriffs sowie Browserinformationen) in Server-Logfiles, um die Auslieferung und die Sicherheit der Webseite zu gewährleisten. Dabei können Daten in die USA übermittelt werden. Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einem sicheren und stabilen Betrieb der Webseite).</p>
 
-    <h3>4. kontaktaufnahme</h3>
-    <p>wenn du per e-mail (raum@stimmen.me) oder telefon kontakt aufnimmst, werden deine angaben ausschließlich zur bearbeitung deiner anfrage verwendet und nicht an dritte weitergegeben.</p>
+    <h3>4. Kontaktaufnahme</h3>
+    <p>Wenn du per E-Mail (raum@stimmen.me) oder Telefon Kontakt aufnimmst, werden deine Angaben ausschließlich zur Bearbeitung deiner Anfrage verwendet und nicht an Dritte weitergegeben.</p>
 
-    <h3>5. deine rechte</h3>
-    <p>du hast im rahmen der gesetzlichen vorgaben das recht auf auskunft, berichtigung, löschung und einschränkung der verarbeitung deiner personenbezogenen daten sowie das recht, der verarbeitung aus gründen, die sich aus deiner besonderen situation ergeben, zu widersprechen. außerdem hast du das recht, dich bei einer datenschutzaufsichtsbehörde zu beschweren.</p>
+    <h3>5. Deine Rechte</h3>
+    <p>Du hast im Rahmen der gesetzlichen Vorgaben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung deiner personenbezogenen Daten sowie das Recht, der Verarbeitung aus Gründen, die sich aus deiner besonderen Situation ergeben, zu widersprechen. Außerdem hast du das Recht, dich bei einer Datenschutzaufsichtsbehörde zu beschweren.</p>
   </section>
 
   <footer>
-    <p><a href="#top">nach oben</a> · <a href="werkzeuge.html">werkzeuge</a> · <a href="faq.html">fragen (faq)</a> · <a href="feedback.html">rückmeldung geben</a></p>
-    <p><span class="n">gabriele elisabeth mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">raum für reduktion</span></p>
+    <p><a href="#top">Nach oben</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="faq.html">Fragen (FAQ)</a> · <a href="feedback.html">Rückmeldung geben</a></p>
+    <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
   </footer>
 
 </main>
 
 <script>
-  // menü nach klick auf einen eintrag wieder schließen (eigenes inline-skript, keine drittanbieter)
+  // Menü nach Klick auf einen Eintrag wieder schließen (eigenes Inline-Skript, keine Drittanbieter)
   document.querySelectorAll('.menu nav a').forEach(function (a) {
     a.addEventListener('click', function () {
       document.querySelector('.menu').removeAttribute('open');
