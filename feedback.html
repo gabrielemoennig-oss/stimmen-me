@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – rückmeldung geben</title>
-<meta name="description" content="stimmen.me – kompakte rückmeldung zu den mönch76 beobachtungswerkzeugen.">
+<title>stimmen.me – Rückmeldung geben</title>
+<meta name="description" content="stimmen.me – kompakte Rückmeldung zu den MÖNCH76-Werkzeugen.">
 <style>
   :root {
     --bg: #DBE5FA;
@@ -12,6 +12,7 @@
     --c-name: #106644;
     --c-stimmen: #8C0DC2;
     --c-raum: #FE8B02;
+    --c-moench: #067532;
   }
   * { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
@@ -29,12 +30,13 @@
     padding: 3.5rem 1.25rem 3rem;
   }
 
-  /* begriffsfarben */
+  /* Begriffsfarben */
   .n { color: var(--c-name); }
   .s { color: var(--c-stimmen); }
   .r { color: var(--c-raum); }
+  .m { color: var(--c-moench); }
 
-  /* kopfbereich */
+  /* Kopfbereich */
   header { position: relative; margin-bottom: 2.75rem; }
   .name {
     font-size: 0.95rem;
@@ -56,7 +58,7 @@
     padding-left: 0.9rem;
   }
 
-  /* drei-strich-menü */
+  /* Drei-Strich-Menü */
   .menu { position: absolute; top: -2.25rem; right: 0; }
   .menu summary {
     list-style: none;
@@ -95,7 +97,7 @@
   }
   .menu nav a:hover { text-decoration: underline; }
 
-  /* formular & ausgabe */
+  /* Formular & Ausgabe */
   h2 {
     font-size: 1.45rem;
     font-weight: normal;
@@ -149,16 +151,19 @@
     gap: 0.75rem;
     margin-bottom: 1rem;
   }
-  button {
+  button, .btn-link {
+    display: inline-block;
     background: transparent;
     color: var(--text);
     border: 1px solid var(--text);
     padding: 0.6rem 1.2rem;
     font: inherit;
     font-size: 0.95rem;
+    text-decoration: none;
+    text-align: center;
     cursor: pointer;
   }
-  button:hover {
+  button:hover, .btn-link:hover {
     background: rgba(38, 35, 38, 0.08);
   }
   button.primary {
@@ -190,6 +195,10 @@
     word-break: break-word;
     margin: 0;
   }
+  .after-note {
+    font-size: 0.9rem;
+    margin: 0.9rem 0 0;
+  }
 
   hr {
     border: 0;
@@ -203,7 +212,7 @@
   @media (max-width: 480px) {
     h1 { font-size: 1.95rem; }
     main { padding-top: 3.5rem; }
-    button { width: 100%; }
+    button, .btn-link { width: 100%; }
   }
 </style>
 </head>
@@ -212,68 +221,208 @@
 
   <header>
     <details class="menu">
-      <summary aria-label="menü"><span></span><span></span><span></span></summary>
-      <nav aria-label="seitenbereiche">
-        <a href="index.html">start</a>
-        <a href="werkzeuge.html">werkzeuge</a>
-        <a href="faq.html">fragen (faq)</a>
-        <a href="#rueckmeldung">rückmeldung geben</a>
-        <a href="index.html#ueber-mich">über mich</a>
-        <a href="index.html#impressum">impressum</a>
-        <a href="index.html#datenschutz">datenschutz</a>
+      <summary aria-label="Menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="Seitenbereiche">
+        <a href="index.html">Start</a>
+        <a href="werkzeuge.html">Werkzeuge</a>
+        <a href="faq.html">Fragen (FAQ)</a>
+        <a href="#rueckmeldung">Rückmeldung geben</a>
+        <a href="index.html#ueber-mich">Über mich</a>
+        <a href="index.html#impressum">Impressum</a>
+        <a href="index.html#datenschutz">Datenschutz</a>
       </nav>
     </details>
 
-    <p class="name"><span class="n">gabriele elisabeth mönnig</span></p>
+    <p class="name"><span class="n">Gabriele Elisabeth Mönnig</span></p>
     <h1><a href="index.html"><span class="s">stimmen.me</span></a></h1>
-    <p class="sub"><span class="r">raum für reduktion</span></p>
-    <p class="hinweis">kompakte rückmeldung aus der testreihe – kein fragebogen, nur deine beobachtung</p>
+    <p class="sub"><span class="r">Raum für Reduktion</span></p>
+    <p class="hinweis">Kompakte Rückmeldung aus der Testreihe auf Grundlage von <span class="m">MÖNCH76</span> – kein Fragebogen, nur deine Beobachtung.</p>
   </header>
 
-  <section id="rueckmeldung">
-    <h2>rückmeldung geben</h2>
+  <section id="rueckmeldung" aria-label="Rückmeldung geben">
+    <h2>Rückmeldung geben</h2>
     <p class="intro">
-      du musst nicht alle felder ausfüllen. der erzeugte textblock lässt sich kopieren und an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> schicken – es wird nichts auf einem server gespeichert.
+      Du musst nicht alle Felder ausfüllen. Es wird nichts auf einem Server gespeichert. Kopiere den Textblock unten und füge ihn in eine E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> ein – oder nutze den Button „E-Mail-Programm öffnen“. Alternativ kannst du den Text per WhatsApp an <a href="tel:+4915679842451">015679 842451</a> senden.
     </p>
 
     <div class="field">
-      <label for="appSelect">getestete anwendung</label>
+      <label for="appSelect">Getestetes Werkzeug</label>
       <select id="appSelect">
-        <option value="mönch76 zustandsbeobachtung">mönch76 zustandsbeobachtung</option>
-        <option value="mönch76 beziehungsbeobachtung">mönch76 beziehungsbeobachtung</option>
-        <option value="mönch76 simulationsschnittstelle">mönch76 simulationsschnittstelle</option>
-        <option value="mönch76 · perspektivenkompass">mönch76 · perspektivenkompass</option>
-        <option value="farbwert">farbwert</option>
-        <option value="mönch76 · sozio-logisch">mönch76 · sozio-logisch</option>
+        <option value="zustandsbeobachtung">MÖNCH76 Zustandsbeobachtung</option>
+        <option value="beziehungsbeobachtung">MÖNCH76 Beziehungsbeobachtung</option>
+        <option value="simulationsschnittstelle">MÖNCH76 Simulationsschnittstelle</option>
+        <option value="perspektivenkompass">MÖNCH76 Perspektivenkompass</option>
+        <option value="farbwert">MÖNCH76 Farbwert</option>
+        <option value="sozio-logisch">MÖNCH76 Sozio-logisch</option>
       </select>
     </div>
 
     <div class="field">
-      <label for="qFriction">1. wo hat etwas gehakt oder unklar gewirkt?</label>
-      <textarea id="qFriction" placeholder="optional..."></textarea>
+      <label for="qFriction">1. Wo hat etwas gehakt oder unklar gewirkt?</label>
+      <textarea id="qFriction" placeholder="Optional – z. B. Login, Code, Menü, Formulierung …"></textarea>
     </div>
 
     <div class="field">
-      <label for="qFlow">2. was war im ablauf oder bei den begriffen auffällig?</label>
-      <textarea id="qFlow" placeholder="optional..."></textarea>
+      <label for="qFlow">2. Was war im Ablauf oder bei den Begriffen auffällig?</label>
+      <textarea id="qFlow" placeholder="Optional – z. B. Zuordnung, Reihenfolge, KI-Auftrag …"></textarea>
     </div>
 
     <div class="field">
-      <label for="qFit">3. was hat für deine eigene prüfung funktioniert – oder nicht gepasst?</label>
-      <textarea id="qFit" placeholder="optional..."></textarea>
+      <label for="qFit">3. Was hat für deine eigene Prüfung funktioniert – oder nicht gepasst?</label>
+      <textarea id="qFit" placeholder="Optional – kurze Beobachtung genügt."></textarea>
     </div>
 
     <label class="check-row" for="allowPublic">
       <input type="checkbox" id="allowPublic">
-      <span>diese rückmeldung darf anonymisiert als referenz auf stimmen.me erscheinen.</span>
+      <span>Diese Rückmeldung darf anonymisiert als Referenz auf stimmen.me erscheinen.</span>
     </label>
 
     <div class="actions">
-      <button type="button" id="copyBlockBtn" class="primary">danke für dein feedback · text kopieren</button>
-      <button type="button" id="copyCsvBtn">als tabellenzeile (csv) kopieren</button>
+      <button type="button" id="copyBlockBtn" class="primary">Text kopieren</button>
+      <a id="mailLinkBtn" href="mailto:raum@stimmen.me" class="btn-link">E-Mail-Programm öffnen</a>
+      <button type="button" id="clearBtn">Felder leeren</button>
     </div>
 
     <div id="statusMsg" class="status" aria-live="polite"></div>
 
-    <p class="preview-label">vorschau des rückmelde-blocks:</p>
-    <pre id="previewBox"></
+    <p class="preview-label">Vorschau des Rückmelde-Blocks:</p>
+    <pre id="previewBox"></pre>
+    <p class="after-note">
+      Hinweis: Wenn sich beim Klick auf „E-Mail-Programm öffnen“ kein Fenster öffnet, kopiere den Text über „Text kopieren“ und füge ihn manuell in dein Postfach ein.
+    </p>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Zurück zur Startseite</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="faq.html">Fragen (FAQ)</a></p>
+    <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
+  </footer>
+
+</main>
+
+<script>
+  (function () {
+    const appSelect = document.getElementById('appSelect');
+    const qFriction = document.getElementById('qFriction');
+    const qFlow = document.getElementById('qFlow');
+    const qFit = document.getElementById('qFit');
+    const allowPublic = document.getElementById('allowPublic');
+    const previewBox = document.getElementById('previewBox');
+    const statusMsg = document.getElementById('statusMsg');
+    const copyBlockBtn = document.getElementById('copyBlockBtn');
+    const mailLinkBtn = document.getElementById('mailLinkBtn');
+    const clearBtn = document.getElementById('clearBtn');
+
+    const params = new URLSearchParams(window.location.search);
+    const appParam = (params.get('app') || '').toLowerCase().trim();
+    const aliasMap = {
+      'zustandsbeobachtung': 'zustandsbeobachtung',
+      'beziehungsbeobachtung': 'beziehungsbeobachtung',
+      'beziehung': 'beziehungsbeobachtung',
+      'simulationsschnittstelle': 'simulationsschnittstelle',
+      'simulation': 'simulationsschnittstelle',
+      'perspektivenkompass': 'perspektivenkompass',
+      'kompass': 'perspektivenkompass',
+      'farbwert': 'farbwert',
+      'sozio-logisch': 'sozio-logisch',
+      'soziologisch': 'sozio-logisch'
+    };
+    if (aliasMap[appParam]) {
+      appSelect.value = aliasMap[appParam];
+    }
+
+    function getAppLabel() {
+      return appSelect.options[appSelect.selectedIndex].textContent;
+    }
+
+    function buildBlock() {
+      const lines = [
+        'stimmen.me – Rückmeldung (MÖNCH76)',
+        'Werkzeug: ' + getAppLabel(),
+        '',
+        '1. Gehakt / unklar: ' + (qFriction.value.trim() || '–'),
+        '2. Ablauf / Begriffe: ' + (qFlow.value.trim() || '–'),
+        '3. Eigene Prüfung: ' + (qFit.value.trim() || '–'),
+        'Anonymisierte Referenz erlaubt: ' + (allowPublic.checked ? 'ja' : 'nein')
+      ];
+      return lines.join('\n');
+    }
+
+    function updatePreview() {
+      const text = buildBlock();
+      previewBox.textContent = text;
+      const subject = encodeURIComponent('Rückmeldung Testreihe: ' + getAppLabel());
+      const body = encodeURIComponent(text);
+      mailLinkBtn.href = 'mailto:raum@stimmen.me?subject=' + subject + '&body=' + body;
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        return navigator.clipboard.writeText(text).then(function () {
+          return true;
+        }).catch(function () {
+          return fallbackCopy(text);
+        });
+      }
+      return Promise.resolve(fallbackCopy(text));
+    }
+
+    function fallbackCopy(text) {
+      const helper = document.createElement('textarea');
+      helper.value = text;
+      helper.setAttribute('readonly', '');
+      helper.style.position = 'fixed';
+      helper.style.left = '-9999px';
+      document.body.appendChild(helper);
+      helper.select();
+      let ok = false;
+      try {
+        ok = document.execCommand('copy');
+      } catch (e) {
+        ok = false;
+      }
+      document.body.removeChild(helper);
+      return ok;
+    }
+
+    copyBlockBtn.addEventListener('click', function () {
+      const text = buildBlock();
+      copyText(text).then(function (ok) {
+        statusMsg.textContent = ok
+          ? 'Text kopiert. Jetzt in eine E-Mail an raum@stimmen.me einfügen.'
+          : 'Kopieren nicht möglich – bitte den Text aus der Vorschau markieren.';
+      });
+    });
+
+    clearBtn.addEventListener('click', function () {
+      qFriction.value = '';
+      qFlow.value = '';
+      qFit.value = '';
+      allowPublic.checked = false;
+      statusMsg.textContent = 'Felder geleert.';
+      updatePreview();
+    });
+
+    [appSelect, qFriction, qFlow, qFit, allowPublic].forEach(function (el) {
+      el.addEventListener('input', updatePreview);
+      el.addEventListener('change', updatePreview);
+    });
+
+    document.querySelectorAll('.menu nav a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        document.querySelector('.menu').removeAttribute('open');
+      });
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        document.querySelector('.menu').removeAttribute('open');
+      }
+    });
+
+    updatePreview();
+  })();
+</script>
+</body>
+</html>
