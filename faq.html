@@ -103,7 +103,7 @@
     font-weight: normal;
     margin: 3rem 0 1rem;
   }
-  h2.leise { font-size: 1.6rem; margin-top: 0; }
+  h2.leise { font-size: 1.5rem; margin-top: 0; line-height: 1.4; }
   h3 {
     font-size: 1.05rem;
     font-weight: normal;
@@ -232,4 +232,42 @@
 
     <article id="faq-nuetzlich">
       <h3>Warum diese Werkzeuge nützlich sein können</h3>
-      <p>Mir selbst haben diese Werkzeuge geholfen, Klarheit zu gewinnen. In bisherigen Tests im Umfeld habe ich erlebt, dass ein klarer
+      <p>Mir selbst haben diese Werkzeuge geholfen, Klarheit zu gewinnen. In bisherigen Tests im Umfeld habe ich erlebt, dass ein klarer Blick auf eine Situation auch bei anderen Ordnung auslösen kann.</p>
+      <ul>
+        <li>Zwischen Situation und Wahrnehmung liegen oft fremde Meinungen, Erwartungen und Ratschläge; ein fester Wortvorrat nimmt davon etwas weg.</li>
+        <li>Konkrete Wörter ohne Wertung können das Sortieren unterstützen.</li>
+        <li>Die Prüfung bleibt bei dir, das System kommt ohne Glauben aus, und ich arbeite selbst damit.</li>
+      </ul>
+      <p>Ob das auch für dich passt, ist damit nicht entschieden; genau dafür gibt es die Testreihe.</p>
+    </article>
+
+    <article id="faq-testreihe">
+      <h3>Wie läuft die Testreihe ab und wie gebe ich Rückmeldung?</h3>
+      <p>Die Werkzeuge laufen in einem geschlossenen, personenbezogenen Test. Schicke vorab deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an <a href="tel:+4915679842451">015679 842451</a>. Ich schalte die Adresse manuell frei und gebe kurz Bescheid – vorher funktioniert das Öffnen noch nicht; je nach Tagesablauf kann das etwas dauern.</p>
+      <p>Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen neuen Einmalcode per E-Mail (nicht per WhatsApp; bitte auch im Spam-Ordner nachsehen). Alte Codes lassen sich nicht wiederverwenden. Nach dem Testen kannst du über <a href="feedback.html">Rückmeldung geben</a> oder per E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> mitteilen, was klar war und was gehakt hat.</p>
+    </article>
+
+    <article id="faq-datenschutz">
+      <h3>Datenschutz: Wo werden meine Eingaben verarbeitet?</h3>
+      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über Cloudflare Access wird deine freigeschaltete E-Mail-Adresse für den Zugang verarbeitet. Sobald du den erzeugten Auftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
+    </article>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Zurück zur Startseite</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="feedback.html">Rückmeldung geben</a></p>
+    <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
+  </footer>
+
+</main>
+
+<script>
+  document.querySelectorAll('.menu nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.menu').removeAttribute('open');
+    });
+  });
+</script>
+</body>
+</html>
