@@ -37,7 +37,7 @@
   .m { color: var(--moench-color); }
 
   /* Kopfbereich */
-  header { position: relative; margin-bottom: 2.75rem; }
+  header { position: relative; margin-bottom: 3rem; }
   .name {
     font-size: 0.95rem;
     letter-spacing: 0.08em;
@@ -52,7 +52,7 @@
   h1 a { text-decoration: none; color: inherit; }
   .sub { margin: 0.25rem 0 0; }
   .hinweis {
-    margin-top: 1.5rem;
+    margin-top: 1.75rem;
     font-size: 0.95rem;
     border-left: 2px solid var(--text-color);
     padding-left: 0.9rem;
@@ -101,11 +101,19 @@
   h2 {
     font-size: 1.35rem;
     font-weight: normal;
-    margin: 0 0 0.75rem;
+    margin: 0 0 1.25rem;
   }
   .intro {
     font-size: 0.96rem;
-    margin: 0 0 1.75rem;
+    border-left: 2px solid var(--text-color);
+    padding-left: 0.9rem;
+    margin: 0 0 2.25rem;
+  }
+  .feedback-card {
+    border: 1px solid var(--text-color);
+    background: rgba(255, 255, 255, 0.32);
+    padding: 1.6rem 1.4rem;
+    margin-bottom: 2rem;
   }
   .field { margin-bottom: 1.4rem; }
   label {
@@ -148,15 +156,18 @@
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 0.75rem;
+    gap: 0.7rem;
     margin-bottom: 1rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.25);
   }
   button, .btn-link {
     display: inline-block;
+    min-width: 17rem;
     background: transparent;
     color: var(--text-color);
     border: 1px solid var(--text-color);
-    padding: 0.6rem 1.2rem;
+    padding: 0.6rem 1.3rem;
     font: inherit;
     font-size: 0.95rem;
     text-decoration: none;
@@ -203,11 +214,11 @@
   hr {
     border: 0;
     border-top: 1px solid var(--text-color);
-    margin: 3rem 0;
+    margin: 3.25rem 0;
   }
   a { color: var(--text-color); }
   a:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
-  footer { font-size: 0.85rem; }
+  footer { margin-top: 2rem; font-size: 0.85rem; }
 
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
@@ -245,42 +256,44 @@
       Du musst nicht alle Felder ausfüllen. Es wird nichts auf einem Server gespeichert. Kopiere den Textblock unten und füge ihn in eine E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> ein – oder nutze den Button „E-Mail-Programm öffnen“. Alternativ kannst du den Text per WhatsApp an <a href="tel:+4915679842451">015679 842451</a> senden.
     </p>
 
-    <div class="field">
-      <label for="appSelect">Getestetes Werkzeug</label>
-      <select id="appSelect">
-        <option value="zustandsbeobachtung">MÖNCH76 Zustandsbeobachtung</option>
-        <option value="beziehungsbeobachtung">MÖNCH76 Beziehungsbeobachtung</option>
-        <option value="simulationsschnittstelle">MÖNCH76 Simulationsschnittstelle</option>
-        <option value="perspektivenkompass">MÖNCH76 Perspektivenkompass</option>
-        <option value="farbwert">MÖNCH76 Farbwert</option>
-        <option value="sozio-logisch">MÖNCH76 Sozio-logisch</option>
-      </select>
-    </div>
+    <div class="feedback-card">
+      <div class="field">
+        <label for="appSelect">Getestetes Werkzeug</label>
+        <select id="appSelect">
+          <option value="zustandsbeobachtung">MÖNCH76 Zustandsbeobachtung</option>
+          <option value="beziehungsbeobachtung">MÖNCH76 Beziehungsbeobachtung</option>
+          <option value="simulationsschnittstelle">MÖNCH76 Simulationsschnittstelle</option>
+          <option value="perspektivenkompass">MÖNCH76 Perspektivenkompass</option>
+          <option value="farbwert">MÖNCH76 Farbwert</option>
+          <option value="sozio-logisch">MÖNCH76 Sozio-logisch</option>
+        </select>
+      </div>
 
-    <div class="field">
-      <label for="qFriction">1. Wo hat etwas gehakt oder unklar gewirkt?</label>
-      <textarea id="qFriction" placeholder="Optional – z. B. Login, Code, Menü, Formulierung …"></textarea>
-    </div>
+      <div class="field">
+        <label for="qFriction">1. Wo hat etwas gehakt oder unklar gewirkt?</label>
+        <textarea id="qFriction" placeholder="Optional – z. B. Login, Code, Menü, Formulierung …"></textarea>
+      </div>
 
-    <div class="field">
-      <label for="qFlow">2. Was war im Ablauf oder bei den Begriffen auffällig?</label>
-      <textarea id="qFlow" placeholder="Optional – z. B. Zuordnung, Reihenfolge, KI-Auftrag …"></textarea>
-    </div>
+      <div class="field">
+        <label for="qFlow">2. Was war im Ablauf oder bei den Begriffen auffällig?</label>
+        <textarea id="qFlow" placeholder="Optional – z. B. Zuordnung, Reihenfolge, KI-Auftrag …"></textarea>
+      </div>
 
-    <div class="field">
-      <label for="qFit">3. Was hat für deine eigene Prüfung funktioniert – oder nicht gepasst?</label>
-      <textarea id="qFit" placeholder="Optional – kurze Beobachtung genügt."></textarea>
-    </div>
+      <div class="field">
+        <label for="qFit">3. Was hat für deine eigene Prüfung funktioniert – oder nicht gepasst?</label>
+        <textarea id="qFit" placeholder="Optional – kurze Beobachtung genügt."></textarea>
+      </div>
 
-    <label class="check-row" for="allowPublic">
-      <input type="checkbox" id="allowPublic">
-      <span>Diese Rückmeldung darf anonymisiert als Referenz auf stimmen.me erscheinen.</span>
-    </label>
+      <label class="check-row" for="allowPublic">
+        <input type="checkbox" id="allowPublic">
+        <span>Diese Rückmeldung darf anonymisiert als Referenz auf stimmen.me erscheinen.</span>
+      </label>
 
-    <div class="actions">
-      <button type="button" id="copyBlockBtn" class="primary">Text kopieren</button>
-      <a id="mailLinkBtn" href="mailto:raum@stimmen.me" class="btn-link">E-Mail-Programm öffnen</a>
-      <button type="button" id="clearBtn">Felder leeren</button>
+      <div class="actions">
+        <button type="button" id="copyBlockBtn" class="primary">Text kopieren</button>
+        <a id="mailLinkBtn" href="mailto:raum@stimmen.me" class="btn-link">E-Mail-Programm öffnen</a>
+        <button type="button" id="clearBtn">Felder leeren</button>
+      </div>
     </div>
 
     <div id="statusMsg" class="status" aria-live="polite"></div>
