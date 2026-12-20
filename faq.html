@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – Rückmeldung geben</title>
-<meta name="description" content="stimmen.me – Rückmeldung aus der Testreihe ohne Fragebogen und ohne Serverspeicherung im Browser.">
+<title>stimmen.me – Fragen und Antworten (FAQ)</title>
+<meta name="description" content="stimmen.me – Fragen und Antworten zu MÖNCH76 und den Beobachtungswerkzeugen.">
 <style>
   :root {
     --bg-color: #F5F3EE;
@@ -104,7 +104,20 @@
     margin: 0 0 1.25rem;
   }
   h2.leise { font-size: 1.5rem; margin-top: 0; line-height: 1.4; }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    font-style: normal;
+    margin: 2.5rem 0 0.75rem;
+  }
+  section article:first-child h3 {
+    margin-top: 0;
+  }
   p { margin: 0 0 1.15rem; }
+  ul { padding-left: 1.2rem; margin: 0 0 1.15rem; }
+  li { margin-bottom: 0.4rem; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
   hr {
     border: 0;
     border-top: 1px solid var(--text-color);
@@ -112,72 +125,11 @@
   }
   a { color: var(--text-color); }
   a:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
-
-  /* Felder & Textblock */
-  .feld { margin-bottom: 1.25rem; }
-  label {
-    display: block;
-    font-size: 0.95rem;
-    margin-bottom: 0.35rem;
-  }
-  input[type="text"],
-  textarea {
-    width: 100%;
-    font-family: inherit;
-    font-size: 1rem;
-    line-height: 1.55;
-    color: var(--text-color);
-    background: rgba(255, 255, 255, 0.45);
-    border: 1px solid var(--text-color);
-    padding: 0.65rem 0.75rem;
-  }
-  textarea { min-height: 6.5rem; resize: vertical; }
-  textarea.ausgabe {
-    min-height: 12rem;
-    background: rgba(255, 255, 255, 0.25);
-    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
-    font-size: 0.9rem;
-  }
-  input:focus-visible,
-  textarea:focus-visible,
-  button:focus-visible {
-    outline: 2px solid var(--text-color);
-    outline-offset: 2px;
-  }
-
-  .aktionen {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.7rem;
-    margin-top: 1rem;
-  }
-  button {
-    font-family: inherit;
-    font-size: 0.95rem;
-    padding: 0.6rem 1.2rem;
-    border: 1px solid var(--text-color);
-    cursor: pointer;
-  }
-  .btn-primary {
-    background: var(--text-color);
-    color: var(--bg-color);
-  }
-  .btn-secondary {
-    background: transparent;
-    color: var(--text-color);
-  }
-  .status {
-    min-height: 1.4rem;
-    font-size: 0.92rem;
-    margin-top: 0.65rem;
-  }
-
   footer { margin-top: 2rem; font-size: 0.85rem; }
 
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
     main { padding-top: 3.5rem; }
-    button { width: 100%; }
   }
 </style>
 </head>
@@ -190,8 +142,8 @@
       <nav aria-label="Seitenbereiche">
         <a href="index.html">Start</a>
         <a href="werkzeuge.html">Werkzeuge (Testreihe)</a>
-        <a href="faq.html">Fragen (FAQ)</a>
-        <a href="#top">Rückmeldung geben</a>
+        <a href="#inhalt">Fragen (FAQ)</a>
+        <a href="feedback.html">Rückmeldung geben</a>
         <a href="index.html#ueber-mich">Über mich</a>
         <a href="index.html#impressum">Impressum</a>
         <a href="index.html#datenschutz">Datenschutz</a>
@@ -204,126 +156,121 @@
     <p class="hinweis">Werkzeuge auf Grundlage von <span class="m">MÖNCH76</span></p>
   </header>
 
-  <section id="rueckmeldung">
-    <h2 class="leise">Rückmeldung geben</h2>
-    <p>Kein Fragebogen, nur deine Beobachtung aus der Testreihe. Du musst nicht alle Felder ausfüllen. Im Browser selbst wird nichts auf einem Server gespeichert; der Textblock wird erst beim Kopieren oder Senden über E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> (auch per Button „E-Mail-Programm öffnen“) oder WhatsApp (<a href="tel:+4915679842451">015679 842451</a>) an den jeweiligen Kanal übergeben.</p>
+  <section id="inhalt">
+    <h2 class="leise">Fragen und Antworten (FAQ)</h2>
+    <ul class="toc">
+      <li><a href="#faq-moench76">Was ist <span class="m">MÖNCH76</span>, und woher kommt der Name?</a></li>
+      <li><a href="#faq-grundlage">Woher kommt das 32er-Raster – und auf welcher Grundlage habe ich es entwickelt?</a></li>
+      <li><a href="#faq-nicht">Was das hier nicht ist</a></li>
+      <li><a href="#faq-ablauf">Wie läuft ein Durchlauf im Werkzeug ab?</a></li>
+      <li><a href="#faq-zufall">Warum zufällige Begriffe – und wieso passen sie manchmal trotzdem?</a></li>
+      <li><a href="#faq-ki">Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</a></li>
+      <li><a href="#faq-karten">Ist das nicht dasselbe wie Karten ziehen?</a></li>
+      <li><a href="#faq-schweigen">Wie funktionieren getrennte Räume und Schweigen?</a></li>
+      <li><a href="#faq-nuetzlich">Warum diese Werkzeuge nützlich sein können</a></li>
+      <li><a href="#faq-testreihe">Wie läuft die Testreihe ab und wie gebe ich Rückmeldung?</a></li>
+      <li><a href="#faq-datenschutz">Datenschutz: Wo werden meine Eingaben verarbeitet?</a></li>
+    </ul>
+  </section>
 
-    <form id="feedback-form" novalidate>
-      <div class="feld">
-        <label for="werkzeug">Welches Werkzeug hast du getestet?</label>
-        <input id="werkzeug" name="werkzeug" type="text" placeholder="optional">
-      </div>
+  <hr>
 
-      <div class="feld">
-        <label for="klar">Was war klar oder hilfreich?</label>
-        <textarea id="klar" name="klar" placeholder="optional"></textarea>
-      </div>
+  <section>
+    <article id="faq-moench76">
+      <h3>Was ist <span class="m">MÖNCH76</span>, und woher kommt der Name?</h3>
+      <p>Eis ist nicht schlechter als Dampf – es ist ein Zustand. Wasser kann fest sein, fließen oder verdampfen, und es bleibt Wasser. Niemand fragt, welcher Zustand der richtige ist. Situationen und Beziehungen haben ebenfalls Zustände: manchmal festgefahren, manchmal im Fluss, manchmal gestaut oder überhitzt.</p>
+      <p><span class="m">MÖNCH76</span> ist ein fester Wortvorrat aus 32 Zuständen, geordnet in vier Bereiche aus dem Alltag:</p>
+      <ul>
+        <li>Stein: Struktur und Grenze</li>
+        <li>Wasser: Bewegung und Fluss</li>
+        <li>Wind: Signal und Information</li>
+        <li>Feuer: Energie und Hitze</li>
+      </ul>
+      <p>Jeder Bereich hat acht klar voneinander abgegrenzte Zustände. Der Vorrat ändert sich nicht, egal welche Situation du mitbringst. Einen Sollzustand gibt es nicht, so wie Wasser keinen „richtigen“ Aggregatzustand hat. Ob ein Zustand für dich stimmig ist, prüfst du immer selbst.</p>
+      <p>Der Name „Mönch“ leitet sich von meinem Nachnamen Mönnig ab, „76“ ist mein Geburtsjahr. Mit der Anzahl der Zustände hat das nichts zu tun.</p>
+    </article>
 
-      <div class="feld">
-        <label for="gehakt">Was hat gehakt, irritiert oder gefehlt?</label>
-        <textarea id="gehakt" name="gehakt" placeholder="optional"></textarea>
-      </div>
+    <article id="faq-grundlage">
+      <h3>Woher kommt das 32er-Raster – und auf welcher Grundlage habe ich es entwickelt?</h3>
+      <p><span class="m">MÖNCH76</span> ist nicht als wissenschaftliche Theorie entstanden, sondern aus der eigenen Praxis. An den Punkten, an denen äußere Ratgeber, Deutungen und fertige Konzepte nicht mehr weiterhalfen, brauchte ich eine Struktur, mit der ich meine eigene Wahrnehmung klar sortieren konnte.</p>
+      <p>Dabei half mir meine langjährige Arbeit in Verwaltung, Privatwirtschaft und selbständiger Tätigkeit: unübersichtliche Abläufe in klare, voneinander abgegrenzte Bausteine zu zerlegen und Zuständigkeiten sauber zu trennen. Aus dieser Beobachtung sind die 32 Zustände über Stein, Wasser, Wind und Feuer entstanden und immer wieder an eigenen Situationen geprüft worden.</p>
+      <p>Der Vorrat erhebt keinen Anspruch darauf, die Welt vollständig abzubilden. Er funktioniert wie ein fester Maßstab: Weil die 32 Begriffe gleich bleiben und nichts bewerten, machen sie Unterschiede sichtbar, die im Gedankenkarussell sonst untergehen.</p>
+    </article>
 
-      <div class="feld">
-        <label for="ki-hinweis">Wie hat der Übergang in die KI funktioniert?</label>
-        <textarea id="ki-hinweis" name="ki-hinweis" placeholder="optional"></textarea>
-      </div>
-    </form>
+    <article id="faq-nicht">
+      <h3>Was das hier nicht ist</h3>
+      <p>Kein Orakel, kein Persönlichkeitstest, keine Diagnose, kein Ratgeber und kein Ersatz für ärztliche, psychologische oder therapeutische Hilfe. Die Werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.</p>
+    </article>
 
-    <hr>
+    <article id="faq-ablauf">
+      <h3>Wie läuft ein Durchlauf im Werkzeug ab?</h3>
+      <p>Du beschreibst eine Situation, die dich beschäftigt. Das Werkzeug ordnet ihr zufällig Zustände aus <span class="m">MÖNCH76</span> zu. Sie sagen nichts über dich oder deine Lage. Du prüfst, wo sie passen und wo nicht, und gewinnst einen anderen Blickwinkel.</p>
+      <p>Im Werkzeug selbst antwortet keine KI. Es erzeugt einen fertigen Textauftrag (Prompt), den du kopierst und in ein KI-Programm deiner Wahl einfügst (zum Beispiel Google Gemini oder ChatGPT). Dort ordnet die KI deine Angaben anhand der mitgegebenen Regeln als klaren Spiegel – ohne Bewertung und ohne Vorgabe einer Entscheidung. Du kannst den Text aber auch einfach für dich allein lesen.</p>
+    </article>
 
-    <h2>Textblock für den Versand</h2>
-    <div class="feld">
-      <label for="textblock">Erzeugter Textblock (lokal zusammengesetzt)</label>
-      <textarea id="textblock" class="ausgabe" readonly></textarea>
-    </div>
+    <article id="faq-zufall">
+      <h3>Warum zufällige Begriffe – und wieso passen sie manchmal trotzdem?</h3>
+      <p>Der Zustand ist kein Urteil, keine Vorhersage und kein „Zeichen“. Er funktioniert wie ein zufällig gewählter Kamerawinkel auf eine Situation, die du sonst immer nur aus derselben gewohnten Richtung anschaust.</p>
+      <p>Manchmal ist in einer Situation etwas Eigenes aus dem Blick geraten – wie ein Gegenstand, der ins Wasser gefallen ist, ohne dass man noch genau weiß, welcher oder wo. Ein zufälliges Wort ersetzt diese Suche nicht und weiß auch nichts über dich. Es legt nur einen neuen Punkt an der Oberfläche fest, von dem aus du selbst prüfst, ob etwas sichtbar wird – oder ob es im toten Winkel bleibt.</p>
+      <p>Einem Zustand einen Namen zu geben, kann entlastend wirken – muss es aber nicht. Ob die Wörter zu deiner Situation passen, entscheidest du allein; wenn nichts passt, ist das genauso ein klares Ergebnis.</p>
+    </article>
 
-    <div class="aktionen">
-      <button type="button" id="btn-kopieren" class="btn-primary">Textblock kopieren</button>
-      <button type="button" id="btn-mail" class="btn-secondary">E-Mail-Programm öffnen</button>
-      <button type="button" id="btn-leeren" class="btn-secondary">Felder leeren</button>
-    </div>
-    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <article id="faq-ki">
+      <h3>Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</h3>
+      <p>Viele Menschen lehnen KI bei der Selbstbeobachtung ab – oft aus gutem Grund. Frei genutzt neigen KI-Programme dazu, nach dem Mund zu reden, vorschnelle Ratschläge zu geben oder Nähe zu simulieren. Damit wären sie genau das, was <span class="s">stimmen.me</span> reduzieren möchte: noch eine laute Stimme von außen.</p>
+      <p>Gleichzeitig dreht man sich allein im eigenen Kopf oft im Kreis, weil eigene blinde Flecken schwer erkennbar sind.</p>
+      <p>Ein Hammer ist unkontrolliert gefährlich und präzise geführt nützlich. Entscheidend ist nicht das Werkzeug selbst, sondern wie es geführt und begrenzt wird.</p>
+      <p><span class="m">MÖNCH76</span> nutzt KI deshalb nicht als Beraterin, sondern als streng begrenztes Sortierwerkzeug. Durch die festen Regeln im erzeugten Textauftrag wird sie darauf festgelegt, ausschließlich deine Angaben und die zufälligen Zustände sachlich zu ordnen – ohne zu bewerten, zu schmeicheln oder eine Entscheidung vorzugeben. Weicht sie ab oder macht Fehler, merkst du es sofort, weil du die Regeln mitliest.</p>
+    </article>
+
+    <article id="faq-karten">
+      <h3>Ist das nicht dasselbe wie Karten ziehen?</h3>
+      <p>Es gibt eine äußere Ähnlichkeit, weil ein fester Satz von Zuständen im Spiel ist. Hier ziehst du jedoch nicht intuitiv oder mit Deutungsanspruch, sondern das Werkzeug ordnet zufällig Zustände aus <span class="m">MÖNCH76</span> zu, die du selbst auf ihre Passung prüfst.</p>
+    </article>
+
+    <article id="faq-schweigen">
+      <h3>Wie funktionieren getrennte Räume und Schweigen?</h3>
+      <p>In Anwendungen für mehrere Personen – etwa bei <span class="m">MÖNCH76</span> Sozio-logisch für Paare oder Familien – hat jeder Beteiligte seinen eigenen, geschützten Bereich ohne direkten Einblick des anderen. Auch das Kind erhält dort eine eigene Stimme; Schweigen oder nichts sagen gilt ausdrücklich als gleichwertiger Ausdruck, und ein Zustand begründet keine Entscheidung.</p>
+    </article>
+
+    <article id="faq-nuetzlich">
+      <h3>Warum diese Werkzeuge nützlich sein können</h3>
+      <p>Mir selbst haben diese Werkzeuge geholfen, Klarheit zu gewinnen. In bisherigen Tests im Umfeld habe ich erlebt, dass ein klarer Blick auf eine Situation auch bei anderen Ordnung auslösen kann.</p>
+      <ul>
+        <li>Zwischen Situation und Wahrnehmung liegen oft fremde Meinungen, Erwartungen und Ratschläge; ein fester Wortvorrat nimmt davon etwas weg.</li>
+        <li>Konkrete Wörter ohne Wertung können das Sortieren unterstützen.</li>
+        <li>Die Prüfung bleibt bei dir, das System kommt ohne Glauben aus, und ich arbeite selbst damit.</li>
+      </ul>
+      <p>Ob das auch für dich passt, ist damit nicht entschieden; genau dafür gibt es die Testreihe.</p>
+    </article>
+
+    <article id="faq-testreihe">
+      <h3>Wie läuft die Testreihe ab und wie gebe ich Rückmeldung?</h3>
+      <p>Die Werkzeuge laufen in einem geschlossenen, personenbezogenen Test. Schicke vorab deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an <a href="tel:+4915679842451">015679 842451</a>. Ich schalte die Adresse manuell frei und gebe kurz Bescheid – vorher funktioniert das Öffnen noch nicht; je nach Tagesablauf kann das etwas dauern.</p>
+      <p>Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen neuen Einmalcode per E-Mail (nicht per WhatsApp; bitte auch im Spam-Ordner nachsehen). Alte Codes lassen sich nicht wiederverwenden. Nach dem Testen kannst du über <a href="feedback.html">Rückmeldung geben</a> oder per E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> mitteilen, was klar war und was gehakt hat.</p>
+    </article>
+
+    <article id="faq-datenschutz">
+      <h3>Datenschutz: Wo werden meine Eingaben verarbeitet?</h3>
+      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über den Zugangs- und Sicherheitsdienst Cloudflare Access wird deine freigeschaltete E-Mail-Adresse für die Anmeldung verarbeitet. Sobald du den erzeugten Textauftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
+    </article>
   </section>
 
   <hr>
 
   <footer>
-    <p><a href="#top">Nach oben</a> · <a href="index.html">Start</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="faq.html">Fragen (FAQ)</a></p>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Zurück zur Startseite</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="feedback.html">Rückmeldung geben</a></p>
     <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
   </footer>
 
 </main>
 
 <script>
-  (function () {
-    document.querySelectorAll('.menu nav a').forEach(function (a) {
-      a.addEventListener('click', function () {
-        document.querySelector('.menu').removeAttribute('open');
-      });
+  document.querySelectorAll('.menu nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.menu').removeAttribute('open');
     });
-
-    var werkzeugEl = document.getElementById('werkzeug');
-    var klarEl = document.getElementById('klar');
-    var gehaktEl = document.getElementById('gehakt');
-    var kiEl = document.getElementById('ki-hinweis');
-    var ausgabeEl = document.getElementById('textblock');
-    var statusEl = document.getElementById('status');
-
-    function baueTextblock() {
-      var zeilen = [
-        'Rückmeldung stimmen.me (Testreihe)',
-        'Werkzeug: ' + (werkzeugEl.value.trim() || '–'),
-        '',
-        'Was war klar oder hilfreich:',
-        klarEl.value.trim() || '–',
-        '',
-        'Was hat gehakt, irritiert oder gefehlt:',
-        gehaktEl.value.trim() || '–',
-        '',
-        'Übergang in die KI:',
-        kiEl.value.trim() || '–'
-      ];
-      ausgabeEl.value = zeilen.join('\n');
-    }
-
-    [werkzeugEl, klarEl, gehaktEl, kiEl].forEach(function (el) {
-      el.addEventListener('input', baueTextblock);
-    });
-
-    document.getElementById('btn-kopieren').addEventListener('click', function () {
-      baueTextblock();
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(ausgabeEl.value).then(function () {
-          statusEl.textContent = 'Textblock in die Zwischenablage kopiert.';
-        }, function () {
-          ausgabeEl.select();
-          document.execCommand('copy');
-          statusEl.textContent = 'Textblock markiert / kopiert.';
-        });
-      } else {
-        ausgabeEl.select();
-        document.execCommand('copy');
-        statusEl.textContent = 'Textblock markiert / kopiert.';
-      }
-    });
-
-    document.getElementById('btn-mail').addEventListener('click', function () {
-      baueTextblock();
-      var betreff = encodeURIComponent('Rückmeldung stimmen.me (Testreihe)');
-      var body = encodeURIComponent(ausgabeEl.value);
-      window.location.href = 'mailto:raum@stimmen.me?subject=' + betreff + '&body=' + body;
-      statusEl.textContent = 'E-Mail-Entwurf wird über dein Mailprogramm geöffnet.';
-    });
-
-    document.getElementById('btn-leeren').addEventListener('click', function () {
-      document.getElementById('feedback-form').reset();
-      baueTextblock();
-      statusEl.textContent = 'Eingaben im Browser geleert.';
-    });
-
-    baueTextblock();
-  })();
+  });
 </script>
 </body>
 </html>
