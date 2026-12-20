@@ -15,7 +15,7 @@
     --moench-color: #067532;
   }
   * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-y: scroll; }
   body {
     margin: 0;
     background: var(--bg-color);
@@ -106,9 +106,12 @@
   h2.leise { font-size: 1.5rem; margin-top: 0; line-height: 1.4; }
   h3 {
     font-size: 1.05rem;
-    font-weight: normal;
-    font-style: italic;
+    font-weight: 600;
+    font-style: normal;
     margin: 2.5rem 0 0.75rem;
+  }
+  section article:first-child h3 {
+    margin-top: 0;
   }
   p { margin: 0 0 1.15rem; }
   ul { padding-left: 1.2rem; margin: 0 0 1.15rem; }
@@ -202,7 +205,7 @@
     <article id="faq-ablauf">
       <h3>Wie läuft ein Durchlauf im Werkzeug ab?</h3>
       <p>Du beschreibst eine Situation, die dich beschäftigt. Das Werkzeug ordnet ihr zufällig Zustände aus <span class="m">MÖNCH76</span> zu. Sie sagen nichts über dich oder deine Lage. Du prüfst, wo sie passen und wo nicht, und gewinnst einen anderen Blickwinkel.</p>
-      <p>Im Werkzeug selbst antwortet <strong>keine KI</strong>. Es erzeugt einen fertigen Auftrag, den du kopierst und in eine KI deiner Wahl einfügst. Dort ordnet sie deine Angaben anhand der mitgegebenen Regeln als klaren Spiegel – ohne Bewertung und ohne Vorgabe einer Entscheidung. Du kannst den Text auch einfach für dich allein lesen.</p>
+      <p>Im Werkzeug selbst antwortet keine KI. Es erzeugt einen fertigen Textauftrag (Prompt), den du kopierst und in ein kostenloses KI-Programm deiner Wahl einfügst (zum Beispiel Google Gemini oder ChatGPT). Dort ordnet die KI deine Angaben anhand der mitgegebenen Regeln als klaren Spiegel – ohne Bewertung und ohne Vorgabe einer Entscheidung. Du kannst den Text aber auch einfach für dich allein lesen.</p>
     </article>
 
     <article id="faq-zufall">
@@ -214,10 +217,10 @@
 
     <article id="faq-ki">
       <h3>Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</h3>
-      <p>Viele Menschen lehnen KI bei der Selbstbeobachtung ab – oft aus gutem Grund. Frei genutzt neigen Sprachmodelle dazu, nach dem Mund zu reden, vorschnelle Ratschläge zu geben oder Nähe zu simulieren. Damit wären sie genau das, was <span class="s">stimmen.me</span> reduzieren möchte: noch eine laute Stimme von außen.</p>
+      <p>Viele Menschen lehnen KI bei der Selbstbeobachtung ab – oft aus gutem Grund. Frei genutzt neigen KI-Programme dazu, nach dem Mund zu reden, vorschnelle Ratschläge zu geben oder Nähe zu simulieren. Damit wären sie genau das, was <span class="s">stimmen.me</span> reduzieren möchte: noch eine laute Stimme von außen.</p>
       <p>Gleichzeitig dreht man sich allein im eigenen Kopf oft im Kreis, weil eigene blinde Flecken schwer erkennbar sind.</p>
       <p>Ein Hammer ist unkontrolliert gefährlich und präzise geführt nützlich. Entscheidend ist nicht das Werkzeug selbst, sondern wie es geführt und begrenzt wird.</p>
-      <p><span class="m">MÖNCH76</span> nutzt KI deshalb nicht als Beraterin, sondern als streng begrenztes Sortierwerkzeug. Durch die festen Regeln im erzeugten Auftrag wird sie darauf festgelegt, ausschließlich deine Angaben und die zufälligen Zustände sachlich zu ordnen – ohne zu bewerten, zu schmeicheln oder eine Entscheidung vorzugeben. Weicht sie ab oder macht Fehler, merkst du es sofort, weil du die Regeln mitliest.</p>
+      <p><span class="m">MÖNCH76</span> nutzt KI deshalb nicht als Beraterin, sondern als streng begrenztes Sortierwerkzeug. Durch die festen Regeln im erzeugten Textauftrag wird sie darauf festgelegt, ausschließlich deine Angaben und die zufälligen Zustände sachlich zu ordnen – ohne zu bewerten, zu schmeicheln oder eine Entscheidung vorzugeben. Weicht sie ab oder macht Fehler, merkst du es sofort, weil du die Regeln mitliest.</p>
     </article>
 
     <article id="faq-karten">
@@ -227,7 +230,7 @@
 
     <article id="faq-schweigen">
       <h3>Wie funktionieren getrennte Räume und Schweigen?</h3>
-      <p>In Anwendungen mit getrennten Räumen – etwa bei <span class="m">MÖNCH76</span> Sozio-logisch – hat jeder Beteiligte seinen eigenen, geschützten Bereich ohne direkten Einblick des anderen. Auch das Kind erhält dort eine eigene Stimme; Schweigen oder nichts sagen gilt ausdrücklich als gleichwertiger Ausdruck, und ein Zustand begründet keine Entscheidung.</p>
+      <p>In Anwendungen für mehrere Personen – etwa bei <span class="m">MÖNCH76</span> Sozio-logisch für Paare oder Familien – hat jeder Beteiligte seinen eigenen, geschützten Bereich ohne direkten Einblick des anderen. Auch das Kind erhält dort eine eigene Stimme; Schweigen oder nichts sagen gilt ausdrücklich als gleichwertiger Ausdruck, und ein Zustand begründet keine Entscheidung.</p>
     </article>
 
     <article id="faq-nuetzlich">
@@ -249,7 +252,7 @@
 
     <article id="faq-datenschutz">
       <h3>Datenschutz: Wo werden meine Eingaben verarbeitet?</h3>
-      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über Cloudflare Access wird deine freigeschaltete E-Mail-Adresse für den Zugang verarbeitet. Sobald du den erzeugten Auftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
+      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über den Zugangs- und Sicherheitsdienst Cloudflare Access wird deine freigeschaltete E-Mail-Adresse für die Anmeldung verarbeitet. Sobald du den erzeugten Textauftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
     </article>
   </section>
 
