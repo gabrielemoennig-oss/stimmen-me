@@ -21,11 +21,11 @@
     background: var(--bg-color);
     color: var(--text-color);
     font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-    font-size: 1.1rem;
-    line-height: 1.72;
+    font-size: 1.125rem;
+    line-height: 1.75;
   }
   main {
-    max-width: 40rem;
+    max-width: 38rem;
     margin: 0 auto;
     padding: 4rem 1.25rem 3rem;
   }
@@ -99,13 +99,14 @@
 
   /* Inhalt */
   h2 {
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     font-weight: normal;
     margin: 0 0 1.25rem;
   }
   h3 {
-    font-size: 1.25rem;
+    font-size: 1.05rem;
     font-weight: normal;
+    font-style: italic;
     margin: 0 0 0.75rem;
   }
   p { margin: 0 0 1.15rem; }
@@ -246,7 +247,6 @@
       <strong>Zugang zur Testreihe:</strong> Die Werkzeuge sind über einen geschützten, personenbezogenen Testzugang erreichbar. Schicke vorab deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an <a href="tel:+4915679842451">015679 842451</a>. Ich schalte die Adresse manuell frei und gebe dir kurz Bescheid, sobald der Zugang aktiv ist – vorher funktioniert das Öffnen noch nicht; je nach Tagesablauf kann das etwas dauern. Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen neuen Einmalcode per E-Mail (nicht per WhatsApp, bitte auch im Spam-Ordner nachsehen; alte Codes lassen sich nicht wiederverwenden). So kannst du alle sechs Werkzeuge rund zwei Wochen testen. Im Werkzeug selbst bleibt alles lokal im Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.
     </p>
 
-    <!-- 1. MÖNCH76 Zustandsbeobachtung -->
     <article class="app-card" id="app-zustandsbeobachtung">
       <h3><span class="m">MÖNCH76</span> Zustandsbeobachtung</h3>
       <p>
@@ -264,7 +264,6 @@
       </div>
     </article>
 
-    <!-- 2. MÖNCH76 Beziehungsbeobachtung -->
     <article class="app-card" id="app-beziehung">
       <h3><span class="m">MÖNCH76</span> Beziehungsbeobachtung</h3>
       <p>
@@ -282,7 +281,6 @@
       </div>
     </article>
 
-    <!-- 3. MÖNCH76 Simulationsschnittstelle -->
     <article class="app-card" id="app-simulation">
       <h3><span class="m">MÖNCH76</span> Simulationsschnittstelle</h3>
       <p>
@@ -300,7 +298,6 @@
       </div>
     </article>
 
-    <!-- 4. MÖNCH76 Perspektivenkompass -->
     <article class="app-card" id="app-kompass">
       <h3><span class="m">MÖNCH76</span> Perspektivenkompass</h3>
       <p>
@@ -318,7 +315,6 @@
       </div>
     </article>
 
-    <!-- 5. MÖNCH76 Farbwert -->
     <article class="app-card" id="app-farbwert">
       <h3><span class="m">MÖNCH76</span> Farbwert</h3>
       <p>
@@ -336,7 +332,6 @@
       </div>
     </article>
 
-    <!-- 6. MÖNCH76 Sozio-logisch -->
     <article class="app-card" id="app-soziologisch">
       <h3><span class="m">MÖNCH76</span> Sozio-logisch</h3>
       <p>
@@ -375,7 +370,6 @@
 </main>
 
 <script>
-  // Menü nach Klick auf einen Eintrag wieder schließen (eigenes Inline-Skript, keine Drittanbieter)
   document.querySelectorAll('.menu nav a').forEach(function (a) {
     a.addEventListener('click', function () {
       document.querySelector('.menu').removeAttribute('open');
