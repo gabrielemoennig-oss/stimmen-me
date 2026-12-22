@@ -124,6 +124,10 @@
     font-size: 0.96rem;
     margin: 0 0 2.25rem;
   }
+  .access-note p { margin: 0 0 0.65rem; }
+  .access-note ul { margin: 0; padding-left: 1.2rem; }
+  .access-note li { margin-bottom: 0.5rem; }
+  .access-note li:last-child { margin-bottom: 0; }
 
   /* Aufklappbare Details innerhalb der Karten */
   details.ablauf {
@@ -243,9 +247,14 @@
   <section id="werkzeuge" aria-label="Werkzeuge">
     <h2>Werkzeuge</h2>
 
-    <p class="access-note">
-      <strong>Zugang zur Testreihe:</strong> Die Werkzeuge sind über einen geschützten, personenbezogenen Testzugang erreichbar. Schicke vorab deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an <a href="tel:+4915679842451">015679 842451</a>. Ich schalte die Adresse manuell frei und gebe dir kurz Bescheid, sobald der Zugang aktiv ist – vorher funktioniert das Öffnen noch nicht; je nach Tagesablauf kann das etwas dauern. Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen neuen Einmalcode per E-Mail (nicht per WhatsApp, bitte auch im Spam-Ordner nachsehen; alte Codes lassen sich nicht wiederverwenden). So kannst du alle sechs Werkzeuge rund zwei Wochen testen. Im Werkzeug selbst bleibt alles lokal im Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.
-    </p>
+    <div class="access-note">
+      <p><strong>Zugang zur kostenfreien Testreihe (14 Tage):</strong></p>
+      <ul>
+        <li><strong>Vorab freischalten lassen:</strong> Schicke deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an 015679 842451. Ich schalte dich manuell frei und gebe dir kurz Bescheid – vorher funktioniert das Öffnen noch nicht (je nach Tagesablauf kann das etwas dauern).</li>
+        <li><strong>Anmelden für alle 6 Werkzeuge:</strong> Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst einen Einmalcode per E-Mail (nicht per WhatsApp, bitte auch im Spam-Ordner prüfen; alte Codes sind nicht wiederverwendbar). Freischaltung und Code gelten direkt für alle sechs Werkzeuge – du kannst sie 14 Tage lang kostenfrei testen.</li>
+        <li><strong>So arbeiten die Werkzeuge:</strong> Alles bleibt lokal in deinem Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.</li>
+      </ul>
+    </div>
 
     <article class="app-card" id="app-zustandsbeobachtung">
       <h3><span class="m">MÖNCH76</span> Zustandsbeobachtung</h3>
@@ -348,4 +357,10 @@
       </details>
       <div class="app-actions">
         <a href="https://sozio-logisch.pages.dev/" target="_blank" rel="noopener" class="btn-app">Sozio-logisch öffnen</a>
-        <a href="feedback.html?app=sozio-logisch" class="btn-
+        <a href="feedback.html?app=sozio-logisch" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+      </div>
+    </article>
+  </section>
+</main>
+</body>
+</html>
