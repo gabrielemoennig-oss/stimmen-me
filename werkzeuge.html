@@ -198,8 +198,6 @@
     background: var(--text-color);
     color: var(--bg-color);
     font-size: 0.98rem;
-    cursor: pointer;
-    font-family: inherit;
   }
   .btn-app:hover {
     opacity: 0.9;
@@ -217,68 +215,6 @@
   }
   .btn-feedback:hover {
     background: rgba(38, 35, 38, 0.08);
-  }
-
-  /* Schlüsselcode-Dialog */
-  dialog.code-dialog {
-    width: min(26rem, calc(100vw - 2rem));
-    border: 1px solid var(--text-color);
-    background: var(--bg-color);
-    color: var(--text-color);
-    padding: 1.6rem 1.4rem;
-  }
-  dialog.code-dialog::backdrop {
-    background: rgba(38, 35, 38, 0.55);
-  }
-  .code-dialog h2 {
-    margin: 0 0 0.4rem;
-  }
-  .code-dialog p {
-    font-size: 0.96rem;
-    margin: 0 0 1rem;
-  }
-  .code-dialog label {
-    display: block;
-    font-size: 0.95rem;
-    margin-bottom: 0.35rem;
-  }
-  .code-dialog input {
-    width: 100%;
-    padding: 0.6rem 0.7rem;
-    border: 1px solid var(--text-color);
-    background: rgba(255, 255, 255, 0.75);
-    color: var(--text-color);
-    font-size: 1rem;
-    font-family: inherit;
-  }
-  .code-dialog .dialog-error {
-    min-height: 1.4rem;
-    font-size: 0.9rem;
-    margin: 0.55rem 0 0.9rem;
-  }
-  .code-dialog .dialog-actions {
-    display: flex;
-    gap: 0.6rem;
-    justify-content: flex-end;
-    flex-wrap: wrap;
-  }
-  .code-dialog .btn-cancel {
-    padding: 0.55rem 1rem;
-    border: 1px solid var(--text-color);
-    background: transparent;
-    color: var(--text-color);
-    font-size: 0.95rem;
-    font-family: inherit;
-    cursor: pointer;
-  }
-  .code-dialog .btn-submit {
-    padding: 0.55rem 1.1rem;
-    border: 1px solid var(--text-color);
-    background: var(--text-color);
-    color: var(--bg-color);
-    font-size: 0.95rem;
-    font-family: inherit;
-    cursor: pointer;
   }
 
   footer { margin-top: 2rem; font-size: 0.85rem; }
@@ -329,7 +265,7 @@
         </p>
       </details>
       <div class="app-actions">
-        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app" id="openSchulterblickBtn">MOENCH76-Schulterblick öffnen</a>
+        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app">MOENCH76-Schulterblick öffnen</a>
         <a href="feedback.html?app=schulterblick" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
       </div>
     </article>
@@ -390,131 +326,4 @@
         <details class="ablauf">
           <summary>Ablauf im Detail</summary>
           <p>
-            Du gibst Status, Geburtsjahr oder Alter (optional eine Zielrichtung) sowie Angaben zu Arbeitsalltag und Erholungsbedarf an. Dazu kommen zwei Zustände aus <span class="m">MÖNCH76</span>. Der erzeugte Auftrag (inklusive Kurzvariante) bittet eine KI, mögliche Richtungen ohne Altersgrenzen und ohne Vorgabe abzugleichen.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://perspektivenkompass.pages.dev/" target="_blank" rel="noopener" class="btn-app">Perspektivenkompass öffnen</a>
-          <a href="feedback.html?app=perspektivenkompass" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-
-      <article class="app-card" id="app-farbwert">
-        <h3><span class="m">MÖNCH76</span> Farbwert</h3>
-        <p>
-          Für Farb- und Gestaltungsfragen im Alltag – etwa bei Kleidung, Autokauf, Webseitenaufbau, Räumen oder Logos. Aus Eingaben (bis zu acht Einträge) und optional einem <span class="m">MÖNCH76</span>-Rahmen entsteht ein Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Das Werkzeug berechnet Farbwerte, Kontrast und Hellbezugswert – ohne Synästhesie-Anspruch. Bei konkreten Vorhaben lässt sich ein <span class="m">MÖNCH76</span>-Zustand zuschalten, Durchgänge lokal sichern oder exportieren und ein Auftrag erzeugen, der Flächengewichtung und Kontrast klar ordnet.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://farbwert.pages.dev/" target="_blank" rel="noopener" class="btn-app">Farbwert öffnen</a>
-          <a href="feedback.html?app=farbwert" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-
-      <article class="app-card" id="app-soziologisch">
-        <h3><span class="m">MÖNCH76</span> Sozio-logisch</h3>
-        <p>
-          Für Familiensituationen mit viel Einmischung von außen – dabei bekommt auch das Kind eine eigene Stimme, wobei Schweigen oder nichts sagen ausdrücklich möglich bleibt. Nach getrennter Sicht, <span class="m">MÖNCH76</span>-Rahmen und dem Schritt „Meine-Logik“ entsteht ein Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Typische Auslöser sind etwa unklare Reaktionen auf ärztlichen Rat, schulische Empfehlungen oder Einschätzungen von Erzieherinnen – etwa bei einem anstehenden Schulwechsel oder bei schwierigen Gesundheitsentscheidungen, bei denen unklar ist, wie die Familie sich positionieren soll.
-          </p>
-          <p>
-            Du blendest Stimmen von außen aus, hältst die eigene Sicht fest und ergänzt zwei <span class="m">MÖNCH76</span>-Zustände (ausdrücklich nicht als Befund über das Kind). Erst nach dem Wechsel auf „Meine-Logik“ – dort gilt auch Schweigen oder keine Auswahl – wird der Auftrag für die KI freigeschaltet.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://sozio-logisch.pages.dev/" target="_blank" rel="noopener" class="btn-app">Sozio-logisch öffnen</a>
-          <a href="feedback.html?app=sozio-logisch" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-    </section>
-  </section>
-</main>
-
-<dialog class="code-dialog" id="schulterblickDialog" aria-labelledby="codeDialogTitle">
-  <h2 id="codeDialogTitle">Schlüsselcode-Zugang</h2>
-  <p>Bitte den Schlüsselcode für <span class="m">MOENCH76</span>-Schulterblick eingeben.</p>
-  <form id="schulterblickCodeForm" method="dialog" novalidate>
-    <label for="schulterblickCodeInput">Schlüsselcode</label>
-    <input id="schulterblickCodeInput" type="text" autocomplete="off" spellcheck="false" required>
-    <div class="dialog-error" id="schulterblickCodeError" role="status" aria-live="polite"></div>
-    <div class="dialog-actions">
-      <button type="button" class="btn-cancel" id="cancelCodeDialogBtn">Abbrechen</button>
-      <button type="submit" class="btn-submit">Öffnen</button>
-    </div>
-  </form>
-</dialog>
-
-<script>
-(() => {
-  const EXPECTED_CODE = "leshcewvitkepsrep";
-  const TARGET_URL = "https://moench76-schulterblick.pages.dev/";
-  const STORAGE_KEY = "stimmen_schulterblick_code_ok";
-
-  const openBtn = document.getElementById("openSchulterblickBtn");
-  const dialog = document.getElementById("schulterblickDialog");
-  const form = document.getElementById("schulterblickCodeForm");
-  const input = document.getElementById("schulterblickCodeInput");
-  const errorEl = document.getElementById("schulterblickCodeError");
-  const cancelBtn = document.getElementById("cancelCodeDialogBtn");
-
-  function hasStoredCode() {
-    try {
-      return sessionStorage.getItem(STORAGE_KEY) === "1";
-    } catch (_) {
-      return false;
-    }
-  }
-
-  function storeCode() {
-    try {
-      sessionStorage.setItem(STORAGE_KEY, "1");
-    } catch (_) {}
-  }
-
-  function launchTarget() {
-    window.open(TARGET_URL, "_blank", "noopener");
-  }
-
-  if (!openBtn || !dialog || typeof dialog.showModal !== "function") return;
-
-  openBtn.addEventListener("click", (event) => {
-    event.preventDefault();
-    if (hasStoredCode()) {
-      launchTarget();
-      return;
-    }
-    errorEl.textContent = "";
-    input.value = "";
-    dialog.showModal();
-    input.focus();
-  });
-
-  cancelBtn.addEventListener("click", () => {
-    dialog.close();
-  });
-
-  form.addEventListener("submit", (event) => {
-    event.preventDefault();
-    const entered = input.value.trim().toLowerCase();
-    if (entered !== EXPECTED_CODE) {
-      errorEl.textContent = "Code stimmt nicht überein.";
-      input.focus();
-      return;
-    }
-    storeCode();
-    dialog.close();
-    launchTarget();
-  });
-})();
-</script>
-</body>
-</html>
+            Du gibst Status, Geburtsjahr oder Alter (optional eine Zielrichtung) sowie Angaben zu Arbeitsall
