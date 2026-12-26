@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>stimmen.me – Beobachtungswerkzeuge (MÖNCH76)</title>
-<meta name="description" content="stimmen.me – MOENCH76-Schulterblick frei zugänglich und fünf weitere Werkzeuge in der 14-tägigen Testung.">
+<meta name="description" content="stimmen.me – MOENCH76-Schulterblick mit Schlüsselcode-Zugang und fünf weitere Werkzeuge in der 14-tägigen Testung.">
 <style>
   :root {
     --bg-color: #F5F3EE;
@@ -198,6 +198,8 @@
     background: var(--text-color);
     color: var(--bg-color);
     font-size: 0.98rem;
+    cursor: pointer;
+    font-family: inherit;
   }
   .btn-app:hover {
     opacity: 0.9;
@@ -215,6 +217,68 @@
   }
   .btn-feedback:hover {
     background: rgba(38, 35, 38, 0.08);
+  }
+
+  /* Schlüsselcode-Dialog */
+  dialog.code-dialog {
+    width: min(26rem, calc(100vw - 2rem));
+    border: 1px solid var(--text-color);
+    background: var(--bg-color);
+    color: var(--text-color);
+    padding: 1.6rem 1.4rem;
+  }
+  dialog.code-dialog::backdrop {
+    background: rgba(38, 35, 38, 0.55);
+  }
+  .code-dialog h2 {
+    margin: 0 0 0.4rem;
+  }
+  .code-dialog p {
+    font-size: 0.96rem;
+    margin: 0 0 1rem;
+  }
+  .code-dialog label {
+    display: block;
+    font-size: 0.95rem;
+    margin-bottom: 0.35rem;
+  }
+  .code-dialog input {
+    width: 100%;
+    padding: 0.6rem 0.7rem;
+    border: 1px solid var(--text-color);
+    background: rgba(255, 255, 255, 0.75);
+    color: var(--text-color);
+    font-size: 1rem;
+    font-family: inherit;
+  }
+  .code-dialog .dialog-error {
+    min-height: 1.4rem;
+    font-size: 0.9rem;
+    margin: 0.55rem 0 0.9rem;
+  }
+  .code-dialog .dialog-actions {
+    display: flex;
+    gap: 0.6rem;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+  }
+  .code-dialog .btn-cancel {
+    padding: 0.55rem 1rem;
+    border: 1px solid var(--text-color);
+    background: transparent;
+    color: var(--text-color);
+    font-size: 0.95rem;
+    font-family: inherit;
+    cursor: pointer;
+  }
+  .code-dialog .btn-submit {
+    padding: 0.55rem 1.1rem;
+    border: 1px solid var(--text-color);
+    background: var(--text-color);
+    color: var(--bg-color);
+    font-size: 0.95rem;
+    font-family: inherit;
+    cursor: pointer;
   }
 
   footer { margin-top: 2rem; font-size: 0.85rem; }
@@ -253,7 +317,7 @@
     <h2>Werkzeuge</h2>
 
     <article class="app-card app-card--primary" id="app-schulterblick">
-      <p class="app-eyebrow">Freier Zugang</p>
+      <p class="app-eyebrow">Schlüsselcode-Zugang</p>
       <h3><span class="m">MOENCH76</span>-Schulterblick</h3>
       <p>
         Für einzelne Alltagslagen oder Fragen, die feststecken. Du prüfst zwei zufällig zugeordnete Begriffe aus dem <span class="m">MÖNCH76</span>-Vorrat (Stein, Wasser, Wind, Feuer) und erhältst einen fertigen Auftrag für eine KI.
@@ -265,7 +329,7 @@
         </p>
       </details>
       <div class="app-actions">
-        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app">MOENCH76-Schulterblick öffnen</a>
+        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app" id="openSchulterblickBtn">MOENCH76-Schulterblick öffnen</a>
         <a href="feedback.html?app=schulterblick" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
       </div>
     </article>
@@ -278,7 +342,7 @@
       <div class="access-note">
         <p><strong>Zugang zur kostenfreien Testreihe (14 Tage):</strong></p>
         <ul>
-          <li><strong>Vorab freischalten lassen:</strong> Schicke deine E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder per WhatsApp an 015679 842451. Ich schalte dich manuell frei und gebe dir kurz Bescheid – vorher funktioniert das Öffnen noch nicht (je nach Tagesablauf kann das etwas dauern).</li>
+          <li><strong>Schlüsselcode-Zugang:</strong> <span class="m">MOENCH76</span>-Schulterblick öffnet sich nach Eingabe des Schlüsselcodes (ohne eigene E-Mail-Freischaltung).</li>
           <li><strong>Anmelden für die 5 weiteren Werkzeuge:</strong> Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst einen Einmalcode per E-Mail (nicht per WhatsApp, bitte auch im Spam-Ordner prüfen; alte Codes sind nicht wiederverwendbar). Freischaltung und Code gelten direkt für die fünf nachfolgenden Werkzeuge – du kannst sie 14 Tage lang kostenfrei testen.</li>
           <li><strong>So arbeiten die Werkzeuge:</strong> Alles bleibt lokal in deinem Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.</li>
         </ul>
@@ -374,5 +438,83 @@
     </section>
   </section>
 </main>
+
+<dialog class="code-dialog" id="schulterblickDialog" aria-labelledby="codeDialogTitle">
+  <h2 id="codeDialogTitle">Schlüsselcode-Zugang</h2>
+  <p>Bitte den Schlüsselcode für <span class="m">MOENCH76</span>-Schulterblick eingeben.</p>
+  <form id="schulterblickCodeForm" method="dialog" novalidate>
+    <label for="schulterblickCodeInput">Schlüsselcode</label>
+    <input id="schulterblickCodeInput" type="text" autocomplete="off" spellcheck="false" required>
+    <div class="dialog-error" id="schulterblickCodeError" role="status" aria-live="polite"></div>
+    <div class="dialog-actions">
+      <button type="button" class="btn-cancel" id="cancelCodeDialogBtn">Abbrechen</button>
+      <button type="submit" class="btn-submit">Öffnen</button>
+    </div>
+  </form>
+</dialog>
+
+<script>
+(() => {
+  const EXPECTED_CODE = "leshcewvitkepsrep";
+  const TARGET_URL = "https://moench76-schulterblick.pages.dev/";
+  const STORAGE_KEY = "stimmen_schulterblick_code_ok";
+
+  const openBtn = document.getElementById("openSchulterblickBtn");
+  const dialog = document.getElementById("schulterblickDialog");
+  const form = document.getElementById("schulterblickCodeForm");
+  const input = document.getElementById("schulterblickCodeInput");
+  const errorEl = document.getElementById("schulterblickCodeError");
+  const cancelBtn = document.getElementById("cancelCodeDialogBtn");
+
+  function hasStoredCode() {
+    try {
+      return sessionStorage.getItem(STORAGE_KEY) === "1";
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function storeCode() {
+    try {
+      sessionStorage.setItem(STORAGE_KEY, "1");
+    } catch (_) {}
+  }
+
+  function launchTarget() {
+    window.open(TARGET_URL, "_blank", "noopener");
+  }
+
+  if (!openBtn || !dialog || typeof dialog.showModal !== "function") return;
+
+  openBtn.addEventListener("click", (event) => {
+    event.preventDefault();
+    if (hasStoredCode()) {
+      launchTarget();
+      return;
+    }
+    errorEl.textContent = "";
+    input.value = "";
+    dialog.showModal();
+    input.focus();
+  });
+
+  cancelBtn.addEventListener("click", () => {
+    dialog.close();
+  });
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    const entered = input.value.trim().toLowerCase();
+    if (entered !== EXPECTED_CODE) {
+      errorEl.textContent = "Code stimmt nicht überein.";
+      input.focus();
+      return;
+    }
+    storeCode();
+    dialog.close();
+    launchTarget();
+  });
+})();
+</script>
 </body>
 </html>
