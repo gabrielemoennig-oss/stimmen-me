@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – Rückmeldung geben</title>
-<meta name="description" content="stimmen.me – kompakte Rückmeldung zu den MÖNCH76-Werkzeugen.">
+<title>stimmen.me – Fragen und Antworten (FAQ)</title>
+<meta name="description" content="stimmen.me – Fragen und Antworten zu MÖNCH76, dem Schulterblick und den Beobachtungswerkzeugen.">
 <style>
   :root {
     --bg-color: #F5F3EE;
@@ -97,120 +97,32 @@
   }
   .menu nav a:hover { text-decoration: underline; }
 
-  /* Formular & Ausgabe */
+  /* Inhalt */
   h2 {
     font-size: 1.35rem;
     font-weight: normal;
     margin: 0 0 1.25rem;
   }
-  .intro {
-    font-size: 0.96rem;
-    border-left: 2px solid var(--text-color);
-    padding-left: 0.9rem;
-    margin: 0 0 2.25rem;
+  h2.leise { font-size: 1.5rem; margin-top: 0; line-height: 1.4; }
+  h3 {
+    font-size: 1.05rem;
+    font-weight: 600;
+    font-style: normal;
+    margin: 2.5rem 0 0.75rem;
   }
-  .feedback-card {
-    border: 1px solid var(--text-color);
-    background: rgba(255, 255, 255, 0.32);
-    padding: 1.6rem 1.4rem;
-    margin-bottom: 2rem;
+  section article:first-child h3 {
+    margin-top: 0;
   }
-  .field { margin-bottom: 1.4rem; }
-  label {
-    display: block;
-    font-size: 0.96rem;
-    margin-bottom: 0.4rem;
+  p { margin: 0 0 1.15rem; }
+  article p,
+  article li {
+    text-align: justify;
+    hyphens: auto;
   }
-  select, textarea {
-    width: 100%;
-    background: rgba(255, 255, 255, 0.55);
-    color: var(--text-color);
-    border: 1px solid var(--text-color);
-    padding: 0.65rem 0.75rem;
-    font: inherit;
-    font-size: 0.98rem;
-  }
-  textarea {
-    min-height: 4.75rem;
-    resize: vertical;
-  }
-  select:focus, textarea:focus, button:focus-visible {
-    outline: 2px solid var(--text-color);
-    outline-offset: 2px;
-  }
-
-  .check-row {
-    display: flex;
-    align-items: flex-start;
-    gap: 0.65rem;
-    font-size: 0.92rem;
-    margin: 1.35rem 0 1.6rem;
-    cursor: pointer;
-  }
-  .check-row input {
-    margin-top: 0.25rem;
-    accent-color: var(--text-color);
-  }
-
-  .actions {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 0.7rem;
-    margin-bottom: 1rem;
-    padding-top: 1.2rem;
-    border-top: 1px solid rgba(38, 35, 38, 0.25);
-  }
-  button, .btn-link {
-    display: inline-block;
-    min-width: 17rem;
-    background: transparent;
-    color: var(--text-color);
-    border: 1px solid var(--text-color);
-    padding: 0.6rem 1.3rem;
-    font: inherit;
-    font-size: 0.95rem;
-    text-decoration: none;
-    text-align: center;
-    cursor: pointer;
-  }
-  button:hover, .btn-link:hover {
-    background: rgba(38, 35, 38, 0.08);
-  }
-  button.primary {
-    background: var(--text-color);
-    color: var(--bg-color);
-  }
-  button.primary:hover {
-    opacity: 0.9;
-  }
-
-  .status {
-    text-align: center;
-    font-size: 0.94rem;
-    min-height: 1.5rem;
-    margin: 0 0 1.25rem;
-  }
-
-  .preview-label {
-    font-size: 0.88rem;
-    margin: 0 0 0.4rem;
-  }
-  pre {
-    background: rgba(255, 255, 255, 0.45);
-    border: 1px solid var(--text-color);
-    padding: 0.9rem;
-    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.85rem;
-    white-space: pre-wrap;
-    word-break: break-word;
-    margin: 0;
-  }
-  .after-note {
-    font-size: 0.9rem;
-    margin: 0.9rem 0 0;
-  }
-
+  ul { padding-left: 1.2rem; margin: 0 0 1.15rem; }
+  li { margin-bottom: 0.4rem; }
+  .toc a { text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
   hr {
     border: 0;
     border-top: 1px solid var(--text-color);
@@ -229,7 +141,6 @@
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
     main { padding-top: 3.5rem; }
-    button, .btn-link { width: 100%; }
   }
 </style>
 </head>
@@ -241,10 +152,10 @@
       <summary aria-label="Menü"><span></span><span></span><span></span></summary>
       <nav aria-label="Seitenbereiche">
         <a href="index.html">Start</a>
-        <a href="schulterblick.html">MOENCH76-Schulterblick</a>
+        <a href="schulterblick.html">MÖNCH76-Schulterblick</a>
         <a href="werkzeuge.html">Weitere Werkzeuge</a>
-        <a href="faq.html">Fragen (FAQ)</a>
-        <a href="#rueckmeldung">Rückmeldung geben</a>
+        <a href="#inhalt">Fragen (FAQ)</a>
+        <a href="feedback.html">Rückmeldung geben</a>
         <a href="index.html#ueber-mich">Über mich</a>
         <a href="index.html#impressum">Impressum</a>
         <a href="index.html#datenschutz">Datenschutz</a>
@@ -257,46 +168,123 @@
     <p class="hinweis">Werkzeuge auf Grundlage von <span class="m">MÖNCH76</span></p>
   </header>
 
-  <section id="rueckmeldung" aria-label="Rückmeldung geben">
-    <h2>Rückmeldung geben</h2>
-    <p class="intro">
-      Kein Fragebogen, nur deine Beobachtung zur Nutzung. Du musst nicht alle Felder ausfüllen; es wird nichts auf einem Server gespeichert. Kopiere den Textblock unten und füge ihn in eine E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> ein – oder nutze den Button „E-Mail-Programm öffnen“. Alternativ kannst du den Text per WhatsApp an <a href="tel:+4915679842451">015679 842451</a> senden.
-    </p>
+  <section id="inhalt">
+    <h2 class="leise">Fragen und Antworten (FAQ)</h2>
+    <ul class="toc">
+      <li><a href="#faq-moench76">Was ist <span class="m">MÖNCH76</span>, und woher kommt der Name?</a></li>
+      <li><a href="#faq-grundlage">Woher kommt das 32er-Raster – und auf welcher Grundlage wurde es entwickelt?</a></li>
+      <li><a href="#faq-nicht">Was das hier nicht ist – und wo die Grenzen liegen</a></li>
+      <li><a href="#faq-ablauf">Wie läuft ein Durchlauf im Werkzeug ab?</a></li>
+      <li><a href="#faq-zufall">Warum zufällige Begriffe – und wieso passen sie manchmal trotzdem?</a></li>
+      <li><a href="#faq-ki">Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</a></li>
+      <li><a href="#faq-karten">Ist das nicht dasselbe wie Karten ziehen?</a></li>
+      <li><a href="#faq-schweigen">Wie funktionieren getrennte Räume und Schweigen?</a></li>
+      <li><a href="#faq-nuetzlich">Warum könnten diese Werkzeuge nützlich sein?</a></li>
+      <li><a href="#faq-zugang">Wie unterscheiden sich Schulterblick und Testreihe?</a></li>
+      <li><a href="#faq-datenschutz">Datenschutz: Wo werden meine Eingaben verarbeitet?</a></li>
+    </ul>
+  </section>
 
-    <div class="feedback-card">
-      <div class="field">
-        <label for="appSelect">Werkzeug</label>
-        <select id="appSelect">
-          <option value="schulterblick">MOENCH76-Schulterblick</option>
-          <option value="beziehungsbeobachtung">MÖNCH76 Beziehungsbeobachtung</option>
-          <option value="simulationsschnittstelle">MÖNCH76 Simulationsschnittstelle</option>
-          <option value="perspektivenkompass">MÖNCH76 Perspektivenkompass</option>
-          <option value="farbwert">MÖNCH76 Farbwert</option>
-          <option value="sozio-logisch">MÖNCH76 Sozio-logisch</option>
-        </select>
-      </div>
+  <hr>
 
-      <div class="field">
-        <label for="qFriction">1. Wo hat etwas gehakt oder unklar gewirkt?</label>
-        <textarea id="qFriction" placeholder="Optional – z. B. Login, Code, Menü, Formulierung …"></textarea>
-      </div>
+  <section>
+    <article id="faq-moench76">
+      <h3>Was ist <span class="m">MÖNCH76</span>, und woher kommt der Name?</h3>
+      <p>Eis ist nicht schlechter als Dampf – es ist ein Zustand. Wasser kann fest sein, fließen oder verdampfen, und es bleibt Wasser. Niemand fragt, welcher Zustand der richtige ist. Situationen und Beziehungen haben ebenfalls Zustände: manchmal festgefahren, manchmal im Fluss, manchmal gestaut oder überhitzt.</p>
+      <p><span class="m">MÖNCH76</span> ist ein fester Wortvorrat aus 32 Zuständen, geordnet in vier Bereiche aus dem Alltag:</p>
+      <ul>
+        <li>Stein: Struktur und Grenze</li>
+        <li>Wasser: Bewegung und Fluss</li>
+        <li>Wind: Signal und Information</li>
+        <li>Feuer: Energie und Hitze</li>
+      </ul>
+      <p>Jeder Bereich hat acht klar voneinander abgegrenzte Zustände. Der Vorrat ändert sich nicht, egal welche Situation du mitbringst. Einen Sollzustand gibt es nicht, so wie Wasser keinen „richtigen“ Aggregatzustand hat. Ob ein Zustand für dich stimmig ist, prüfst du immer selbst.</p>
+      <p>Der Name leitet sich vom Nachnamen Mönnig und dem Geburtsjahr 1976 ab. Mit der Anzahl der Zustände hat das nichts zu tun.</p>
+    </article>
 
-      <div class="field">
-        <label for="qFlow">2. Was war im Ablauf oder bei den Begriffen auffällig?</label>
-        <textarea id="qFlow" placeholder="Optional – z. B. Zuordnung, Reihenfolge, KI-Auftrag …"></textarea>
-      </div>
+    <article id="faq-grundlage">
+      <h3>Woher kommt das 32er-Raster – und auf welcher Grundlage wurde es entwickelt?</h3>
+      <p><span class="m">MÖNCH76</span> ist nicht als wissenschaftliche Theorie entstanden, sondern aus der Praxis. An den Punkten, an denen äußere Ratgeber, Deutungen und fertige Konzepte nicht mehr weiterhalfen, brauchte es eine Struktur, mit der sich Wahrnehmung klar sortieren lässt.</p>
+      <p>Dabei half die langjährige Arbeit in Verwaltung, Privatwirtschaft und selbständiger Tätigkeit: unübersichtliche Abläufe in klare, voneinander abgegrenzte Bausteine zu zerlegen und Zuständigkeiten sauber zu trennen. Aus dieser Beobachtung sind die 32 Zustände über Stein, Wasser, Wind und Feuer entstanden und an eigenen Situationen geprüft worden.</p>
+      <p>Der Vorrat erhebt keinen Anspruch darauf, die Welt vollständig abzubilden. Er funktioniert wie ein fester Maßstab: Weil die 32 Begriffe gleich bleiben und nichts bewerten, machen sie Unterschiede sichtbar, die im Gedankenkarussell sonst untergehen.</p>
+    </article>
 
-      <div class="field">
-        <label for="qFit">3. Was hat für deine eigene Prüfung funktioniert – oder nicht gepasst?</label>
-        <textarea id="qFit" placeholder="Optional – kurze Beobachtung genügt."></textarea>
-      </div>
+    <article id="faq-nicht">
+      <h3>Was das hier nicht ist – und wo die Grenzen liegen</h3>
+      <p>Kein Orakel, kein Persönlichkeitstest, keine Diagnose, kein Ratgeber und kein Ersatz für ärztliche, psychologische, therapeutische oder sonstige Krisenhilfe. Die Werkzeuge sagen nicht, was du tun sollst, und sie sagen nichts voraus.</p>
+      <p>Der erzeugte Textauftrag wird in einem KI-System eines anderen Anbieters verarbeitet; dessen Antworten lassen sich nicht kontrollieren. Im Textauftrag ist eine ausdrückliche Vorrangregel für akute Notlagen (z. B. Suizidgedanken oder Selbstverletzung) verankert, die den Sortiermodus beendet. Ein Schutzhinweis erkennt jedoch nicht jede Notlage. Bei akuter Gefahr gilt: Notruf <strong>112</strong> oder TelefonSeelsorge <strong>0800 111 0 111</strong> / <strong>0800 111 0 222</strong> (kostenlos, rund um die Uhr).</p>
+    </article>
 
-      <label class="check-row" for="allowPublic">
-        <input type="checkbox" id="allowPublic">
-        <span>Diese Rückmeldung darf anonymisiert als Referenz auf stimmen.me erscheinen.</span>
-      </label>
+    <article id="faq-ablauf">
+      <h3>Wie läuft ein Durchlauf im Werkzeug ab?</h3>
+      <p>Du beschreibst eine Situation, die dich beschäftigt. Das Werkzeug ordnet ihr zufällig Zustände aus <span class="m">MÖNCH76</span> zu. Sie sagen nichts über dich oder deine Lage. Du prüfst, wo sie passen und wo nicht, und gewinnst einen anderen Blickwinkel.</p>
+      <p>Im Werkzeug selbst antwortet keine KI. Es erzeugt einen fertigen Textauftrag (Prompt), den du kopierst und in ein KI-Programm deiner Wahl einfügst (zum Beispiel Google Gemini oder ChatGPT). Dort ordnet die KI deine Angaben anhand der mitgegebenen Regeln als klaren Spiegel – ohne Bewertung und ohne Vorgabe einer Entscheidung. Du kannst den Text aber auch einfach für dich allein lesen.</p>
+    </article>
 
-      <div class="actions">
-        <button type="button" id="copyBlockBtn" class="primary">Text kopieren</button>
-        <a id="mailLinkBtn" href="mailto:raum@stimmen.me" class="btn-link">E-Mail-Programm öffnen</a>
-        <button type="button" id="clearBtn">
+    <article id="faq-zufall">
+      <h3>Warum zufällige Begriffe – und wieso passen sie manchmal trotzdem?</h3>
+      <p>Der Zustand ist kein Urteil, keine Vorhersage und kein „Zeichen“. Er funktioniert wie ein zufällig gewählter Kamerawinkel auf eine Situation, die du sonst immer nur aus derselben gewohnten Richtung anschaust.</p>
+      <p>Manchmal ist in einer Situation etwas Eigenes aus dem Blick geraten – wie ein Gegenstand, der ins Wasser gefallen ist, ohne dass man noch genau weiß, welcher oder wo. Ein zufälliges Wort ersetzt diese Suche nicht und weiß auch nichts über dich. Es legt nur einen neuen Punkt an der Oberfläche fest, von dem aus du selbst prüfst, ob etwas sichtbar wird – oder ob es im toten Winkel bleibt.</p>
+      <p>Einem Zustand einen Namen zu geben, kann entlastend wirken – muss es aber nicht. Ob die Wörter zu deiner Situation passen, entscheidest du allein; wenn nichts passt, ist das genauso ein klares Ergebnis.</p>
+    </article>
+
+    <article id="faq-ki">
+      <h3>Warum KI als Spiegel – und was ist mit Fehlern, Manipulation oder Oberflächlichkeit?</h3>
+      <p>Viele Menschen lehnen KI bei der Selbstbeobachtung ab – oft aus gutem Grund. Frei genutzt neigen KI-Programme dazu, nach dem Mund zu reden, vorschnelle Ratschläge zu geben oder Nähe zu simulieren. Damit wären sie genau das, was <span class="s">stimmen.me</span> reduzieren möchte: noch eine laute Stimme von außen.</p>
+      <p>Gleichzeitig dreht man sich allein im eigenen Kopf oft im Kreis, weil eigene blinde Flecken schwer erkennbar sind.</p>
+      <p>Ein Hammer ist unkontrolliert gefährlich und präzise geführt nützlich. Entscheidend ist nicht das Werkzeug selbst, sondern wie es geführt und begrenzt wird.</p>
+      <p><span class="m">MÖNCH76</span> nutzt KI deshalb nicht als Beraterin, sondern als streng begrenztes Sortierwerkzeug. Durch die festen Regeln im erzeugten Textauftrag wird sie darauf festgelegt, ausschließlich deine Angaben und die zufälligen Zustände sachlich zu ordnen – ohne zu bewerten, zu schmeicheln oder eine Entscheidung vorzugeben. Weicht sie ab oder macht Fehler, merkst du es sofort, weil du die Regeln mitliest.</p>
+    </article>
+
+    <article id="faq-karten">
+      <h3>Ist das nicht dasselbe wie Karten ziehen?</h3>
+      <p>Es gibt eine äußere Ähnlichkeit, weil ein fester Satz von Zuständen im Spiel ist. Hier ziehst du jedoch nicht intuitiv oder mit Deutungsanspruch, sondern das Werkzeug ordnet zufällig Zustände aus <span class="m">MÖNCH76</span> zu, die du selbst auf ihre Passung prüfst.</p>
+    </article>
+
+    <article id="faq-schweigen">
+      <h3>Wie funktionieren getrennte Räume und Schweigen?</h3>
+      <p>In Anwendungen für mehrere Personen – etwa bei <span class="m">MÖNCH76</span> Sozio-logisch für Paare oder Familien – hat jeder Beteiligte seinen eigenen, geschützten Bereich ohne direkten Einblick des anderen. Auch das Kind erhält dort eine eigene Stimme; Schweigen oder nichts sagen gilt ausdrücklich als gleichwertiger Ausdruck, und ein Zustand begründet keine Entscheidung.</p>
+    </article>
+
+    <article id="faq-nuetzlich">
+      <h3>Warum könnten diese Werkzeuge nützlich sein?</h3>
+      <p>In bisherigen Prüfungen im Umfeld hat sich gezeigt, dass ein klarer Blick auf eine Situation Ordnung auslösen kann.</p>
+      <ul>
+        <li>Zwischen Situation und Wahrnehmung liegen oft fremde Meinungen, Erwartungen und Ratschläge; ein fester Wortvorrat nimmt davon etwas weg.</li>
+        <li>Konkrete Wörter ohne Wertung können das Sortieren unterstützen.</li>
+        <li>Die Prüfung bleibt bei dir, das System kommt ohne Glauben aus.</li>
+      </ul>
+      <p>Ob das auch für dich passt, ist damit nicht entschieden; genau dafür gibt es die offene Prüfung an eigenen Alltagssituationen.</p>
+    </article>
+
+    <article id="faq-zugang">
+      <h3>Wie unterscheiden sich Schulterblick und Testreihe?</h3>
+      <p><strong><a href="schulterblick.html"><span class="m">MÖNCH76</span>-Schulterblick</a> (Buch-Zugang):</strong> Öffnet sich direkt über den Schlüsselcode (ohne eigene E-Mail-Freischaltung) und liegt auf einer separaten Seite.</p>
+      <p><strong><a href="werkzeuge.html">Weitere Werkzeuge</a> (14-tägige Testreihe):</strong> Die fünf übrigen Werkzeuge laufen in einem geschlossenen Test. Vor dem ersten Öffnen muss die E-Mail-Adresse an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> oder an <a href="tel:+4915679842451">+49 15679 842451</a> geschickt werden, damit sie in Cloudflare eingepflegt wird. Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst jeweils einen Einmalcode per E-Mail (bitte auch im Spam-Ordner nachsehen; alte Codes sind nicht wiederverwendbar). Über <a href="feedback.html">Rückmeldung geben</a> kannst du mitteilen, was klar war und was gehakt hat.</p>
+    </article>
+
+    <article id="faq-datenschutz">
+      <h3>Datenschutz: Wo werden meine Eingaben verarbeitet?</h3>
+      <p>Die Werkzeuge selbst laufen lokal in deinem Browser; deine dortigen Eingaben werden nicht auf einem Server gespeichert. Über den Zugangs- und Sicherheitsdienst Cloudflare Access wird bei den fünf Test-Werkzeugen deine freigeschaltete E-Mail-Adresse für die Anmeldung verarbeitet. Sobald du den erzeugten Textauftrag in eine KI einfügst, gelten deren Bedingungen und Verarbeitung.</p>
+    </article>
+  </section>
+
+  <hr>
+
+  <footer>
+    <p>Keine Beratung, Therapie, Diagnose oder Krisenhilfe. Verarbeitung im Browser; Weiterleitung an Dritt-KI ohne Kontrolle der Antworten. Bei akuter Gefahr: Notruf 112 · TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222.</p>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Start</a> · <a href="schulterblick.html">Schulterblick</a> · <a href="werkzeuge.html">Weitere Werkzeuge</a> · <a href="feedback.html">Rückmeldung geben</a></p>
+    <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
+  </footer>
+
+</main>
+
+<script>
+  document.querySelectorAll('.menu nav a').forEach(function (a) {
+    a.addEventListener('click', function () {
+      document.querySelector('.menu').removeAttribute('open');
+    });
+  });
+</script>
+</body>
+</html>
