@@ -218,7 +218,13 @@
   }
   a { color: var(--text-color); }
   a:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
-  footer { margin-top: 2rem; font-size: 0.85rem; }
+  footer {
+    margin-top: 2rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.3);
+    font-size: 0.85rem;
+  }
+  footer p { margin: 0 0 0.5rem; }
 
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
@@ -235,7 +241,8 @@
       <summary aria-label="Menü"><span></span><span></span><span></span></summary>
       <nav aria-label="Seitenbereiche">
         <a href="index.html">Start</a>
-        <a href="werkzeuge.html">Werkzeuge</a>
+        <a href="schulterblick.html">MÖNCH76-Schulterblick</a>
+        <a href="werkzeuge.html">Weitere Werkzeuge</a>
         <a href="faq.html">Fragen (FAQ)</a>
         <a href="#rueckmeldung">Rückmeldung geben</a>
         <a href="index.html#ueber-mich">Über mich</a>
@@ -253,14 +260,14 @@
   <section id="rueckmeldung" aria-label="Rückmeldung geben">
     <h2>Rückmeldung geben</h2>
     <p class="intro">
-      Kein Fragebogen, nur deine Beobachtung aus der Testreihe. Du musst nicht alle Felder ausfüllen; es wird nichts auf einem Server gespeichert. Kopiere den Textblock unten und füge ihn in eine E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> ein – oder nutze den Button „E-Mail-Programm öffnen“. Alternativ kannst du den Text per WhatsApp an <a href="tel:+4915679842451">015679 842451</a> senden.
+      Kein Fragebogen, nur deine Beobachtung zur Nutzung. Du musst nicht alle Felder ausfüllen; es wird nichts auf einem Server gespeichert. Kopiere den Textblock unten und füge ihn in eine E-Mail an <a href="mailto:raum@stimmen.me">raum@stimmen.me</a> ein – oder nutze den Button „E-Mail-Programm öffnen“. Alternativ kannst du den Text per WhatsApp an <a href="tel:+4915679842451">015679 842451</a> senden.
     </p>
 
     <div class="feedback-card">
       <div class="field">
-        <label for="appSelect">Getestetes Werkzeug</label>
+        <label for="appSelect">Werkzeug</label>
         <select id="appSelect">
-          <option value="zustandsbeobachtung">MÖNCH76 Zustandsbeobachtung</option>
+          <option value="schulterblick">MÖNCH76-Schulterblick</option>
           <option value="beziehungsbeobachtung">MÖNCH76 Beziehungsbeobachtung</option>
           <option value="simulationsschnittstelle">MÖNCH76 Simulationsschnittstelle</option>
           <option value="perspektivenkompass">MÖNCH76 Perspektivenkompass</option>
@@ -305,10 +312,9 @@
     </p>
   </section>
 
-  <hr>
-
   <footer>
-    <p><a href="#top">Nach oben</a> · <a href="index.html">Zurück zur Startseite</a> · <a href="werkzeuge.html">Werkzeuge</a> · <a href="faq.html">Fragen (FAQ)</a></p>
+    <p>Keine Beratung, Therapie, Diagnose oder Krisenhilfe. Verarbeitung im Browser; Weiterleitung an Dritt-KI ohne Kontrolle der Antworten. Bei akuter Gefahr: Notruf 112 · TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222.</p>
+    <p><a href="#top">Nach oben</a> · <a href="index.html">Start</a> · <a href="schulterblick.html">Schulterblick</a> · <a href="werkzeuge.html">Weitere Werkzeuge</a> · <a href="faq.html">Fragen (FAQ)</a></p>
     <p><span class="n">Gabriele Elisabeth Mönnig</span> · <span class="s">stimmen.me</span> · <span class="r">Raum für Reduktion</span></p>
   </footer>
 
@@ -330,7 +336,8 @@
     const params = new URLSearchParams(window.location.search);
     const appParam = (params.get('app') || '').toLowerCase().trim();
     const aliasMap = {
-      'zustandsbeobachtung': 'zustandsbeobachtung',
+      'schulterblick': 'schulterblick',
+      'moench76-schulterblick': 'schulterblick',
       'beziehungsbeobachtung': 'beziehungsbeobachtung',
       'beziehung': 'beziehungsbeobachtung',
       'simulationsschnittstelle': 'simulationsschnittstelle',
@@ -365,7 +372,7 @@
     function updatePreview() {
       const text = buildBlock();
       previewBox.textContent = text;
-      const subject = encodeURIComponent('Rückmeldung Testreihe: ' + getAppLabel());
+      const subject = encodeURIComponent('Rückmeldung: ' + getAppLabel());
       const body = encodeURIComponent(text);
       mailLinkBtn.href = 'mailto:raum@stimmen.me?subject=' + subject + '&body=' + body;
     }
