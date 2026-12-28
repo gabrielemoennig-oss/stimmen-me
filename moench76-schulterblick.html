@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>stimmen.me – MOENCH76-Schulterblick</title>
+<meta name="description" content="stimmen.me – Separater Zugang zum MOENCH76-Schulterblick mit Schlüsselcode.">
+<style>
+  :root {
+    --bg-color: #F5F3EE;
+    --text-color: #262326;
+    --author-color: #1f8050;
+    --brand-color: #8c0dc2;
+    --tagline-color: #42c4a2;
+    --moench-color: #067532;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg-color);
+    color: var(--text-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-size: 1.125rem;
+    line-height: 1.75;
+  }
+  main {
+    max-width: 38rem;
+    margin: 0 auto;
+    padding: 4rem 1.25rem 3rem;
+  }
+
+  .n { color: var(--author-color); }
+  .s { color: var(--brand-color); }
+  .r { color: var(--tagline-color); }
+  .m { color: var(--moench-color); }
+
+  header { position: relative; margin-bottom: 3rem; }
+  .name { font-size: 0.95rem; letter-spacing: 0.08em; margin: 0 0 1.5rem; }
+  h1 { font-size: 2.4rem; font-weight: normal; margin: 0; line-height: 1.2; }
+  h1 a { text-decoration: none; }
+  .sub { margin: 0.25rem 0 0; }
+  .hinweis {
+    margin-top: 1.75rem;
+    font-size: 0.95rem;
+    border-left: 2px solid var(--text-color);
+    padding-left: 0.9rem;
+  }
+
+  .menu { position: absolute; top: -2.5rem; right: 0; }
+  .menu summary {
+    list-style: none;
+    cursor: pointer;
+    width: 2.75rem;
+    height: 2.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.35rem;
+  }
+  .menu summary::-webkit-details-marker { display: none; }
+  .menu summary span { display: block; width: 1.5rem; height: 2px; background: var(--text-color); }
+  .menu summary:focus-visible { outline: 2px solid var(--text-color); outline-offset: 2px; }
+  .menu nav {
+    position: absolute;
+    right: 0;
+    top: 3rem;
+    min-width: 14rem;
+    background: var(--bg-color);
+    border: 1px solid var(--text-color);
+    padding: 0.75rem 1.25rem;
+    font-size: 0.95rem;
+    z-index: 10;
+  }
+  .menu nav a { display: block; padding: 0.4rem 0; text-decoration: none; }
+  .menu nav a:hover { text-decoration: underline; }
+
+  h2 { font-size: 1.35rem; font-weight: normal; margin: 0 0 1.25rem; }
+  h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 0.75rem; }
+  p { margin: 0 0 1.15rem; }
+  a { color: var(--text-color); }
+  a:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
+
+  .access-note {
+    border-left: 2px solid var(--text-color);
+    padding-left: 0.9rem;
+    font-size: 0.96rem;
+    margin: 2rem 0 0;
+  }
+  .access-note p { margin: 0 0 0.65rem; }
+  .access-note ul { margin: 0; padding-left: 1.2rem; }
+  .access-note li { margin-bottom: 0.5rem; }
+  .access-note li:last-child { margin-bottom: 0; }
+
+  details.ablauf {
+    margin: 0.9rem 0 0;
+    border-top: 1px solid rgba(38, 35, 38, 0.2);
+    padding-top: 0.7rem;
+    font-size: 0.96rem;
+  }
+  details.ablauf summary { cursor: pointer; list-style: none; }
+  details.ablauf summary::-webkit-details-marker { display: none; }
+  details.ablauf summary::before { content: "+ "; font-family: monospace; }
+  details.ablauf[open] summary::before { content: "− "; }
+  details.ablauf summary:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
+  details.ablauf p { margin: 0.75rem 0 0; }
+
+  .app-card {
+    border: 1px solid var(--text-color);
+    background: rgba(255, 255, 255, 0.32);
+    padding: 1.6rem 1.4rem;
+  }
+  .app-card--primary {
+    border-width: 2px;
+    background: rgba(255, 255, 255, 0.52);
+    padding: 1.8rem 1.5rem;
+  }
+  .app-eyebrow {
+    font-size: 0.82rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin: 0 0 0.45rem;
+    opacity: 0.78;
+  }
+  .app-actions {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 1.4rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.25);
+  }
+  .btn-app, .btn-feedback {
+    display: inline-block;
+    min-width: 17rem;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid var(--text-color);
+  }
+  .btn-app { padding: 0.6rem 1.3rem; background: var(--text-color); color: var(--bg-color); font-size: 0.98rem; }
+  .btn-app:hover { opacity: 0.9; }
+  .btn-feedback { padding: 0.5rem 1.2rem; background: transparent; color: var(--text-color); font-size: 0.92rem; }
+  .btn-feedback:hover { background: rgba(38, 35, 38, 0.08); }
+
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.3);
+    font-size: 0.85rem;
+  }
+  footer p { margin: 0 0 0.5rem; }
+
+  @media (max-width: 480px) {
+    h1 { font-size: 2rem; }
+    main { padding-top: 3.5rem; }
+    .btn-app, .btn-feedback { width: 100%; }
+  }
+</style>
+</head>
+<body>
+<main id="top">
+  <header>
+    <details class="menu">
+      <summary aria-label="Menü"><span></span><span></span><span></span></summary>
+      <nav aria-label="Seitenbereiche">
+        <a href="index.html">Start</a>
+        <a href="schulterblick.html">MOENCH76-Schulterblick</a>
+        <a href="werkzeuge.html">Weitere Werkzeuge</a>
+        <a href="faq.html">Fragen (FAQ)</a>
+        <a href="feedback.html">Rückmeldung geben</a>
+      </nav>
+    </details>
+
+    <p class="name"><span class="n">Gabriele Elisabeth Mönnig</span></p>
+    <h1><a href="index.html"><span class="s">stimmen.me</span></a></h1>
+    <p class="sub"><span class="r">Raum für Reduktion</span></p>
+    <p class="hinweis">Buch-Zugang auf Grundlage von <span class="m">MÖNCH76</span></p>
+  </header>
+
+  <section id="schulterblick" aria-labelledby="schulterblick-heading">
+    <h2 id="schulterblick-heading"><span class="m">MOENCH76</span>-Schulterblick</h2>
+
+    <article class="app-card app-card--primary" id="app-schulterblick">
+      <p class="app-eyebrow">Schlüsselcode-Zugang</p>
+      <h3><span class="m">MOENCH76</span>-Schulterblick</h3>
+      <p>
+        Für einzelne Alltagslagen oder Fragen, die feststecken. Du prüfst zwei zufällig zugeordnete Begriffe aus dem <span class="m">MÖNCH76</span>-Vorrat (Stein, Wasser, Wind, Feuer) und erhältst einen fertigen Auftrag für eine KI.
+      </p>
+      <details class="ablauf">
+        <summary>Ablauf im Detail</summary>
+        <p>
+          Du trägst dein Anliegen ein und bekommst zwei Zustände: einen für das, was gerade sichtbar ist, und einen für das, was darunter liegt. Der erzeugte Text weist eine KI deiner Wahl an, die Lage klar zu sortieren und Fragen für einen Blickwinkelwechsel zu stellen – ohne Bewertung und ohne Entscheidungsvorgabe.
+        </p>
+      </details>
+      <div class="app-actions">
+        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app">MOENCH76-Schulterblick öffnen</a>
+        <a href="feedback.html?app=schulterblick" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+      </div>
+    </article>
+
+    <div class="access-note">
+      <p><strong>Hinweise zur Nutzung:</strong></p>
+      <ul>
+        <li><strong>Zugang:</strong> <span class="m">MOENCH76</span>-Schulterblick öffnet sich nach Eingabe des Schlüsselcodes (ohne E-Mail-Freischaltung).</li>
+        <li><strong>Verarbeitung:</strong> Alles bleibt lokal in deinem Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.</li>
+        <li><strong>Grenzen des Werkzeugs:</strong> Keine Beratung, Therapie, Diagnose oder Krisenhilfe. Schutzhinweise sind im Auftrag verankert, erkennen aber nicht jede Notlage.</li>
+      </ul>
+    </div>
+  </section>
+
+  <footer>
+    <p>Keine Beratung, Therapie, Diagnose oder Krisenhilfe. Verarbeitung im Browser; Weiterleitung an Dritt-KI ohne Kontrolle der Antworten. Bei akuter Gefahr: Notruf 112 · TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222.</p>
+    <p><a href="index.html">stimmen.me</a> · <a href="faq.html">FAQ</a> · <a href="werkzeuge.html">Weitere Werkzeuge</a></p>
+  </footer>
+</main>
+</body>
+</html>
