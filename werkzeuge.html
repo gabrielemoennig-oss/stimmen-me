@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>stimmen.me – Beobachtungswerkzeuge (MÖNCH76)</title>
-<meta name="description" content="stimmen.me – MOENCH76-Schulterblick mit Schlüsselcode-Zugang und fünf weitere Werkzeuge in der 14-tägigen Testung.">
+<title>stimmen.me – Weitere Beobachtungswerkzeuge (MÖNCH76)</title>
+<meta name="description" content="stimmen.me – Fünf MÖNCH76-Werkzeuge in der 14-tägigen Testung. Der Schulterblick liegt auf einer eigenen Seite.">
 <style>
   :root {
     --bg-color: #F5F3EE;
@@ -30,25 +30,14 @@
     padding: 4rem 1.25rem 3rem;
   }
 
-  /* Begriffsfarben */
   .n { color: var(--author-color); }
   .s { color: var(--brand-color); }
   .r { color: var(--tagline-color); }
   .m { color: var(--moench-color); }
 
-  /* Kopfbereich */
   header { position: relative; margin-bottom: 3rem; }
-  .name {
-    font-size: 0.95rem;
-    letter-spacing: 0.08em;
-    margin: 0 0 1.5rem;
-  }
-  h1 {
-    font-size: 2.4rem;
-    font-weight: normal;
-    margin: 0;
-    line-height: 1.2;
-  }
+  .name { font-size: 0.95rem; letter-spacing: 0.08em; margin: 0 0 1.5rem; }
+  h1 { font-size: 2.4rem; font-weight: normal; margin: 0; line-height: 1.2; }
   h1 a { text-decoration: none; }
   .sub { margin: 0.25rem 0 0; }
   .hinweis {
@@ -58,7 +47,6 @@
     padding-left: 0.9rem;
   }
 
-  /* Drei-Strich-Menü */
   .menu { position: absolute; top: -2.5rem; right: 0; }
   .menu summary {
     list-style: none;
@@ -72,12 +60,7 @@
     gap: 0.35rem;
   }
   .menu summary::-webkit-details-marker { display: none; }
-  .menu summary span {
-    display: block;
-    width: 1.5rem;
-    height: 2px;
-    background: var(--text-color);
-  }
+  .menu summary span { display: block; width: 1.5rem; height: 2px; background: var(--text-color); }
   .menu summary:focus-visible { outline: 2px solid var(--text-color); outline-offset: 2px; }
   .menu nav {
     position: absolute;
@@ -90,34 +73,12 @@
     font-size: 0.95rem;
     z-index: 10;
   }
-  .menu nav a {
-    display: block;
-    padding: 0.4rem 0;
-    text-decoration: none;
-  }
+  .menu nav a { display: block; padding: 0.4rem 0; text-decoration: none; }
   .menu nav a:hover { text-decoration: underline; }
 
-  /* Inhalt */
-  h2 {
-    font-size: 1.35rem;
-    font-weight: normal;
-    margin: 0 0 1.25rem;
-  }
-  h3 {
-    font-size: 1.05rem;
-    font-weight: 600;
-    font-style: normal;
-    margin: 0 0 0.75rem;
-  }
+  h2 { font-size: 1.35rem; font-weight: normal; margin: 0 0 1.25rem; }
+  h3 { font-size: 1.05rem; font-weight: 600; margin: 0 0 0.75rem; }
   p { margin: 0 0 1.15rem; }
-  hr {
-    border: 0;
-    border-top: 1px solid var(--text-color);
-    margin: 3.25rem 0;
-  }
-  hr.section-divider {
-    margin: 2.75rem 0 2.25rem;
-  }
   a { color: var(--text-color); }
   a:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
 
@@ -132,52 +93,24 @@
   .access-note li { margin-bottom: 0.5rem; }
   .access-note li:last-child { margin-bottom: 0; }
 
-  /* Aufklappbare Details innerhalb der Karten */
   details.ablauf {
     margin: 0.9rem 0 0;
     border-top: 1px solid rgba(38, 35, 38, 0.2);
     padding-top: 0.7rem;
     font-size: 0.96rem;
   }
-  details.ablauf summary {
-    cursor: pointer;
-    list-style: none;
-  }
+  details.ablauf summary { cursor: pointer; list-style: none; }
   details.ablauf summary::-webkit-details-marker { display: none; }
-  details.ablauf summary::before {
-    content: "+ ";
-    font-family: monospace;
-  }
-  details.ablauf[open] summary::before {
-    content: "− ";
-  }
-  details.ablauf summary:focus-visible {
-    outline: 2px solid var(--text-color);
-    outline-offset: 3px;
-  }
-  details.ablauf p {
-    margin: 0.75rem 0 0;
-  }
+  details.ablauf summary::before { content: "+ "; font-family: monospace; }
+  details.ablauf[open] summary::before { content: "− "; }
+  details.ablauf summary:focus-visible { outline: 2px solid var(--text-color); outline-offset: 3px; }
+  details.ablauf p { margin: 0.75rem 0 0; }
 
-  /* Anwendungs-Blöcke & mittige Aktionen */
   .app-card {
     border: 1px solid var(--text-color);
     background: rgba(255, 255, 255, 0.32);
     padding: 1.6rem 1.4rem;
     margin-bottom: 2rem;
-  }
-  .app-card--primary {
-    border-width: 2px;
-    background: rgba(255, 255, 255, 0.52);
-    padding: 1.8rem 1.5rem;
-    margin-bottom: 0;
-  }
-  .app-eyebrow {
-    font-size: 0.82rem;
-    letter-spacing: 0.06em;
-    text-transform: uppercase;
-    margin: 0 0 0.45rem;
-    opacity: 0.78;
   }
   .app-actions {
     display: flex;
@@ -188,36 +121,25 @@
     padding-top: 1.2rem;
     border-top: 1px solid rgba(38, 35, 38, 0.25);
   }
-  .btn-app {
+  .btn-app, .btn-feedback {
     display: inline-block;
     min-width: 17rem;
     text-align: center;
     text-decoration: none;
-    padding: 0.6rem 1.3rem;
     border: 1px solid var(--text-color);
-    background: var(--text-color);
-    color: var(--bg-color);
-    font-size: 0.98rem;
   }
-  .btn-app:hover {
-    opacity: 0.9;
-  }
-  .btn-feedback {
-    display: inline-block;
-    min-width: 17rem;
-    text-align: center;
-    text-decoration: none;
-    padding: 0.5rem 1.2rem;
-    border: 1px solid var(--text-color);
-    background: transparent;
-    color: var(--text-color);
-    font-size: 0.92rem;
-  }
-  .btn-feedback:hover {
-    background: rgba(38, 35, 38, 0.08);
-  }
+  .btn-app { padding: 0.6rem 1.3rem; background: var(--text-color); color: var(--bg-color); font-size: 0.98rem; }
+  .btn-app:hover { opacity: 0.9; }
+  .btn-feedback { padding: 0.5rem 1.2rem; background: transparent; color: var(--text-color); font-size: 0.92rem; }
+  .btn-feedback:hover { background: rgba(38, 35, 38, 0.08); }
 
-  footer { margin-top: 2rem; font-size: 0.85rem; }
+  footer {
+    margin-top: 3rem;
+    padding-top: 1.25rem;
+    border-top: 1px solid rgba(38, 35, 38, 0.3);
+    font-size: 0.85rem;
+  }
+  footer p { margin: 0 0 0.5rem; }
 
   @media (max-width: 480px) {
     h1 { font-size: 2rem; }
@@ -228,18 +150,15 @@
 </head>
 <body>
 <main id="top">
-
   <header>
     <details class="menu">
       <summary aria-label="Menü"><span></span><span></span><span></span></summary>
       <nav aria-label="Seitenbereiche">
         <a href="index.html">Start</a>
-        <a href="#werkzeuge">Werkzeuge</a>
+        <a href="schulterblick.html">MOENCH76-Schulterblick</a>
+        <a href="#weitere-werkzeuge-testung">Weitere Werkzeuge</a>
         <a href="faq.html">Fragen (FAQ)</a>
         <a href="feedback.html">Rückmeldung geben</a>
-        <a href="index.html#ueber-mich">Über mich</a>
-        <a href="index.html#impressum">Impressum</a>
-        <a href="index.html#datenschutz">Datenschutz</a>
       </nav>
     </details>
 
@@ -249,130 +168,89 @@
     <p class="hinweis">Werkzeuge auf Grundlage von <span class="m">MÖNCH76</span></p>
   </header>
 
-  <section id="werkzeuge" aria-label="Werkzeuge">
-    <h2>Werkzeuge</h2>
+  <section id="weitere-werkzeuge-testung" aria-labelledby="weitere-werkzeuge-heading">
+    <h2 id="weitere-werkzeuge-heading">Weitere Werkzeuge in der Testung</h2>
 
-    <article class="app-card app-card--primary" id="app-schulterblick">
-      <p class="app-eyebrow">Schlüsselcode-Zugang</p>
-      <h3><span class="m">MOENCH76</span>-Schulterblick</h3>
-      <p>
-        Für einzelne Alltagslagen oder Fragen, die feststecken. Du prüfst zwei zufällig zugeordnete Begriffe aus dem <span class="m">MÖNCH76</span>-Vorrat (Stein, Wasser, Wind, Feuer) und erhältst einen fertigen Auftrag für eine KI.
-      </p>
+    <div class="access-note">
+      <p><strong>Zugang zur kostenfreien Testreihe (14 Tage):</strong></p>
+      <ul>
+        <li><strong>Schulterblick (Buch-Zugang):</strong> Liegt separat unter <a href="schulterblick.html">MOENCH76-Schulterblick</a>.</li>
+        <li><strong>Anmelden für die 5 weiteren Werkzeuge:</strong> Beim Öffnen E-Mail-Adresse eingeben und Einmalcode per E-Mail abrufen (Spam-Ordner prüfen; Codes sind nicht wiederverwendbar).</li>
+        <li><strong>Lokale Verarbeitung:</strong> Alles bleibt lokal im Browser; der erzeugte Auftrag wird in ein KI-System eines Drittanbieters kopiert. Ab dort gelten dessen Bedingungen.</li>
+      </ul>
+    </div>
+
+    <article class="app-card" id="app-beziehung">
+      <h3><span class="m">MÖNCH76</span> Beziehungsbeobachtung</h3>
+      <p>Für mehrere Beteiligte, Rollen oder Themen im Überblick. Du ordnest Einträgen Begriffe aus <span class="m">MÖNCH76</span> zu, verschiebst sie auf einem Feld und erzeugst einen Auftrag für eine KI.</p>
       <details class="ablauf">
         <summary>Ablauf im Detail</summary>
-        <p>
-          Du trägst dein Anliegen ein und bekommst zwei Zustände: einen für das, was gerade sichtbar ist, und einen für das, was darunter liegt. Der erzeugte Text weist eine KI deiner Wahl an, die Lage klar zu sortieren und Fragen für einen Blickwinkelwechsel zu stellen – ohne Bewertung und ohne Entscheidungsvorgabe.
-        </p>
+        <p>Jeder Eintrag erhält einen Zustand aus Stein, Wasser, Wind oder Feuer; auf dem Freifeld lassen sich Nähe und Abstand sichtbar machen. Daraus entsteht ein Auftrag (optional inklusive räumlicher Anordnung), den eine KI klar ordnet, ohne zu bewerten oder vorzugeben.</p>
       </details>
       <div class="app-actions">
-        <a href="https://moench76-schulterblick.pages.dev/" target="_blank" rel="noopener" class="btn-app">MOENCH76-Schulterblick öffnen</a>
-        <a href="feedback.html?app=schulterblick" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+        <a href="https://beziehungsbeobachtung.pages.dev/" target="_blank" rel="noopener" class="btn-app">Beziehungsbeobachtung öffnen</a>
+        <a href="feedback.html?app=beziehungsbeobachtung" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
       </div>
     </article>
 
-    <hr class="section-divider" />
-
-    <section id="weitere-werkzeuge-testung" aria-labelledby="weitere-werkzeuge-heading">
-      <h2 id="weitere-werkzeuge-heading">Weitere Werkzeuge in der Testung</h2>
-
-      <div class="access-note">
-        <p><strong>Zugang zur kostenfreien Testreihe (14 Tage):</strong></p>
-        <ul>
-          <li><strong>Schlüsselcode-Zugang:</strong> <span class="m">MOENCH76</span>-Schulterblick öffnet sich nach Eingabe des Schlüsselcodes (ohne eigene E-Mail-Freischaltung).</li>
-          <li><strong>Anmelden für die 5 weiteren Werkzeuge:</strong> Danach gibst du beim Öffnen exakt diese E-Mail-Adresse ein und erhältst einen Einmalcode per E-Mail (nicht per WhatsApp, bitte auch im Spam-Ordner prüfen; alte Codes sind nicht wiederverwendbar). Freischaltung und Code gelten direkt für die fünf nachfolgenden Werkzeuge – du kannst sie 14 Tage lang kostenfrei testen.</li>
-          <li><strong>So arbeiten die Werkzeuge:</strong> Alles bleibt lokal in deinem Browser und es antwortet dort keine KI – du kopierst den erzeugten Auftrag und fügst ihn in eine KI deiner Wahl ein; ab diesem Moment gelten deren Bedingungen und Verarbeitung.</li>
-        </ul>
+    <article class="app-card" id="app-simulation">
+      <h3><span class="m">MÖNCH76</span> Simulationsschnittstelle</h3>
+      <p>Für bevorstehende oder festgefahrene Gespräche. Du spielst Aussagen, Absagen oder Grenzen allein durch und erhältst einen Auftrag für einen schrittweisen KI-Dialog.</p>
+      <details class="ablauf">
+        <summary>Ablauf im Detail</summary>
+        <p>Du beschreibst die Lage und legst externe Rollen an; du selbst bleibst als „Ich“ das Gegenüber. Situation und Rollen erhalten <span class="m">MÖNCH76</span>-Zustände, optional mit Einstiegssatz und Startrolle. Der Auftrag dient zum Prüfen von Formulierungen – ohne Anspruch, reale Reaktionen vorherzusagen.</p>
+      </details>
+      <div class="app-actions">
+        <a href="https://simulationsschnittstelle.pages.dev/" target="_blank" rel="noopener" class="btn-app">Simulationsschnittstelle öffnen</a>
+        <a href="feedback.html?app=simulationsschnittstelle" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
       </div>
+    </article>
 
-      <article class="app-card" id="app-beziehung">
-        <h3><span class="m">MÖNCH76</span> Beziehungsbeobachtung</h3>
-        <p>
-          Für mehrere Beteiligte, Rollen oder Themen im Überblick. Du ordnest Einträgen Begriffe aus <span class="m">MÖNCH76</span> zu, verschiebst sie auf einem Feld und erzeugst einen Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Jeder Eintrag erhält einen Zustand aus Stein, Wasser, Wind oder Feuer; auf dem Freifeld lassen sich Nähe und Abstand sichtbar machen. Daraus entsteht ein Auftrag (optional inklusive räumlicher Anordnung), den eine KI klar ordnet, ohne zu bewerten oder vorzugeben.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://beziehungsbeobachtung.pages.dev/" target="_blank" rel="noopener" class="btn-app">Beziehungsbeobachtung öffnen</a>
-          <a href="feedback.html?app=beziehungsbeobachtung" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
+    <article class="app-card" id="app-kompass">
+      <h3><span class="m">MÖNCH76</span> Perspektivenkompass</h3>
+      <p>Für berufliche Übergänge, Wartezeiten oder Neuorientierungen. Aus Status, Alltagswünschen und zwei <span class="m">MÖNCH76</span>-Zuständen entsteht ein Auftrag für eine KI.</p>
+      <details class="ablauf">
+        <summary>Ablauf im Detail</summary>
+        <p>Du gibst Status, Geburtsjahr oder Alter (optional eine Zielrichtung) sowie Angaben zu Arbeitsalltag und Erholungsbedarf an. Dazu kommen zwei Zustände aus <span class="m">MÖNCH76</span>. Der erzeugte Auftrag (inklusive Kurzvariante) bittet eine KI, mögliche Richtungen ohne Altersgrenzen und ohne Vorgabe abzugleichen.</p>
+      </details>
+      <div class="app-actions">
+        <a href="https://perspektivenkompass.pages.dev/" target="_blank" rel="noopener" class="btn-app">Perspektivenkompass öffnen</a>
+        <a href="feedback.html?app=perspektivenkompass" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+      </div>
+    </article>
 
-      <article class="app-card" id="app-simulation">
-        <h3><span class="m">MÖNCH76</span> Simulationsschnittstelle</h3>
-        <p>
-          Für bevorstehende oder festgefahrene Gespräche. Du spielst Aussagen, Absagen oder Grenzen allein durch und erhältst einen Auftrag für einen schrittweisen KI-Dialog.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Du beschreibst die Lage und legst externe Rollen an; du selbst bleibst als „Ich“ das Gegenüber. Situation und Rollen erhalten <span class="m">MÖNCH76</span>-Zustände, optional mit Einstiegssatz und Startrolle. Der Auftrag dient zum Prüfen von Formulierungen – ohne Anspruch, reale Reaktionen vorherzusagen.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://simulationsschnittstelle.pages.dev/" target="_blank" rel="noopener" class="btn-app">Simulationsschnittstelle öffnen</a>
-          <a href="feedback.html?app=simulationsschnittstelle" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
+    <article class="app-card" id="app-farbwert">
+      <h3><span class="m">MÖNCH76</span> Farbwert</h3>
+      <p>Für Farb- und Gestaltungsfragen im Alltag – etwa bei Kleidung, Autokauf, Webseitenaufbau, Räumen oder Logos. Aus Eingaben (bis zu acht Einträge) und optional einem <span class="m">MÖNCH76</span>-Rahmen entsteht ein Auftrag für eine KI.</p>
+      <details class="ablauf">
+        <summary>Ablauf im Detail</summary>
+        <p>Das Werkzeug berechnet Farbwerte, Kontrast und Hellbezugswert – ohne Synästhesie-Anspruch. Bei konkreten Vorhaben lässt sich ein <span class="m">MÖNCH76</span>-Zustand zuschalten, Durchgänge lokal sichern oder exportieren und ein Auftrag erzeugen, der Flächengewichtung und Kontrast klar ordnet.</p>
+      </details>
+      <div class="app-actions">
+        <a href="https://farbwert.pages.dev/" target="_blank" rel="noopener" class="btn-app">Farbwert öffnen</a>
+        <a href="feedback.html?app=farbwert" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+      </div>
+    </article>
 
-      <article class="app-card" id="app-kompass">
-        <h3><span class="m">MÖNCH76</span> Perspektivenkompass</h3>
-        <p>
-          Für berufliche Übergänge, Wartezeiten oder Neuorientierungen. Aus Status, Alltagswünschen und zwei <span class="m">MÖNCH76</span>-Zuständen entsteht ein Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Du gibst Status, Geburtsjahr oder Alter (optional eine Zielrichtung) sowie Angaben zu Arbeitsalltag und Erholungsbedarf an. Dazu kommen zwei Zustände aus <span class="m">MÖNCH76</span>. Der erzeugte Auftrag (inklusive Kurzvariante) bittet eine KI, mögliche Richtungen ohne Altersgrenzen und ohne Vorgabe abzugleichen.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://perspektivenkompass.pages.dev/" target="_blank" rel="noopener" class="btn-app">Perspektivenkompass öffnen</a>
-          <a href="feedback.html?app=perspektivenkompass" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-
-      <article class="app-card" id="app-farbwert">
-        <h3><span class="m">MÖNCH76</span> Farbwert</h3>
-        <p>
-          Für Farb- und Gestaltungsfragen im Alltag – etwa bei Kleidung, Autokauf, Webseitenaufbau, Räumen oder Logos. Aus Eingaben (bis zu acht Einträge) und optional einem <span class="m">MÖNCH76</span>-Rahmen entsteht ein Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Das Werkzeug berechnet Farbwerte, Kontrast und Hellbezugswert – ohne Synästhesie-Anspruch. Bei konkreten Vorhaben lässt sich ein <span class="m">MÖNCH76</span>-Zustand zuschalten, Durchgänge lokal sichern oder exportieren und ein Auftrag erzeugen, der Flächengewichtung und Kontrast klar ordnet.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://farbwert.pages.dev/" target="_blank" rel="noopener" class="btn-app">Farbwert öffnen</a>
-          <a href="feedback.html?app=farbwert" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-
-      <article class="app-card" id="app-soziologisch">
-        <h3><span class="m">MÖNCH76</span> Sozio-logisch</h3>
-        <p>
-          Für Familiensituationen mit viel Einmischung von außen – dabei bekommt auch das Kind eine eigene Stimme, wobei Schweigen oder nichts sagen ausdrücklich möglich bleibt. Nach getrennter Sicht, <span class="m">MÖNCH76</span>-Rahmen und dem Schritt „Meine-Logik“ entsteht ein Auftrag für eine KI.
-        </p>
-        <details class="ablauf">
-          <summary>Ablauf im Detail</summary>
-          <p>
-            Typische Auslöser sind etwa unklare Reaktionen auf ärztlichen Rat, schulische Empfehlungen oder Einschätzungen von Erzieherinnen – etwa bei einem anstehenden Schulwechsel oder bei schwierigen Gesundheitsentscheidungen, bei denen unklar ist, wie die Familie sich positionieren soll.
-          </p>
-          <p>
-            Du blendest Stimmen von außen aus, hältst die eigene Sicht fest und ergänzt zwei <span class="m">MÖNCH76</span>-Zustände (ausdrücklich nicht als Befund über das Kind). Erst nach dem Wechsel auf „Meine-Logik“ – dort gilt auch Schweigen oder keine Auswahl – wird der Auftrag für die KI freigeschaltet.
-          </p>
-        </details>
-        <div class="app-actions">
-          <a href="https://sozio-logisch.pages.dev/" target="_blank" rel="noopener" class="btn-app">Sozio-logisch öffnen</a>
-          <a href="feedback.html?app=sozio-logisch" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
-        </div>
-      </article>
-    </section>
+    <article class="app-card" id="app-soziologisch">
+      <h3><span class="m">MÖNCH76</span> Sozio-logisch</h3>
+      <p>Für Familiensituationen mit viel Einmischung von außen – dabei bekommt auch das Kind eine eigene Stimme, wobei Schweigen oder nichts sagen ausdrücklich möglich bleibt. Nach getrennter Sicht, <span class="m">MÖNCH76</span>-Rahmen und dem Schritt „Meine-Logik“ entsteht ein Auftrag für eine KI.</p>
+      <details class="ablauf">
+        <summary>Ablauf im Detail</summary>
+        <p>Typische Auslöser sind etwa unklare Reaktionen auf ärztlichen Rat, schulische Empfehlungen oder Einschätzungen von Erzieherinnen – etwa bei einem anstehenden Schulwechsel oder bei schwierigen Gesundheitsentscheidungen, bei denen unklar ist, wie die Familie sich positionieren soll.</p>
+        <p>Du blendest Stimmen von außen aus, hältst die eigene Sicht fest und ergänzt zwei <span class="m">MÖNCH76</span>-Zustände (ausdrücklich nicht als Befund über das Kind). Erst nach dem Wechsel auf „Meine-Logik“ – dort gilt auch Schweigen oder keine Auswahl – wird der Auftrag für die KI freigeschaltet.</p>
+      </details>
+      <div class="app-actions">
+        <a href="https://sozio-logisch.pages.dev/" target="_blank" rel="noopener" class="btn-app">Sozio-logisch öffnen</a>
+        <a href="feedback.html?app=sozio-logisch" class="btn-feedback">Nach dem Testen: Rückmeldung geben</a>
+      </div>
+    </article>
   </section>
+
+  <footer>
+    <p>Keine Beratung, Therapie, Diagnose oder Krisenhilfe. Verarbeitung im Browser; Weiterleitung an Dritt-KI ohne Kontrolle der Antworten. Bei akuter Gefahr: Notruf 112 · TelefonSeelsorge 0800 111 0 111 / 0800 111 0 222.</p>
+    <p><a href="index.html">stimmen.me</a> · <a href="faq.html">FAQ</a> · <a href="schulterblick.html">Schulterblick</a></p>
+  </footer>
 </main>
 </body>
 </html>
